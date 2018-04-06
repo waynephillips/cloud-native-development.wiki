@@ -1,3 +1,3 @@
-The is the landing page for the Chicago DMC Development and the centralized location to find any documentation that you could ever need!
+The is the landing page for Chicago DMC Development resources and the centralized location to find any documentation that you could ever need!
 
 Check out the sidebar to the right for our full documentation offering ### -->
