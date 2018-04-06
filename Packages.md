@@ -1,6 +1,6 @@
 # Packages
 
-[CDMC Package stream]https://dow-vsts.visualstudio.com/Market%20Sell/_packaging?feed=CDMC-Code-Share&upstreamSource=local&_a=feed
+[CDMC Package stream](https://dow-vsts.visualstudio.com/Market%20Sell/_packaging?feed=CDMC-Code-Share&upstreamSource=local&_a=feed)
 
 ## NPM Packages
 _Link to instructions on how to create and consume NPM_
