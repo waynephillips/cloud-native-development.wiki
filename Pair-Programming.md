@@ -6,3 +6,4 @@ Here you will find other developers that are looking to find help with pair prog
 |---------|----------|-----------|---------------------|
 | Aaron | Jesse | ZenHub | :sparkle: :sparkles: :sparkler: Outlook exists |
 | Austin |  |Using Nuget|Upon request|
+| Jared  | Using the CDMC's ng generator to generate a front-end | Upon Request |
