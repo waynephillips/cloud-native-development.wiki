@@ -8,4 +8,4 @@ Interested in a technology, tool, or language and want some personal, 1 on 1 hel
 |---------|------------|---------------------|
 | Aaron |  ZenHub | :sparkle: :sparkles: :sparkler: Outlook exists |
 | Austin | Using Nuget|Upon request|
-| Jared  | Using the CDMC's ng generator to generate a front-end | Upon Request |
+| Jared  | Using the CDMC's ng generator to generate a front-end | Upon request |
