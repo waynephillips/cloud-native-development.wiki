@@ -9,5 +9,14 @@ Below you will find all of the different training options that we have available
 ## Group Learning
 (Under each of these we can put the dates, what the event is about, who is interest, who is going, and any other resources)
 ### Conferences
+|Event Name| Url| Technology | Dates | Location | Attendees|
+|----------|----|------------|-------|----------|----------|
+|ADKAR for Change Practitioners - Change Academy| |ADKAR|5/22-5/24|Midland|Austin, Aaron|
+
 ### Summits
+|Event Name| Url| Technology | Dates | Location | Attendees|
+|----------|----|------------|-------|----------|----------|
+
 ### 1871
+|Event Name| Url| Technology | Dates | Location | Attendees|
+|----------|----|------------|-------|----------|----------|
