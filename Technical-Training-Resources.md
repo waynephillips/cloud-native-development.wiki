@@ -25,7 +25,7 @@ Below are different group learnings that members from our center are planning on
 ### 1871
 https://member.1871.com/workshops
 
-_Our center has x number of passes, please contact x,y,z for passes_
+Our center has 3 number of passes, please contact Phaedera for passes
 
 |Event Name| Url| Technology | Dates | Location | Attendees|Recap|
 |----------|----|------------|-------|----------|----------|-----|
