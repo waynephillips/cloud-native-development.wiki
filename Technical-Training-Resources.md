@@ -19,6 +19,8 @@ Below you will find all of the different training options that we have available
 
 ### 1871
 https://member.1871.com/workshops
+
 _Our center has x number of passes, please contact x,y,z for passes_
+
 |Event Name| Url| Technology | Dates | Location | Attendees|
 |----------|----|------------|-------|----------|----------|
