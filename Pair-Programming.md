@@ -5,6 +5,6 @@ Interested in a technology, tool, or language and want some personal, 1 on 1 hel
 
 | Trainer | Technology | Trainer Availability|
 |---------|------------|---------------------|
-| Aaron S |  ZenHub | :sparkle: :sparkles: :sparkler: Outlook exists |
+| Aaron S | ZenHub | :sparkle: :sparkles: :sparkler: Outlook exists |
 | Austin K | Using Nuget|Upon request|
-| Jared B  | Using the CDMC's ng generator to generate a front-end | Upon request |
+| Jared B (@Beachj) | Using the CDMC's ng generator to generate a front-end | Upon request |
