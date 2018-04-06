@@ -1,6 +1,6 @@
 # Standards
 * [Standards and Best Practices](https://github.com/ChicagoDMC/development/wiki/Standards-and-Best-Practices)
-  *[Once and Only Once](https://github.com/ChicagoDMC/development/wiki/Once-and-Only-Once)
+  * [Once and Only Once](https://github.com/ChicagoDMC/development/wiki/Once-and-Only-Once)
 
 # Learnings/Training
 * [Friday Learnings](https://github.com/ChicagoDMC/development/wiki/Friday-Learnings)
