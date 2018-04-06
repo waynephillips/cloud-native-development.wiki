@@ -14,4 +14,4 @@ All code needs to pass code and style analysis before it can move to production.
 All code needs to pass CheckMarx check prior to moving to production so that no security flaws are created
 
 
-TODO Decide on monthly standards creating/review meetings
+**TODO** Decide on monthly standards creating/review meetings
