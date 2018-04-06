@@ -5,4 +5,4 @@ Here you will find other developers that are looking to find help with pair prog
 | Trainer | Trainee | Technology | Trainer Availability|
 |---------|----------|-----------|---------------------|
 | Bob | Jill | Paint | Any morning between 9-10am | 
-| Aaron | Jesse | ZenHub | Fridays 8pm-9pm, Alternate Christmases |
+| Aaron | Jesse | ZenHub | :sparkle: :sparkles: :sparkler: Outlook exists |
