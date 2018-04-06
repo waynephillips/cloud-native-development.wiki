@@ -11,4 +11,4 @@ Interested in a technology, tool, or language and want some personal, 1 on 1 hel
 
 
 ## Pair Programming Remotely
-Thanks to the power of technology, it is still possible to pair program together even if you're not in the same room together. We recommend using [Visual Studio Live Share](https://code.visualstudio.com/blogs/2017/11/15/live-share). This is still in private preview, so you must sign up [here](https://code.visualstudio.com/visual-studio-live-share) to get access.
+Thanks to the power of technology, it is still possible to pair program together even if you're not in the same room. We recommend using [Visual Studio Live Share](https://code.visualstudio.com/blogs/2017/11/15/live-share). This is still in private preview, so you must sign up [here](https://code.visualstudio.com/visual-studio-live-share) to get access.
