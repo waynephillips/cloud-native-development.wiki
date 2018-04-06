@@ -4,5 +4,5 @@ Here you will find other developers that are looking to find help with pair prog
 ## Pair Programming Request
 | Trainer | Trainee | Technology | Trainer Availability|
 |---------|----------|-----------|---------------------|
-| Bob | Jill | Paint | Any morning between 9-10am | 
 | Aaron | Jesse | ZenHub | :sparkle: :sparkles: :sparkler: Outlook exists |
+| Austin |  |Using Nuget|Upon request|
