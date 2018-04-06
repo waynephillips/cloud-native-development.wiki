@@ -4,10 +4,8 @@ Here is where you will find all of the different training options that we have a
 ## Online
 * [Pluralsight](https://www.pluralsight.com/): Your personal MSDN comes with a free one-year subscription to Pluralsight. Pluralsight offers courses on the most popular programming languages, developer tools, software practices and application development platforms.
 
-### Whatever
-
 ## In Person
-### MS Vouchers
+* MS Vouchers
 
 ## Group Learning
 (Under each of these we can put the dates, what the event is about, who is interest, who is going, and any other resources)
