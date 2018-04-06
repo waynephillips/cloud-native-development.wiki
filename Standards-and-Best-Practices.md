@@ -9,7 +9,7 @@ All knowledge should be written once, and never more than once. This applies to 
 
 All code needs to pass code and style analysis before it can move to production.
 
-*[CheckMarx]()
+* [CheckMarx]()
 
 All code needs to pass CheckMarx check prior to moving to production so that no security flaws are created
 
