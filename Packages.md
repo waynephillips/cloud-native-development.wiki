@@ -1,0 +1,16 @@
+# Packages
+
+[CDMC Package stream]https://dow-vsts.visualstudio.com/Market%20Sell/_packaging?feed=CDMC-Code-Share&upstreamSource=local&_a=feed
+
+## NPM Packages
+### generator-ng
+**[Package](https://dow-vsts.visualstudio.com/Market%20Sell/_packaging?feed=CDMC-Code-Share&upstreamSource=local&package=%40cdmc%2Fgenerator-ng&version=2.0.3&protocolType=Npm&_a=package) | [Source](https://github.com/ChicagoDMC/generator-ng)**
+An internal Yeoman Generator for the CDMC to quickly get angular projects up and running. Scaffolds the ng-template package and runs through all config required for the project to run, plus hopefully more in the future!
+
+## Nuget Packages
+### B2BInvite
+**[Package](https://dow-vsts.visualstudio.com/Market%20Sell/_packaging?feed=CDMC-Code-Share&upstreamSource=local&package=B2BInvite&version=1.0.1&protocolType=NuGet&_a=package) | [Source](https://github.com/ChicagoDMC/B2BInvite)**
+The B2BInvite nuget package wraps up all of the data objects and requests to be able to send an invite from an application to the Dow B2BInvite Api
+
+### Shared Xamarin Controls
+**[Package](https://dow-vsts.visualstudio.com/Market%20Sell/_packaging?feed=CDMC-Code-Share&upstreamSource=local&package=Cdmc.Xamarin.Controls&version=1.0.1&protocolType=NuGet&_a=package) 
