@@ -5,7 +5,7 @@ Here is where you will find all of the setup/starting points for working on the 
 _Create page and include things like how to use azure storage locally or redis cache locally_
 
 ## Xamarin
-_Create page and include things like all of the additionally sdks, android studio ect. that are needed_
+[Xamarin Handbook](https://github.com/ChicagoDMC/development/wiki/Xamarin-Handbook)
 
 ## Ionic
 _Create page and include the steps to use ionic locally_
