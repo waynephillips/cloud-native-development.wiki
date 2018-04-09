@@ -5,6 +5,7 @@
 # Developer Handbook _(Getting Started Guide)_
 * [Developer Handbook](https://github.com/ChicagoDMC/development/wiki/Developer-Handbook)
 * [Peer Reviews](https://github.com/ChicagoDMC/development/wiki/Peer-Reviews)
+  *[Tech Design Review](https://github.com/ChicagoDMC/development/wiki/Tech-Design-Review)
 # Learnings/Training
 * [Friday Learnings](https://github.com/ChicagoDMC/development/wiki/Friday-Learnings)
 * [Technical Resources](https://github.com/ChicagoDMC/development/wiki/Technical-Resources)
@@ -14,7 +15,7 @@
 * [Infrastructure](https://github.com/ChicagoDMC/development/wiki/Infrastructure)
 * [Reference Architectures](https://github.com/ChicagoDMC/development/wiki/Reference-Architectures)
 * [Packages](https://github.com/ChicagoDMC/development/wiki/Packages)
-* [Tech Design Diagrams](https://github.com/ChicagoDMC/development/wiki/Tech-Design-Review)
+* [Tech Design Diagrams](https://github.com/ChicagoDMC/development/wiki/Tech-Design-Diagram)
 
 # Team Work
 * [Github Skill Teams](https://github.com/ChicagoDMC/development/wiki/Github-Skill-Teams)
