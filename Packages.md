@@ -2,6 +2,9 @@
 
 [CDMC Package stream](https://dow-vsts.visualstudio.com/Market%20Sell/_packaging?feed=CDMC-Code-Share&upstreamSource=local&_a=feed)
 
+If a package you are looking for is not listed below, check the job jar if there is already an issue open to create one.  
+[Job Jar](https://github.com/orgs/ChicagoDMC/projects/1)
+
 ## NPM Packages
 _Link to instructions on how to create and consume NPM_
 
