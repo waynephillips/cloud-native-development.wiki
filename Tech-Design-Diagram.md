@@ -1,7 +1,8 @@
 # Tech Design Diagram
 Here is where you will find all of the Tech Design Diagrams for applications created at the center.  
 _To view the visio diagrams and images directly you can navigate to https://github.com/ChicagoDMC/development/tree/master/docs/rech_designs_
-_Steps for adding diagrams can be found [here](https://github.com/ChicagoDMC/development/wiki/Tech-Design-Review)
+
+_Steps for adding diagrams can be found [here](https://github.com/ChicagoDMC/development/wiki/Tech-Design-Review)_
 
 
 
