@@ -5,13 +5,24 @@ Here you will find the list of all of DMC Standards and Best Practices:
 
 All knowledge should be written once, and never more than once. This applies to code, comments, documentation, ect.
 
+***
+
 * [Code and Style Analysis](https://github.com/ChicagoDMC/development/wiki/Code-and-Style-Analysis)
 
 All code needs to pass code and style analysis before it can move to production.
+
+***
 
 * [CheckMarx]()
 
 All code needs to pass CheckMarx check prior to moving to production so that no security flaws are created
 
+***
+
+* [GitHub]()
+
+Standards on how to use GitHub.  Repo creation, issue templates, pull request standards, ZenHub usage
+
+***
 
 **TODO** Decide on monthly standards creating/review meetings
