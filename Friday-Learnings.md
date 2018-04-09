@@ -5,4 +5,7 @@ Here is where we can reflect on all of our friday learnings
 |------------|---------|-------|-------------------|
 |Nuget|Austin|Build out the steps of creating/consuming Nuget Packages|End of April|
 
-**TODO** Decide on frequency of meetings or if they should be on demand and when they should be
+# Bi-Weekly Developer Lunch and Learn Topics
+| Date| Presenter | Topic| 
+|-----|-----------|------|
+|4-20 |Austin     |Go over wiki and general info|
