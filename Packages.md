@@ -22,4 +22,4 @@ _Link to instructions on how to create and consume Nuget_
 The B2BInvite nuget package wraps up all of the data objects and requests to be able to send an invite from an application to the Dow B2BInvite Api
 
 ### Shared Xamarin Controls
-**[Package](https://dow-vsts.visualstudio.com/Market%20Sell/_packaging?feed=CDMC-Code-Share&upstreamSource=local&package=Cdmc.Xamarin.Controls&version=1.0.1&protocolType=NuGet&_a=package) | [Source](https://github.com/ChicagoDMC/xamarin-controls) ((
+**[Package](https://dow-vsts.visualstudio.com/Market%20Sell/_packaging?feed=CDMC-Code-Share&upstreamSource=local&package=Cdmc.Xamarin.Controls&version=1.0.1&protocolType=NuGet&_a=package) | [Source](https://github.com/ChicagoDMC/xamarin-controls) **
