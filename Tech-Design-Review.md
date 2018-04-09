@@ -31,7 +31,7 @@ git push -u origin [ApplicationName]
 8. Navigate to the code section of this repo https://github.com/ChicagoDMC/development.  You should see a green "Compare & pull request" button for the branch that you just pushed.  Click that button or if not you can click the "New pull request" button next to the branch drop down
 9. Add a comment to your commit, assign @ChicagoDMC/DevOps and @ChicagoDMC/development-doc-maintainers as the reviews and click Create pull request. (If you are still working on your diagram feel free to add WIP to the title until you are ready for it to be reviewed)
 10. If changes are requested on your design, make the changes locally and then repeat steps 5-7 to add your new changes to the open pull request.
-11. After your pull request has been approved you can click the Merge Pull request to merge your code into the master branch.
+11. After your pull request has been approved you can click the Merge Pull request to merge your code into the master branch.  After the merge is complete you can click the button to delete your branch (there is no need to keep it anymore).
 12. Add your Tech Design Diagram to the [Tech Design Diagram](https://github.com/ChicagoDMC/development/wiki/Tech-Design-Diagram) page
 ```
 ## [Application Name]
