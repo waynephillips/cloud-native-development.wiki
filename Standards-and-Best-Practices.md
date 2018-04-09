@@ -25,4 +25,10 @@ Standards on how to use GitHub.  Repo creation, issue templates, pull request st
 
 ***
 
+* [Template](https://github.com/ChicagoDMC/development/wiki/Code-Standard-Template)
+
+Template to create new standards.  Just copy and use.
+
+***
+
 **TODO** Decide on monthly standards creating/review meetings
