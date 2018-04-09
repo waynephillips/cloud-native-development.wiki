@@ -2,7 +2,7 @@
 * [Standards and Best Practices](https://github.com/ChicagoDMC/development/wiki/Standards-and-Best-Practices)
   * [Once and Only Once](https://github.com/ChicagoDMC/development/wiki/Once-and-Only-Once)
   * [Code and Style Analysis](https://github.com/ChicagoDMC/development/wiki/Code-and-Style-Analysis)
-# Developer HandBook _(Getting Started Guide)_
+# Developer Handbook _(Getting Started Guide)_
 * [Developer Handbook](https://github.com/ChicagoDMC/development/wiki/Developer-Handbook)
 # Learnings/Training
 * [Friday Learnings](https://github.com/ChicagoDMC/development/wiki/Friday-Learnings)
