@@ -21,6 +21,11 @@ Alternatively, you can develop on a physical device. Learn [how to enable develo
 
 Alternatively,  you can develop solely on a mac using VS for Mac. The Android emulator manager does not come installed with VS for Mac, but if you select Tools > Emulator Manager, you can easily download it. 
 
+### UWP Setup
+
+1. Re-evaluate your life by asking yourself why you are developing for UWP with Xamarin.
+2. If you absolutely have to develop for UWP with Xamarin, [follow this guide](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/platform/windows/installation/) for setting up UWP projects.
+
 ### Project set up walkthrough
 If you've made it this far, congrats! You're finally ready to actually do something. 
 
