@@ -1,4 +1,4 @@
-# Still very much a WIP 
+### Still under construction
 
 1. Prerequisites
 
