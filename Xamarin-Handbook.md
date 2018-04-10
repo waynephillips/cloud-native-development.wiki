@@ -3,7 +3,7 @@
 1. Prerequisites
 
     Open Visual Studio Installer and modify your installation. Check the Mobile development with .NET box and press Modify. This will probably take a while, and should not be done on the Dow network. Dow will block the download of the Android SDK, which is crucial for Android development. 
-[Image goes here]
+![](https://github.com/ChicagoDMC/development/docs/xamarin/images/handbook_vsinstaller.png)
 
 
 2. Android setup
@@ -31,12 +31,16 @@
 
     If you've made it this far, congrats! You're finally ready to actually do something. 
 
-    1. Open Visual Studio and select File > New > Project. [Image goes here]
+    1. Open Visual Studio and select File > New > Project. 
+![](https://github.com/ChicagoDMC/development/docs/xamarin/images/handbook_newproject.png)
     2. Select Cross-Platform App as the project type and enter your App name. Verify the location and solution options and press 'OK'.
-    3. Select a template and the platforms you'd like to develop for. Verify Xamarin.Forms is selected for the UI Technology and .NET Standard is selected for Code Sharing Strategy. Press OK. [Image goes here]
+    3. Select a template and the platforms you'd like to develop for. Verify Xamarin.Forms is selected for the UI Technology and .NET Standard is selected for Code Sharing Strategy. Press OK.
+![](https://github.com/ChicagoDMC/development/docs/xamarin/images/handbook_newproject2.png)]
     4. Go get a cup of coffee while the project is generated. This can take a couple minutes.
     5. You should have a new solution with a project for each selected platform (iOS, Android, etc.) and one shared project, which is where ~95% of your code will be. This project is called the PCL (Portable Class Library). 
-    6. In the top bar, select whichever platform project you'd like to run. If you've set up your Android emulator, you should see those listed in the drop down next to the selected project. If you've connected to a mac, you should see the available iphone simulators. [Images go here]
+    6. In the top bar, select whichever platform project you'd like to run. If you've set up your Android emulator, you should see those listed in the drop down next to the selected project. If you've connected to a mac, you should see the available iphone simulators.
+![](https://github.com/ChicagoDMC/development/docs/xamarin/images/handbook_runandroid.png)
+![](https://github.com/ChicagoDMC/development/docs/xamarin/images/handbook_runios.png)
     7. Run the project. You did it!
 
 5. Useful nuget packages
