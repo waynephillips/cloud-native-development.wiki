@@ -35,7 +35,7 @@
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/xamarin/images/handbook_newproject.png)
     2. Select Cross-Platform App as the project type and enter your App name. Verify the location and solution options and press 'OK'.
     3. Select a template and the platforms you'd like to develop for. Verify Xamarin.Forms is selected for the UI Technology and .NET Standard is selected for Code Sharing Strategy. Press OK.
-![](https://github.com/ChicagoDMC/development/blob/master/docs/xamarin/images/handbook_newproject2.png)]
+![](https://github.com/ChicagoDMC/development/blob/master/docs/xamarin/images/handbook_newproject2.png)
     4. Go get a cup of coffee while the project is generated. This can take a couple minutes.
     5. You should have a new solution with a project for each selected platform (iOS, Android, etc.) and one shared project, which is where ~95% of your code will be. This project is called the PCL (Portable Class Library). 
     6. In the top bar, select whichever platform project you'd like to run. If you've set up your Android emulator, you should see those listed in the drop down next to the selected project. If you've connected to a mac, you should see the available iphone simulators.
@@ -44,6 +44,17 @@
     7. Run the project. You did it!
 
 5. Useful nuget packages
+
+    [Akavache](https://github.com/akavache/Akavache) - Simple cross-platform caching
+    
+    [PCLStorage](https://github.com/dsplaisted/PCLStorage) - Interact with filesystem
+
+    [xLabs](https://github.com/XLabs/Xamarin-Forms-Labs) - Tons of controls, but no longer maintained
+
+    [Xamarin.Plugins](https://github.com/jamesmontemagno/Xamarin.Plugins) - Access hardware utilities like GPS, camera, connectivity status, permissions, etc. Also, James Montemagno is THE Xamarin dude, so [check out his blog](https://montemagno.com/tag/xamarin-forms/).
+
+    [Rg.Plugins.Popup](https://github.com/rotorgames/Rg.Plugins.Popup) - Popup page control
+    
 6. Troubleshooting common issues
 
     The following steps should be attempted when facing any issue, before troubleshooting further:
