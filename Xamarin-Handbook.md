@@ -56,20 +56,22 @@
     
 6. Troubleshooting common issues
 
-#### Most common issues 
+    **Most common issues**
+
     The following steps should be attempted when facing any issue, before troubleshooting further:
-    1. Clean the solution
-    2. Delete the bin & obj folders from all projects
-    3. Close Visual Studio
-    4. Open the project again and rebuild.
+
+        1. Clean the solution
+        2. Delete the bin & obj folders from all projects
+        3. Close Visual Studio
+        4. Open the project again and rebuild.
 
     These steps solve about 50% of build issues.
 
-#### I can't connect to the mac!
+    **I can't connect to the mac!**
 
-    1. Verify both machines are on the same network.
-    2. Open a terminal on the mac and enter ipconfig. Find the mac's IP address
-    3. Manually connect to the mac's IP address.
+        1. Verify both machines are on the same network.
+        2. Open a terminal on the mac and enter ipconfig. Find the mac's IP address
+        3. Manually connect to the mac's IP address.
 
 
 7. Links
