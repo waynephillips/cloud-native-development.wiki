@@ -23,7 +23,7 @@ Alternatively,  you can develop solely on a mac using VS for Mac. The Android em
 
 ### UWP Setup
 
-1. Re-evaluate your life by asking yourself why you are developing for UWP with Xamarin.
+1. Re-evaluate your life by asking yourself why you are developing for UWP with Xamarin.Forms.
 2. If you absolutely have to develop for UWP with Xamarin, [follow this guide](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/platform/windows/installation/) for setting up UWP projects.
 
 ### Project set up walkthrough
