@@ -24,8 +24,7 @@
     3. Install/Update Visual Studio for Mac to the latest version.
     4. [Follow the steps to connect to the mac from your windows machine](https://docs.microsoft.com/en-us/xamarin/ios/get-started/installation/windows/connecting-to-mac/).
 
-    Alternatively,  you can develop solely on a mac using VS for Mac. 
-    [Instructions on Android setup for Mac go here]
+    Alternatively,  you can develop solely on a mac using VS for Mac. The Android emulator manager does not come installed with VS for Mac, but if you select Tools > Emulator Manager, you can easily download it. 
 
 4. Project set up walkthrough
 
@@ -54,6 +53,8 @@
     [Xamarin.Plugins](https://github.com/jamesmontemagno/Xamarin.Plugins) - Access hardware utilities like GPS, camera, connectivity status, permissions, etc. Also, James Montemagno is THE Xamarin dude, so [check out his blog](https://montemagno.com/tag/xamarin-forms/).
 
     [Rg.Plugins.Popup](https://github.com/rotorgames/Rg.Plugins.Popup) - Popup page control
+
+    [Cdmc.Xamarin.Controls](https://github.com/ChicagoDMC/xamarin-controls) - Several simple controls developed by and for the Cdmc.
     
 6. Troubleshooting common issues
 
