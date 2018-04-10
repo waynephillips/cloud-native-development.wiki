@@ -1,5 +1,3 @@
-### 🚧 Still under construction 🚧 
-
 1. Prerequisites
 
     Open Visual Studio Installer and modify your installation. Check the Mobile development with .NET box and press Modify. This will probably take a while, and should not be done on the Dow network. Dow will block the download of the Android SDK, which is crucial for Android development. 
