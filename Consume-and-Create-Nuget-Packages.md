@@ -31,8 +31,21 @@ If your project is using VTS to build the project and release to Azure, then you
 _image_
 
 # Create Nuget Package
+
+## CI Package Creation in VSTS
+_Eventually this will be scripted out when a new repo is created for the purpose of creating a package_
+
+To publish a new package to the CDMC-Code-Share feed each time you make a commit to master, follow the steps below:
+1. Navigate to VSTS and locate the [NuGetPackages](https://dow-vsts.visualstudio.com/Market%20Sell/_build/index?_a=allDefinitions&path=%5CNuGetPackages%5C) directory.
+2. Add a new build.
+  * Source: GitHub
+  * Repository: ChicagoDMC/[RepoName] _you might have to click the ... and select **Load all repositories**_
+  * Default branch for manual and scheduled builds: master
+  * Click **Continue**
+_nuget_12_
+
 ## Manual Package
-To manually publish your package to the CDMC-Code-Share feed you can follow the steps below.
+To manually publish your package to the CDMC-Code-Share feed you can follow the steps below:
 
 ### Create package
 1. First you have to configure the package properties.  Select the **Project > Properties** menu command, then select the **Package** tab.
@@ -56,4 +69,3 @@ _image_
 
 #### Publish with nuget push
 
-## CI Package Creation in VSTS
