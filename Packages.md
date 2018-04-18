@@ -14,7 +14,7 @@ _Link to instructions on how to create and consume NPM_
 An internal Yeoman Generator for the CDMC to quickly get angular projects up and running. Scaffolds the ng-template package and runs through all config required for the project to run, plus hopefully more in the future!
 
 ## Nuget Packages
-_Link to instructions on how to create and consume Nuget_
+[Instructions](https://github.com/ChicagoDMC/development/wiki/Consume-and-Create-Nuget-Packages)
 
 ### B2BInvite
 **[Package](https://dow-vsts.visualstudio.com/Market%20Sell/_packaging?feed=CDMC-Code-Share&upstreamSource=local&package=B2BInvite&version=1.0.1&protocolType=NuGet&_a=package) | [Source](https://github.com/ChicagoDMC/B2BInvite)**
