@@ -15,6 +15,7 @@
 * [Infrastructure](https://github.com/ChicagoDMC/development/wiki/Infrastructure)
 * [Reference Architectures](https://github.com/ChicagoDMC/development/wiki/Reference-Architectures)
 * [Packages](https://github.com/ChicagoDMC/development/wiki/Packages)
+  * [Nuget Instructions](https://github.com/ChicagoDMC/development/wiki/Consume-and-Create-Nuget-Packages)
 * [Tech Design Diagrams](https://github.com/ChicagoDMC/development/wiki/Tech-Design-Diagram)
 
 # Team Work
