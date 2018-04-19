@@ -43,6 +43,40 @@ To publish a new package to the CDMC-Code-Share feed each time you make a commit
   * Default branch for manual and scheduled builds: master
   * Click **Continue**
 _nuget_12_
+3. Select the ASP.NET Core template _we will have to modify the tasks, but it gives us a good starting point_
+4. For the process select **Hosted VS2017**.  You can leave the parameters if you have a test project as well.
+_nuget_13_
+5. Add a new PowerShell Script (Replace [projectname] with the name of your project)
+_This script will get the build id from the project properties_
+  * **Type:** Inline Script
+  * **Inline Script:** ```$ProjTxt = gc "[projectname].csproj"
+$PackageVerPrefix = ($ProjTxt | Select-String "<Version>") -replace "<Version>","" -replace "</Version>","" -replace " ",""
+$PackageVersion = "$PackageVerPrefix.$($env:BUILD_BUILDID)"
+Write-Output "##vso[task.setvariable variable=PackageVersion;]$PackageVersion" ```
+_nuget_14_
+6. Leave the restore task as is
+7. Leave the build task as is
+8. Leave the test task if you have a test project
+9. We are going to change this task to the pack task.
+  * **Display Name:** Pack
+  * **Command:** Pack
+  * Leave path, configuration, and package folder as is
+  * Expand Pack options and change the Automatic package versioning to *Use an environment variable*
+  * **Environment variable:** ```PackageVersion```
+_nuget_15_
+10. Add a new .Net Core Task for the nuget push
+  * **Display Name:** Nuget Push
+  * **Command:** nuget push
+  * **Target feed:** CDMC-Code-Share
+_nuget_16_
+11. Delete the **Publish Artifact** task
+12. Go to the **Triggers** tab and select **Enable continuous integration**
+_nuget_17_
+12. Save your build
+
+### Update Package Version
+To update the SemVer number of your package simply open up the **Package** tab of your project and update the **Package version**.  The powershell script will scrap that number from there and use that as our package version and add the current build number to the end.
+_nuget_18_
 
 ## Manual Package
 To manually publish your package to the CDMC-Code-Share feed you can follow the steps below:
