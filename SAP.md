@@ -1,8 +1,10 @@
 # Transport Management
 _The following are the notes from Bill Pritchett on how to manage transports_
+**These instructions are still in rough draft and the first time that someone attempts to follow them please reach out to austin.kimmel@dowcorning.com and bpritchett@dow.com**
 
-Log into ```PXD``` via the SAP login
-Execute ```SM_CRM``` transaction
+
+* Log into ```PXD``` via the SAP login
+* Execute ```SM_CRM``` transaction
 
 Starts with Change Request
 Check the Approval assignment block
