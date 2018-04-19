@@ -13,6 +13,6 @@ _Create page and include the steps to use ionic locally_
 _Create page with instructions of how to get access to the Digatas wiki and link to that_
 
 ## SAP
-_Create page on how to request access to have development access in SAP and what all needs to be set up_
+Different procedures and process to work with SAP can be found [here](https://github.com/ChicagoDMC/development/wiki/SAP).
 
 ## Other
