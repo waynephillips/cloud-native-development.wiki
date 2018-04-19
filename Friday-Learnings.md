@@ -10,6 +10,7 @@ Here is where we can reflect on all of our friday learnings
 |-----|-----------|------|
 |4-20 |Austin     |Go over wiki and general info. Explain how to consume and create Nuget Packages|
 |     |Sean       |Go over code to access Sharepoint|
+|     |Eric       |YAML Builds & Pipeline as Code|
 |     |Eric,Nick,Austin,Alain|Go over api management|
 ***
 | Date| Presenter | Topic| 
