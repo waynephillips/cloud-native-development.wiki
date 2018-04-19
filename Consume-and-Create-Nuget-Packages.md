@@ -115,4 +115,8 @@ To manually publish your package to the CDMC-Code-Share feed you can follow the 
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/nuget/nuget_11.PNG)
 
 #### Publish with nuget push
-
+1. Navigate to where the .nupkg file was created
+2. Run the following command
+```
+dotnet nuget push [nupkg file name] -k [API Key] -s https://dow-vsts.pkgs.visualstudio.com/_packaging/CDMC-Code-Share/nuget/v3/index.json
+```
