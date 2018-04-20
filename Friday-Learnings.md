@@ -3,7 +3,7 @@ Here is where we can reflect on all of our friday learnings
 
 | Technology | Members | Notes | Presentation Date |
 |------------|---------|-------|-------------------|
-|Nuget|Austin|Build out the steps of creating/consuming Nuget Packages|End of April [ ]
+|Nuget|Austin|Build out the steps of creating/consuming Nuget Packages| <ul><li>- [x] April</li></ul>
 
 # Bi-Weekly Developer Lunch and Learn Topics
 ### Future Topics
