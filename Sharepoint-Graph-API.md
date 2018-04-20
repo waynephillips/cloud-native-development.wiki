@@ -1,6 +1,6 @@
 Intro
 ----------
-TODO
+You could use SharePoint as a backend for a simple app. You could use a SharePoint List like a table or database. You can store files in here. You can use it as a simple content management system or Admin website to manage information.  
 
 Links
 -------------
@@ -25,8 +25,12 @@ The Document Libraries (Files/Drives)
 --------------------------------------
 `GET` https://graph.microsoft.com/v1.0/sites/workspaces.bsnconnect.com:/sites/AppFiles_FlexiblePkgAR:/drives
 
+Relationships and Links/Lookups
+--------------------------------
 
-JWT
-----
+Security and JWT
+------------------
+`AllSites.Read`
+
 
 
