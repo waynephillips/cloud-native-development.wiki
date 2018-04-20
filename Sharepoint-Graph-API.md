@@ -25,6 +25,10 @@ The Document Libraries (Files/Drives)
 --------------------------------------
 `GET` https://graph.microsoft.com/v1.0/sites/workspaces.bsnconnect.com:/sites/AppFiles_FlexiblePkgAR:/drives
 
+Filtering (OData)
+--------------------
+`?$select=id,name`
+
 Relationships and Links/Lookups
 --------------------------------
 
