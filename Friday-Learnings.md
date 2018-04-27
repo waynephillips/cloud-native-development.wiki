@@ -26,7 +26,7 @@ The first 5-10 minutes of each of these meetings will be dedicated to discussing
 ### 5-4
 | Presenter | Topic| 
 |-----------|------|
-|_Martin_   |_Intro to Bots_|
+|Martin     |🤖🤖🤖🤖🤖|
 |Alain      | |
 |Nick       |Go over Graph API|
 
