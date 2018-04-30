@@ -9,3 +9,25 @@ Here you will find the variety of technologies that are used across the center
 ## Backend, Databases, APIs, & Microservices
 
 ### [.Net Core](https://www.microsoft.com/net/learn/get-started/windows) | [Team .Net Core @ CDMC](https://github.com/orgs/ChicagoDMC/teams/net-core)
+
+## Vendors
+
+### Amazon
+| Name | Email | Expertise |
+| ---- | ----- | --------- |
+| Henry Doan | hdoan@amazon.com | Cloud |
+| Dan Shaver | danshave@amazon.com | Account |
+
+### Apple
+| Name | Email | Expertise |
+| ---- | ----- | --------- |
+| Tim Cook | tim.cook@apple.com | Nothing |
+
+
+### Microsoft
+| Name | Email | Expertise |
+| ---- | ----- | --------- |
+| Nick McCollum | nimccoll@microsoft.com | Everything development |
+| Delbert Murphy | delbertm@microsoft.com | Solutions architecture, data science |
+| Kajal Mukherjee | Kajal.Mukhopadhyaya@microsoft.com | Digital strategy |
+| Jeff Leigh | jeffryl@microsoft.com | General inquiries |
