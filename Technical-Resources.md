@@ -23,6 +23,12 @@ Here you will find the variety of technologies that are used across the center
 | ---- | ----- | --------- |
 | Tim Cook | tim.cook@apple.com | Nothing |
 
+### GitHub
+| Name | Email | Expertise |
+| ---- | ----- | --------- |
+| Michael Johnson | migarjo@github.com | DevOps |
+| Lucas Gravley | admiralawkbar@github.com | DevOps, Alkaline Trio |
+
 
 ### Microsoft
 | Name | Email | Expertise |
