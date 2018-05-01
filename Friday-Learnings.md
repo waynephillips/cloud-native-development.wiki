@@ -30,3 +30,8 @@ The first 5-10 minutes of each of these meetings will be dedicated to discussing
 |Alain      | |
 |Nick       |Go over Graph API|
 
+### 5-18
+| Presenter | Topic| 
+|-----------|------|
+|Prinu | Dow.Cdmc.Core|
+
