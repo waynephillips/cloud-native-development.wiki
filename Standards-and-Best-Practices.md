@@ -17,6 +17,8 @@ All code needs to pass code and style analysis before it can move to production.
 
 All requirements should be changed into a test case and when developing the test case should be created first.  This way over time all code will have a built in test to verify that the code is still working correctly
 
+***
+
 * [CheckMarx](https://github.com/ChicagoDMC/development/wiki/Checkmarx-VS-Plugin)
 
 All code needs to pass CheckMarx check prior to moving to production so that no security flaws are created
