@@ -7,7 +7,7 @@ Code should be analysed using the correct tool prior to moving into production t
 All application development by, or for, The Dow Chemical Company.
 
 ### Angular/Front End Development
-_Link on how to step up and use linter_
+[Static code analysis with TSLint and ESLint](https://github.com/ChicagoDMC/development/wiki/Linting)
 
 ### .Net
 _Link on how to set up code analysis_
