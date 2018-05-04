@@ -24,7 +24,7 @@ From lint-staged's readme:
 
 Ultimately this helps prevent "bad-code" from ever getting into your code-base in the first place!
 
-How is pre-commit linting done?
+### How is pre-commit linting done?
 
 Good news! If you're using the DMC angular template, pre-commit linting (via git hooks) are included off the bat! If you're interested in including pre-commit linting in a project that doesn't have it yet or you're not using the generator to start a new front-end, we recommend [checking this PR - where we add pre-commit linting to ng-generator](https://github.com/ChicagoDMC/generator-ng/pull/23)
 
