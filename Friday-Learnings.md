@@ -29,8 +29,8 @@ The first 5-10 minutes of each of these meetings will be dedicated to discussing
 | Presenter | Topic| 
 |-----------|------|
 |Erik  | Covalent|
-|Jared | Linter |
-|Alain      | |
+|Jared | Linting standards |
+|Alain      | Dow's new sandbox environment |
 
 
 ### 5-18
