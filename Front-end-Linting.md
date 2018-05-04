@@ -15,6 +15,17 @@ The [DMC angular template](https://github.com/ChicagoDMC/generator-ng) already h
 
 # Pre-commit linting
 
+Pre-commit linting consists of automated linting of your code whenever new code is added to your git repo (hence - pre-commit).
 
+Why do pre-commit linting?
 
+From lint-staged's readme:
+> Linting makes more sense when running before committing your code. By doing that you can ensure no errors are going into repository and enforce code style. But running a lint process on a whole project is slow and linting results can be irrelevant. Ultimately you only want to lint files that will be committed.
 
+Ultimately this helps prevent "bad-code" from ever getting into your code-base in the first place!
+
+How is pre-commit linting done?
+
+Good news! If you're using the DMC angular template, pre-commit linting (via git hooks) are included off the bat! If you're interested in including pre-commit linting in a project that doesn't have it yet or you're not using the generator to start a new front-end, we recommend [checking this PR - where we add pre-commit linting to ng-generator](https://github.com/ChicagoDMC/generator-ng/pull/23)
+
+For reference, pre-commit linting is done via using the popular and awesome [husky](https://github.com/typicode/husky) and [lint-staged](https://github.com/okonet/lint-staged) dependencies
