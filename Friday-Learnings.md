@@ -13,7 +13,9 @@ The first 5-10 minutes of each of these meetings will be dedicated to discussing
 |-----------|------|
 |Eric,Nick,Austin,Alain|Go over api management|
 |Jared | Npm |
-|Jared | Linter |
+|Nick       |Go over Graph API|
+|Austin| SAP|
+
 
 
 ### 4-20
@@ -26,8 +28,10 @@ The first 5-10 minutes of each of these meetings will be dedicated to discussing
 ### 5-4
 | Presenter | Topic| 
 |-----------|------|
+|Erik  | Covalent|
+|Jared | Linter |
 |Alain      | |
-|Nick       |Go over Graph API|
+
 
 ### 5-18
 | Presenter | Topic| 
