@@ -1,5 +1,3 @@
-# Code and Style Analysis
- 
 ## Description of Standard:
 Code should be analysed using the correct tool prior to moving into production to make sure that it is up to standard established by the DMC
  
