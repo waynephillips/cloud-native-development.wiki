@@ -17,7 +17,7 @@ The [DMC angular template](https://github.com/ChicagoDMC/generator-ng) already h
 
 Pre-commit linting consists of automated linting of your code whenever new code is added to your git repo (hence - pre-commit).
 
-Why do pre-commit linting?
+### Why do pre-commit linting?
 
 From lint-staged's readme:
 > Linting makes more sense when running before committing your code. By doing that you can ensure no errors are going into repository and enforce code style. But running a lint process on a whole project is slow and linting results can be irrelevant. Ultimately you only want to lint files that will be committed.
