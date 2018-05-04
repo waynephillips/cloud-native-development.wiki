@@ -12,7 +12,7 @@ The first 5-10 minutes of each of these meetings will be dedicated to discussing
 | Presenter | Topic| 
 |-----------|------|
 |Eric,Nick,Austin,Alain|Go over api management|
-|Jared | Npm |
+|Jared | Npm Package Creation |
 |Nick       |Go over Graph API|
 |Austin| SAP|
 
