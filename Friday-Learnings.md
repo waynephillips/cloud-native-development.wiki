@@ -26,7 +26,6 @@ The first 5-10 minutes of each of these meetings will be dedicated to discussing
 ### 5-4
 | Presenter | Topic| 
 |-----------|------|
-|Martin     |🤖🤖🤖 & [Durable Functions](https://docs.microsoft.com/en-us/azure/azure-functions/durable-functions-overview)|
 |Alain      | |
 |Nick       |Go over Graph API|
 
@@ -34,4 +33,5 @@ The first 5-10 minutes of each of these meetings will be dedicated to discussing
 | Presenter | Topic| 
 |-----------|------|
 |Prinu | Dow.Cdmc.Core|
+|Martin     |🤖🤖🤖 & [Durable Functions](https://docs.microsoft.com/en-us/azure/azure-functions/durable-functions-overview)|
 
