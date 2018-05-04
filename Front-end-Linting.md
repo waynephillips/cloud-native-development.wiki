@@ -7,9 +7,9 @@ The [DMC angular template](https://github.com/ChicagoDMC/generator-ng) already h
 
 * Typescript - Currently we extend off of both the tslint recommended ruleset and [codelyzer](https://github.com/mgechev/codelyzer) for angular projects, with some custom rules sprinkled in.
 
-* ESLint - We use ESLint's recommended ruleset
-
 [Our standardized TSLint config file is here](https://github.com/ChicagoDMC/generator-ng/blob/master/generators/app/templates/ng-template-core/ng-template/ClientApp/tslint.json)
+
+* ESLint - We use ESLint's recommended ruleset
 
 ### [Want to add or change a custom rule? - Open an issue in the generator](https://github.com/ChicagoDMC/generator-ng)
 
