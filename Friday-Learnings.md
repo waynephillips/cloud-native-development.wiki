@@ -11,7 +11,6 @@ The first 5-10 minutes of each of these meetings will be dedicated to discussing
 ### Future Topics
 | Presenter | Topic| 
 |-----------|------|
-|Jake | Unity and VR|
 |Eric,Nick,Austin,Alain|Go over api management|
 |Jared | Npm Package Creation |
 |Nick       |Go over Graph API|
@@ -37,6 +36,18 @@ The first 5-10 minutes of each of these meetings will be dedicated to discussing
 ### 5-18
 | Presenter | Topic| 
 |-----------|------|
-|Prinu | Dow.Cdmc.Core|
 |Martin     |🤖🤖🤖 & [Durable Functions](https://docs.microsoft.com/en-us/azure/azure-functions/durable-functions-overview)|
 
+### 6-1
+No meeting due to Keep Chicago Beautiful 
+
+### 6-15
+| Presenter | Topic| 
+|-----------|------|
+|Prinu | Dow.Cdmc.Core|
+|Jake | Unity and VR|
+
+### 6-29
+| Presenter | Topic| 
+|-----------|------|
+|DMC | Hackathon Road Show|
