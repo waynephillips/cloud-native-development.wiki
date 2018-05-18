@@ -15,6 +15,7 @@ The first 5-10 minutes of each of these meetings will be dedicated to discussing
 |Jared | Npm Package Creation |
 |Nick       |Go over Graph API|
 |Austin| SAP|
+|Kody & Damaso| VS Live Share |
 
 
 
