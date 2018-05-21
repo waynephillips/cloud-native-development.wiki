@@ -5,6 +5,8 @@ Here you will find different features of the infrastructure that is used at the 
 
 We leverage Azure Active Directory to handle authentication and identity management. If you are unfamiliar with AAD or concepts of modern authentication, here is an excellent starting point: [https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-authentication-scenarios](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-authentication-scenarios)
 
+See Code Samples [Here](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-code-samples)
+
 ## Logging
 ### .NET Core App Error Logging in Azure
 
