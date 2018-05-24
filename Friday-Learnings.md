@@ -38,7 +38,11 @@ The first 5-10 minutes of each of these meetings will be dedicated to discussing
 | Presenter | Topic| 
 |-----------|------|
 |Martin     |🤖🤖🤖 & [Durable Functions](https://docs.microsoft.com/en-us/azure/azure-functions/durable-functions-overview)|
-
+### 5-25
+| Presenter | Topic| 
+|-----------|------|
+|Haitam| Api management aka gateway overview & potential uses at the center.
+ [documentation to review before attending preferably](https://azure.microsoft.com/en-us/services/api-management/)
 ### 6-1
 No meeting due to Keep Chicago Beautiful 
 
