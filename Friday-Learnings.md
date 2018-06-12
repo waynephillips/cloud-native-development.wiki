@@ -16,6 +16,8 @@ The first 5-10 minutes of each of these meetings will be dedicated to discussing
 |Nick       |Go over Graph API|
 |Austin| SAP|
 |Kody & Damaso| VS Live Share |
+|Martin     |🤖🤖🤖 & [Durable Functions](https://docs.microsoft.com/en-us/azure/azure-functions/durable-functions-overview)|
+|Prinu | Dow.Cdmc.Core|
 
 
 
@@ -37,19 +39,20 @@ The first 5-10 minutes of each of these meetings will be dedicated to discussing
 ### 5-18
 | Presenter | Topic| 
 |-----------|------|
-|Martin     |🤖🤖🤖 & [Durable Functions](https://docs.microsoft.com/en-us/azure/azure-functions/durable-functions-overview)|
+|Martin     ||
+
 ### 5-25
 | Presenter | Topic| 
 |-----------|------|
 |Haitam| Api management aka gateway overview & potential uses at the center.
  [documentation to review before attending preferably](https://azure.microsoft.com/en-us/services/api-management/)
+
 ### 6-1
 No meeting due to Keep Chicago Beautiful 
 
 ### 6-15
 | Presenter | Topic| 
 |-----------|------|
-|Prinu | Dow.Cdmc.Core|
 |Jake | Unity and VR|
 
 ### 6-29
