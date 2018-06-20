@@ -19,6 +19,7 @@ The first 5-10 minutes of each of these meetings will be dedicated to discussing
 |Martin     |🤖🤖🤖 & [Durable Functions](https://docs.microsoft.com/en-us/azure/azure-functions/durable-functions-overview)|
 |Prinu | Dow.Cdmc.Core|
 |Team Goose Island| Shared PDF Service|
+|Jared| HTTP/2 :fire:|
 
 
 
