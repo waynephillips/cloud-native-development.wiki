@@ -16,3 +16,4 @@ _Create page with instructions of how to get access to the Digatas wiki and link
 Different procedures and process to work with SAP can be found [here](https://github.com/ChicagoDMC/development/wiki/SAP).
 
 ## Other
+[Git tips and tricks](https://github.com/ChicagoDMC/development/wiki/Git-Tips-and-Tricks)
