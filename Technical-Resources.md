@@ -1,5 +1,4 @@
-# Technical Resources
-Here you will find the variety of technologies that are used across the center
+We use a variety of different technologies, programming languages, and frameworks. Check them out below:
 
 ## Front-End, UI, & UX
 
