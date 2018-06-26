@@ -11,7 +11,7 @@ The first 5-10 minutes of each of these meetings will be dedicated to discussing
 ### Future Topics
 | Presenter | Topic| 
 |-----------|------|
-|Eric,Nick,Austin,Alain|Go over api management|
+|Eric & Haitam|Go over api management|
 |Jared | Npm Package Creation |
 |Nick       |Go over Graph API|
 |Austin| SAP|
@@ -60,5 +60,6 @@ No meeting due to Keep Chicago Beautiful
 ### 6-29
 | Presenter | Topic| 
 |-----------|------|
-|DMC | Hackathon Road Show|
 |Steve, Eric, Alain| DevOps POC (sprint review)|
+|DMC | Hackathon Road Show|
+
