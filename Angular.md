@@ -1,10 +1,7 @@
 Angular is the recommended front-end framework for web apps developed at the CDMC. Below you can find many resources to help with Angular Development:
 
-## CDMC Guides
-* [Angular - Deploying to an App Service](https://github.com/ChicagoDMC/development/wiki/Angular-%3A-Deploying-to-an-App-Service)
-
 ## Learn:
-* [Angular Tutorial]
+* [Angular Tutorial](https://angular.io/tutorial)
 
 ## Commonly Used Packages
 
