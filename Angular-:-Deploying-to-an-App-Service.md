@@ -5,7 +5,7 @@ During local development, you can build and run Angular with any of the _environ
 
 To avoid creating unnecessary build definitions in VSTS, we make use of environment transforms via token replacement when deploying to VSTS.
 
-### Configure token replacement in your application:
+### Configure Token Replacement in your Angular App:
   1. Create a new environment file, **environment.deploy.ts** with the following contents: 
       ```
       // The file contents for the current environment will overwrite these during build.
@@ -37,6 +37,10 @@ To avoid creating unnecessary build definitions in VSTS, we make use of environm
       }
       ```
       > Note: The scripts can be named/behave however you like, as long as it gives the VSTS build definition a way to build for the 'deploy' environment.
+
+
+### Configure Token Replacement in CI/CD :
+_things_
 
 ## Configuring Server Side Routing (Standalone Angular SPA)
 For a standalone SPA, the App Service running in Azure needs to know how to handle the Server style routing.
