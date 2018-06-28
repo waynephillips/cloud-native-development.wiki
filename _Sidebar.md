@@ -24,3 +24,4 @@
 # Team Work
 * [Github Skill Teams](https://github.com/ChicagoDMC/development/wiki/Github-Skill-Teams)
 * [Pair Programming](https://github.com/ChicagoDMC/development/wiki/Pair-Programming)
+# Business knowledge
