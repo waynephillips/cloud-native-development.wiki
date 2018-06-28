@@ -25,4 +25,4 @@
 * [Github Skill Teams](https://github.com/ChicagoDMC/development/wiki/Github-Skill-Teams)
 * [Pair Programming](https://github.com/ChicagoDMC/development/wiki/Pair-Programming)
 # Business knowledge
-*[SAP BW from Sales Planning](https://github.com/ChicagoDMC/sales-planning/wiki/Business-Knowledge)
+* [SAP BW from Sales Planning](https://github.com/ChicagoDMC/sales-planning/wiki/Business-Knowledge)
