@@ -2,7 +2,26 @@
 _This has to be done using IE, doesn't work in Edge/Chrome/Modern browsers_
 * Navigate to the [Diamond System Roles Access Management](http://requestcenter.jvservices.com/RequestCenter/myservices/navigate.do?query=orderform&sid=315&layout=&userid_for_service_search=194587&)
   * _If the link doesn't work search Request Center. Click "Diamond Systems Access Request" in the top right cell. Click "Request" link that is on the far right side of the Services box_
-*  
+*  You should see your information appear listing your Manager/Supervisor and your Existing Roles
+![](https://github.com/ChicagoDMC/development/blob/master/docs/images/sap/sap_change_1.PNG)
+
+* Click on the "Add new roles" in the Request Type
+1. Select "Browse work process and sub work process"
+2. Select "Manage Information" for the work process
+3. Select "Non Prod" for the Sub Work Process"
+4. Select "Change Developer" for the Role Name
+5. Click "Add request to the list for submitting"
+6. Repeat steps 1-5 for "Change Manager"_This role may be limited to a certain number for the center_, "Change Requester", and "Change Tester"
+![](https://github.com/ChicagoDMC/development/blob/master/docs/images/sap/sap_change_2.PNG)
+
+* Click the "Submit Order" at the bottom of the screen to complete your request
+![](https://github.com/ChicagoDMC/development/blob/master/docs/images/sap/sap_change_3.PNG)
+
+# Defect Creation Process
+A defect has to be created so that the work done to move the changes into production can be tracked.
+* Navigate to [Application Lifecycle Management](http://downeapvm072:8080/qcbin/start_a.jsp).
+* Enter your uid and network password
+* Click Authenticate and leave the Domain and Project as what came through.
 
 _The following are the notes from Bill Pritchett on how to manage transports_
 **These instructions are still in rough draft and the first time that someone attempts to follow them please reach out to austin.kimmel@dowcorning.com and bpritchett@dow.com**
