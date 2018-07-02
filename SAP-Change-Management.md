@@ -24,6 +24,31 @@ A defect has to be created so that the work done to move the changes into produc
 * Click Authenticate and leave the Domain and Project as what came through.
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/sap/sap_change_4.PNG)
 
+* Click "New Defect"
+![](https://github.com/ChicagoDMC/development/blob/master/docs/images/sap/sap_change_5.PNG)
+* Fill out the following information:
+  * **Defect Status:** Fix Required
+  * **Workstream:** Market Sell
+  * **Business Process/ Area:** Pricing _This will become DMC once it is added_
+  * **Defect Category:** Enhancement
+  * **Defect Severity:** S3-Moderate
+  * **Priority:** P3-Medium
+  * **Assigned To:** Select your ID _You will change it when you are ready to move the change to TRD_
+  * **Assigned Team:** Market Sell
+  * **Region:** North America
+  * **System:** ECC
+  * **Environment / Client:** PRD - 500
+  * **Detected in Test Stage:** IBW
+  * **Detected in Release:** Production Target Phase
+  * **Summary:** _Add a summary of the changes that are being made_
+* Switch to the "Production" tab
+  * **Description of Change:** _Give a short description of the change_
+  * **Change Document Number:** _Leave blank, will fill in once CR is created below_
+  * **Migration Requestor:** _Put yourself_
+  * **Production Approver:** _Put yourself or whoever will approve production_
+  * **Production Target Date:** _Date you want the change to move to production, moves on Thursday at 5pm EST_
+
+
 _The following are the notes from Bill Pritchett on how to manage transports_
 **These instructions are still in rough draft and the first time that someone attempts to follow them please reach out to austin.kimmel@dowcorning.com and bpritchett@dow.com**
 
