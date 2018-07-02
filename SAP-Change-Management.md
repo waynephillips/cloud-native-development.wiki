@@ -1,4 +1,9 @@
-# Change Management
+# Access needed to complete the Change Management Process
+_This has to be done using IE, doesn't work in Edge/Chrome/Modern browsers_
+* Navigate to the [Diamond System Roles Access Management](http://requestcenter.jvservices.com/RequestCenter/myservices/navigate.do?query=orderform&sid=315&layout=&userid_for_service_search=194587&)
+  * _If the link doesn't work search Request Center. Click "Diamond Systems Access Request" in the top right cell. Click "Request" link that is on the far right side of the Services box_
+*  
+
 _The following are the notes from Bill Pritchett on how to manage transports_
 **These instructions are still in rough draft and the first time that someone attempts to follow them please reach out to austin.kimmel@dowcorning.com and bpritchett@dow.com**
 
