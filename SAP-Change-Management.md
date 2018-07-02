@@ -22,6 +22,7 @@ A defect has to be created so that the work done to move the changes into produc
 * Navigate to [Application Lifecycle Management](http://downeapvm072:8080/qcbin/start_a.jsp).
 * Enter your uid and network password
 * Click Authenticate and leave the Domain and Project as what came through.
+![](https://github.com/ChicagoDMC/development/blob/master/docs/images/sap/sap_change_4.PNG)
 
 _The following are the notes from Bill Pritchett on how to manage transports_
 **These instructions are still in rough draft and the first time that someone attempts to follow them please reach out to austin.kimmel@dowcorning.com and bpritchett@dow.com**
