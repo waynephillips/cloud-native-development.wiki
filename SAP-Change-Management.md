@@ -49,6 +49,12 @@ A defect has to be created so that the work done to move the changes into produc
   * **Production Target Date:** _Date you want the change to move to production, moves on Thursday at 5pm EST_
 
 
+# Change Request/Change Document/Transport Request Creation
+_Now a change request has to be created that will contain the Change Document that will create the Transport Requests that will be used to move the SAP changes_
+* Navigate to [Change Request Management](https://pxd.dow.com:8232/sap(bD1lbiZjPTEwMCZkPW1pbg==)/bc/bsp/sap/crm_ui_start/default.htm) _If the link doesn't work you have to go to PXD via the sap guid and then use SM_CRM transaction_
+* Click the "Request for Change" link under the "Change Request Management" tab
+
+
 _The following are the notes from Bill Pritchett on how to manage transports_
 **These instructions are still in rough draft and the first time that someone attempts to follow them please reach out to austin.kimmel@dowcorning.com and bpritchett@dow.com**
 
