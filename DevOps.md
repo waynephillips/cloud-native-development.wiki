@@ -1,8 +1,11 @@
 This page will soon contain documentation to help you perform DevOps related activities, such as:
 
+* Project startup
 * Provisioning your cloud resources
-* Deploying your application
-* Configuring your application
+* Builds
+* Releases - deploying and configuring your app
+* Azure resource notes and documentation
+* List of DevOps enabled services
 
 Go to the [devops repository](https://github.com/ChicagoDMC/devops) to:
 
