@@ -57,6 +57,7 @@ _Now a change request has to be created that will contain the Change Document th
 
 * General Data
   * **Description:** Add a valid description of your changes
+  * **Sold-To Party:** Click the search box and then do an open search.  Select 113, The Dow Chemical Company.
   * **Change Manager:** Add yourself if you are a change manager or a valid change manager from the DMC
 * Category
   * **Change Type:** Standard Change
@@ -71,5 +72,27 @@ Now that everything has been set up you can start moving the change request thro
 * Under "Actions" click "Set Request for Change to "Validation".  Save the changes
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/sap/sap_change_10.PNG)
 
+* In the Change Planning section, change the Approval Procedure to "Change Request Approval Procedure"
+![](https://github.com/ChicagoDMC/development/blob/master/docs/images/sap/sap_change_11.PNG)
 
+* Under "Actions" click "Release for Approval". Save the changes
+![](https://github.com/ChicagoDMC/development/blob/master/docs/images/sap/sap_change_12.PNG)
  
+* Scroll down to the Implementation Data
+* Click the search box next to the Change Cycle/Phase.  Select WAVE2018 Support
+![](https://github.com/ChicagoDMC/development/blob/master/docs/images/sap/sap_change_13.PNG)
+
+* Scroll down to Scope
+  * Select "Normal Change ZMMJ" as the transaction type title.
+  * Click the search button in the configuration item.
+  * Search on VRX and select VRX 0020268915 500. _This might change for next year_
+![](https://github.com/ChicagoDMC/development/blob/master/docs/images/sap/sap_change_14.PNG)
+
+* Scroll down to Approval
+  * Select Approved for the Activity
+  * Enter in approval comments
+![](https://github.com/ChicagoDMC/development/blob/master/docs/images/sap/sap_change_15.PNG)
+
+* Save changes
+* Under Action select "Release for Development"
+
