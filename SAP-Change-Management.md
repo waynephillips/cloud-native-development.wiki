@@ -4,7 +4,7 @@ _This has to be done using IE, doesn't work in Edge/Chrome/Modern browsers_
   * _If the link doesn't work search Request Center. Click "Diamond Systems Access Request" in the top right cell. Click "Request" link that is on the far right side of the Services box_
 *  You should see your information appear listing your Manager/Supervisor and your Existing Roles
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/sap/sap_change_1.PNG)
-
+![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_1.PNG)
 * Click on the "Add new roles" in the Request Type
 1. Select "Browse work process and sub work process"
 2. Select "Manage Information" for the work process
