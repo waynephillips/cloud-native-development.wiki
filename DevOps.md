@@ -1,6 +1,6 @@
 This page will soon contain documentation to help you perform DevOps related activities, such as:
 
-* [Project startup](devops-project-startup)
+* [Project startup](Project-Startup)
 * Provisioning your cloud resources
 * Builds
 * Releases - deploying and configuring your app
