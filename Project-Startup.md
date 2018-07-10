@@ -4,7 +4,7 @@ Here are some steps for quickly starting up a new development project.
 
 In VSTS, queue the build [Create and Initialize GitHub Repo](https://dow-vsts.visualstudio.com/Market%20Sell/_build/index?context=allDefinitions&path=%5C&definitionId=325). Set `RepoName` in the queue build dialog.
 
-GitHub repo created, with: 
+When it completes, a GitHub repository will be created with: 
 
 * Branch policies set on master 
 * VSTS YAML build file created with Checkmarx scan 
