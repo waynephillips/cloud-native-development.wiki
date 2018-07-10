@@ -17,6 +17,9 @@ _This has to be done using IE, doesn't work in Edge/Chrome/Modern browsers_
 * Click the "Submit Order" at the bottom of the screen to complete your request
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_3.PNG)
 
+## Request Access to Application Lifecycle Management
+**TBD**
+
 # Defect Creation Process
 A defect has to be created so that the work done to move the changes into production can be tracked.
 * Navigate to [Application Lifecycle Management](http://downeapvm072:8080/qcbin/start_a.jsp).
