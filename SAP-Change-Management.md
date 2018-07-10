@@ -50,6 +50,7 @@ A defect has to be created so that the work done to move the changes into produc
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/sap/sap_change_6.PNG)
 
 # Change Request/Change Document/Transport Request Creation
+## Change Request
 _Now a change request has to be created that will contain the Change Document that will create the Transport Requests that will be used to move the SAP changes_
 * Navigate to [Change Request Management](https://pxd.dow.com:8232/sap(bD1lbiZjPTEwMCZkPW1pbg==)/bc/bsp/sap/crm_ui_start/default.htm) _If the link doesn't work you have to go to PXD via the sap guid and then use SM_CRM transaction_
 * Click the "Request for Change" link under the "Change Request Management" tab
@@ -95,4 +96,49 @@ Now that everything has been set up you can start moving the change request thro
 
 * Save changes
 * Under Action select "Release for Development"
+
+* At this time a change document will be created.  Navigate to the scope and click on the transaction number
+![](https://github.com/ChicagoDMC/development/blob/master/docs/images/sap/sap_change_16.PNG)
+
+## Change Document
+![](https://github.com/ChicagoDMC/development/blob/master/docs/images/sap/sap_change_17.PNG)
+* The change document will start off in view mode, you have to click the edit button at the top
+* Go to actions and select "Set In Development". Click save
+* In the transport management section, click the Transport Request
+![](https://github.com/ChicagoDMC/development/blob/master/docs/images/sap/sap_change_18.PNG)
+
+* Leave "Short Description" and "System and Client" as is.
+* Deselect "Customizing Request"
+* Change "Request Owner" and "User" to the RICEF developer doing the actual work.
+* Click Create and then save the Change Document.
+![](https://github.com/ChicagoDMC/development/blob/master/docs/images/sap/sap_change_19.PNG)
+
+## Transport Request
+* The Transport request is now created.  You don't have to do anything with that, the RICEF developer will just attach their changes to that. 
+*Copy the Transport Request number and send to the RICEF developer
+
+* Go back into the Defect created and add the Transport Number to the Transport List
+![](https://github.com/ChicagoDMC/development/blob/master/docs/images/sap/sap_change_20.PNG)
+
+# Move Changes
+## To TRD (Test)
+* After the changes have been attached to the transport request, go to the Change Document created in [Change Request Management](https://pxd.dow.com:8232/sap(bD1lbiZjPTEwMCZkPW1pbg==)/bc/bsp/sap/crm_ui_start/default.htm)
+* Select Pass Normal Change to Test under Actions
+![](https://github.com/ChicagoDMC/development/blob/master/docs/images/sap/sap_change_21.PNG)
+
+* Go into the defect created in [Application Lifecycle Management](http://downeapvm072:8080/qcbin/start_a.jsp) and assign the defect to TM-SCM team.
+![](https://github.com/ChicagoDMC/development/blob/master/docs/images/sap/sap_change_22.PNG)
+
+## To PRD (Prod)
+* Go into the defect created in Application Lifecycle Management](http://downeapvm072:8080/qcbin/start_a.jsp)
+* Fill out the Production tab.
+  * Defects for review at the IBW call need to have the following fields populated in ALM to be selected:
+  * Defect Status: Migration to production ready for CAB
+  * Assigned to (6A) field: cab - change advisory board
+  * Production Target Date: Set to IBW Review Meeting Date
+  * Target Phase: Production > IBW
+![](https://github.com/ChicagoDMC/development/blob/master/docs/images/sap/sap_change_22.PNG)
+![](https://github.com/ChicagoDMC/development/blob/master/docs/images/sap/sap_change_CAB.PNG)
+
+* Attend the IBW [meeting](https://dow.webex.com/dow/j.php?MTID=m279241673eaad05d51c5b94935682dd3) _contact Eric Friedeberg if meeting is incorrect_ and explain the changes.
 
