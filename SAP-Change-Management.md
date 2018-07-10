@@ -11,7 +11,7 @@ _This has to be done using IE, doesn't work in Edge/Chrome/Modern browsers_
 3. Select "Non Prod" for the Sub Work Process"
 4. Select "Change Developer" for the Role Name
 5. Click "Add request to the list for submitting"
-6. Repeat steps 1-5 for "Change Manager"_This role may be limited to a certain number for the center_, "Change Requester", and "Change Tester"
+6. Repeat steps 1-5 for "Change Manager"_(This role may be limited to a certain number for the center)_ , "Change Requester", and "Change Tester"
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_2.PNG)
 
 * Click the "Submit Order" at the bottom of the screen to complete your request
@@ -74,6 +74,7 @@ Now that everything has been set up you can start moving the change request thro
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_10.PNG)
 
 * In the Change Planning section, change the Approval Procedure to "Change Request Approval Procedure"
+
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_11.PNG)
 
 * Under "Actions" click "Release for Approval". Save the changes
@@ -115,7 +116,7 @@ Now that everything has been set up you can start moving the change request thro
 
 ## Transport Request
 * The Transport request is now created.  You don't have to do anything with that, the RICEF developer will just attach their changes to that. 
-*Copy the Transport Request number and send to the RICEF developer
+* Copy the Transport Request number and send to the RICEF developer
 
 * Go back into the Defect created and add the Transport Number to the Transport List
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_20.PNG)
@@ -140,5 +141,5 @@ Now that everything has been set up you can start moving the change request thro
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_22.PNG)
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_CAB.PNG)
 
-* Attend the IBW [meeting](https://dow.webex.com/dow/j.php?MTID=m279241673eaad05d51c5b94935682dd3) _contact Eric Friedeberg if meeting is incorrect_ and explain the changes.
+* Attend the IBW [meeting](https://dow.webex.com/dow/j.php?MTID=m279241673eaad05d51c5b94935682dd3) _(contact Eric Friedeberg if meeting is incorrect)_ and explain the changes.
 
