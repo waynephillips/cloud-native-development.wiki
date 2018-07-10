@@ -13,8 +13,8 @@ _Create page and include the steps to use ionic locally_
 _Create page with instructions of how to get access to the Digatas wiki and link to that_
 
 ## SAP
-[SAP Tips and Tricks](https://github.com/ChicagoDMC/development/wiki/SAP).
-Instructions on how to move and manage changes in SAP can be found [here](https://github.com/ChicagoDMC/development/wiki/SAP-Change-Management)
+* [SAP Tips and Tricks](https://github.com/ChicagoDMC/development/wiki/SAP).
+* Instructions on how to move and manage changes in SAP can be found [here](https://github.com/ChicagoDMC/development/wiki/SAP-Change-Management)
 
 ## Other
 [Git tips and tricks](https://github.com/ChicagoDMC/development/wiki/Git-Tips-and-Tricks)
