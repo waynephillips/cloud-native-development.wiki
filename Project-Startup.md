@@ -19,12 +19,12 @@ Note: This build needs to have a specific name to match the GitHub pull request 
 
 1. Create build in VSTS
 2. Set Sources to GitHub, with default branch set to 'master'
-3. Name: `<repository-name> CI`
+3. **[Important!]** Name: `<repository-name> CI`
 4. Select YAML build, and select the `.vsts-ci.yml` file at the root of your repository.
 5. Click on the Triggers section of the build
   * No need to override the CI trigger. Should be set appropriately in YAML. (Except that batching changes is not currently available in the YAML builds. If you are seeing simultaneous builds on the same branch, you may need to customize this after all, for now.)
   * Enable PR trigger
-    * **Important:** Include filter on master branch 
+    * **[Important!]** Include filter on master branch 
 6. Save
 
 # Next Steps
