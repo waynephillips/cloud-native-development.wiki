@@ -27,7 +27,7 @@ Follow instructions here: https://workspace.bsnconnect.com/sites/NEA/itt/Lists/Q
 
 # Defect Creation Process
 A defect has to be created so that the work done to move the changes into production can be tracked.
-* Navigate to [Application Lifecycle Management](http://downeapvm072:8080/qcbin/start_a.jsp).
+* Navigate to [Application Lifecycle Management](http://downeapvm072:8080/qcbin/start_a.jsp) in IE.
 
 
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_4.PNG)
@@ -41,6 +41,7 @@ A defect has to be created so that the work done to move the changes into produc
 
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_6.PNG)
 * Fill out the following information:
+   * **Summary:** _Add a title of the changes that are being made_ (This is at the top of screen and is easy to overlook)
   * **Defect Status:** Fix Required
   * **Workstream:** Market Sell
   * **Business Process/ Area:** Pricing _This will become DMC once it is added_
@@ -54,19 +55,19 @@ A defect has to be created so that the work done to move the changes into produc
   * **Environment / Client:** PRD - 500
   * **Detected in Test Stage:** IBW
   * **Detected in Release:** Production Target Phase
-  * **Summary:** _Add a summary of the changes that are being made_
+ 
 * Switch to the "Production" tab
   * **Description of Change:** _Give a short description of the change_
   * **Change Document Number:** _Leave blank, will fill in once CR is created below_
   * **Migration Requestor:** _Put yourself_
   * **Production Approver:** _Put yourself or whoever will approve production_
   * **Production Target Date:** _Date you want the change to move to production, moves on Thursday at 5pm EST_
-
+* Click submit
 
 # Change Request/Change Document/Transport Request Creation
 ## Change Request
 _Now a change request has to be created that will contain the Change Document that will create the Transport Requests that will be used to move the SAP changes_
-* Navigate to [Change Request Management](https://pxd.dow.com:8232/sap(bD1lbiZjPTEwMCZkPW1pbg==)/bc/bsp/sap/crm_ui_start/default.htm) _If the link doesn't work you have to go to PXD via the sap guid and then use SM_CRM transaction_
+* Navigate to [Change Request Management](https://pxd.dow.com:8232/sap(bD1lbiZjPTEwMCZkPW1pbg==)/bc/bsp/sap/crm_ui_start/default.htm) in IE _If the link doesn't work you have to go to PXD via the sap guid and then use SM_CRM transaction_
 
 
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_7.PNG)
@@ -78,6 +79,8 @@ _Now a change request has to be created that will contain the Change Document th
   * **Description:** Add a valid description of your changes
   * **Sold-To Party:** Click the search box and then do an open search.  Select 113, The Dow Chemical Company.
   * **Change Manager:** Add yourself if you are a change manager or a valid change manager from the DMC
+* Processing Data
+  * **Priority:** 3 - Medium
 * Category
   * **Change Type:** Standard Change
   * **Process/Work:** MS
@@ -107,10 +110,11 @@ Now that everything has been set up you can start moving the change request thro
 
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_13.PNG)
 * Click the search box next to the Change Cycle/Phase.  Select WAVE2018 Support
+* Save changes
 
 * Scroll down to Scope
 
-
+* Click the Insert button
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_14.PNG)
   * Select "Normal Change ZMMJ" as the transaction type title.
   * Click the search button in the configuration item.
@@ -183,4 +187,10 @@ Now that everything has been set up you can start moving the change request thro
 
 
 * Attend the IBW [meeting](https://dow.webex.com/dow/j.php?MTID=m279241673eaad05d51c5b94935682dd3) _(contact Eric Friedeberg if meeting is incorrect)_ and explain the changes.
+
+# Common Issues
+## Random Warnings
+A lot of times if you get random warnings the Action --> "Recheck Request for Change" will actually fix the issues.
+
+## 
 
