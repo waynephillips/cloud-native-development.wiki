@@ -33,7 +33,7 @@ Fill out the form with the following information:
 * **QC Project:** DIAMOND_SYSTEMS_Prod_Support
 * **Team:** Market Sell
 * **Comments:** _Optional_
-* **Submission Date: ** Select current date
+* **Submission Date:** Select current date
 Click Save
 
 
