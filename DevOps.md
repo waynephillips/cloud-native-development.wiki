@@ -1,9 +1,9 @@
 This page will soon contain documentation to help you perform DevOps related activities, such as:
 
 * [Project startup](Project-Startup)
+* Customizing your builds
 * Provisioning your cloud resources
-* Builds
-* Releases - deploying and configuring your app
+* [Configure the Release](vsts-application-release) to deploy and configure your app
 * Azure resource notes and documentation
 * List of DevOps enabled services
 
