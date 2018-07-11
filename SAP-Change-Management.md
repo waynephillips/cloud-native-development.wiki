@@ -18,7 +18,7 @@ _This has to be done using IE, doesn't work in Edge/Chrome/Modern browsers_
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_3.PNG)
 
 ## Request Access to Application Lifecycle Management
-**TBD**
+Follow instructions here: https://workspace.bsnconnect.com/sites/NEA/itt/Lists/QualityCenterAccessRequestForm/MyItems.aspx
 
 # Defect Creation Process
 A defect has to be created so that the work done to move the changes into production can be tracked.
