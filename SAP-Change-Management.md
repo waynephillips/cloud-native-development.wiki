@@ -190,7 +190,16 @@ Now that everything has been set up you can start moving the change request thro
 
 # Common Issues
 ## Random Warnings
-A lot of times if you get random warnings the Action --> "Recheck Request for Change" will actually fix the issues.
+### Issue
+Random warnings
+### Solution
+Sometimes the Action --> "Recheck Request for Change" will actually fix the issues.
 
-## 
+## Access Issue
+### Issue
+![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_24.PNG)
+### Solution
+Make sure that all of your access request have been completed and that you have Change Developer, Change Manager, Change Requester, and Change Tester role.  You can check via the [Diamond System Roles Access Management](http://requestcenter.jvservices.com/RequestCenter/myservices/navigate.do?query=orderform&sid=315&layout=&userid_for_service_search=194587&)
+
+
 
