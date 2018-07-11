@@ -2,9 +2,11 @@
 _This has to be done using IE, doesn't work in Edge/Chrome/Modern browsers_
 * Navigate to the [Diamond System Roles Access Management](http://requestcenter.jvservices.com/RequestCenter/myservices/navigate.do?query=orderform&sid=315&layout=&userid_for_service_search=194587&)
   * _If the link doesn't work search Request Center. Click "Diamond Systems Access Request" in the top right cell. Click "Request" link that is on the far right side of the Services box_
-*  You should see your information appear listing your Manager/Supervisor and your Existing Roles
-![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_1.PNG)
 
+![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_1.PNG)
+*  You should see your information appear listing your Manager/Supervisor and your Existing Roles
+
+![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_2.PNG)
 * Click on the "Add new roles" in the Request Type
 1. Select "Browse work process and sub work process"
 2. Select "Manage Information" for the work process
@@ -12,10 +14,10 @@ _This has to be done using IE, doesn't work in Edge/Chrome/Modern browsers_
 4. Select "Change Developer" for the Role Name
 5. Click "Add request to the list for submitting"
 6. Repeat steps 1-5 for "Change Manager"_(This role may be limited to a certain number for the center)_ , "Change Requester", and "Change Tester"
-![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_2.PNG)
 
-* Click the "Submit Order" at the bottom of the screen to complete your request
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_3.PNG)
+* Click the "Submit Order" at the bottom of the screen to complete your request
+
 
 ## Request Access to Application Lifecycle Management
 Follow instructions here: https://workspace.bsnconnect.com/sites/NEA/itt/Lists/QualityCenterAccessRequestForm/MyItems.aspx
@@ -23,12 +25,15 @@ Follow instructions here: https://workspace.bsnconnect.com/sites/NEA/itt/Lists/Q
 # Defect Creation Process
 A defect has to be created so that the work done to move the changes into production can be tracked.
 * Navigate to [Application Lifecycle Management](http://downeapvm072:8080/qcbin/start_a.jsp).
+
+![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_4.PNG)
 * Enter your uid and network password
 * Click Authenticate and leave the Domain and Project as what came through.
-![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_4.PNG)
 
-* Click "New Defect"
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_5.PNG)
+* Click "New Defect"
+
+![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_6.PNG)
 * Fill out the following information:
   * **Defect Status:** Fix Required
   * **Workstream:** Market Sell
@@ -50,15 +55,17 @@ A defect has to be created so that the work done to move the changes into produc
   * **Migration Requestor:** _Put yourself_
   * **Production Approver:** _Put yourself or whoever will approve production_
   * **Production Target Date:** _Date you want the change to move to production, moves on Thursday at 5pm EST_
-![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_6.PNG)
+
 
 # Change Request/Change Document/Transport Request Creation
 ## Change Request
 _Now a change request has to be created that will contain the Change Document that will create the Transport Requests that will be used to move the SAP changes_
 * Navigate to [Change Request Management](https://pxd.dow.com:8232/sap(bD1lbiZjPTEwMCZkPW1pbg==)/bc/bsp/sap/crm_ui_start/default.htm) _If the link doesn't work you have to go to PXD via the sap guid and then use SM_CRM transaction_
-* Click the "Request for Change" link under the "Change Request Management" tab
-![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_7.PNG)
 
+![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_7.PNG)
+* Click the "Request for Change" link under the "Change Request Management" tab
+
+![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_8.PNG)
 * General Data
   * **Description:** Add a valid description of your changes
   * **Sold-To Party:** Click the search box and then do an open search.  Select 113, The Dow Chemical Company.
@@ -67,62 +74,69 @@ _Now a change request has to be created that will contain the Change Document th
   * **Change Type:** Standard Change
   * **Process/Work:** MS
   * **Sub-Process:** Digital Marketplace Ctr
-![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_8.PNG)
 
-* Description of change
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_9.PNG)
+* **Description of change:** Explain the changes in as much detail that is needed
+
 
 Now that everything has been set up you can start moving the change request through the different gates.
-* Under "Actions" click "Set Request for Change to "Validation".  Save the changes
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_10.PNG)
-
-* In the Change Planning section, change the Approval Procedure to "Change Request Approval Procedure"
+* Under "Actions" click "Set Request for Change to "Validation".  Save the changes
 
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_11.PNG)
+* In the Change Planning section, change the Approval Procedure to "Change Request Approval Procedure"
 
-* Under "Actions" click "Release for Approval". Save the changes
+
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_12.PNG)
+* Under "Actions" click "Release for Approval". Save the changes
  
 * Scroll down to the Implementation Data
-* Click the search box next to the Change Cycle/Phase.  Select WAVE2018 Support
+
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_13.PNG)
+* Click the search box next to the Change Cycle/Phase.  Select WAVE2018 Support
 
 * Scroll down to Scope
+
+![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_14.PNG)
   * Select "Normal Change ZMMJ" as the transaction type title.
   * Click the search button in the configuration item.
   * Search on VRX and select VRX 0020268915 500. _This might change for next year_
-![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_14.PNG)
+
 
 * Scroll down to Approval
+
+![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_15.PNG)
   * Select Approved for the Activity
   * Enter in approval comments
-![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_15.PNG)
 
 * Save changes
 * Under Action select "Release for Development"
 
-* At this time a change document will be created.  Navigate to the scope and click on the transaction number
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_16.PNG)
+* At this time a change document will be created.  Navigate to the scope and click on the transaction number
 
 ## Change Document
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_17.PNG)
 * The change document will start off in view mode, you have to click the edit button at the top
+
+
+![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_18.PNG)
 * Go to actions and select "Set In Development". Click save
 * In the transport management section, click the Transport Request
-![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_18.PNG)
 
+![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_19.PNG)
 * Leave "Short Description" and "System and Client" as is.
 * Deselect "Customizing Request"
 * Change "Request Owner" and "User" to the RICEF developer doing the actual work.
 * Click Create and then save the Change Document.
-![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_19.PNG)
 
 ## Transport Request
 * The Transport request is now created.  You don't have to do anything with that, the RICEF developer will just attach their changes to that. 
 * Copy the Transport Request number and send to the RICEF developer
 
-* Go back into the Defect created and add the Transport Number to the Transport List
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_20.PNG)
+* Go back into the Defect created and add the Transport Number to the Transport List
+
 
 # Move Changes
 ## To TRD (Test)
@@ -135,14 +149,16 @@ Now that everything has been set up you can start moving the change request thro
 
 ## To PRD (Prod)
 * Go into the defect created in Application Lifecycle Management](http://downeapvm072:8080/qcbin/start_a.jsp)
+
+![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_23.PNG)
+![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_CAB.PNG)
 * Fill out the Production tab.
   * Defects for review at the IBW call need to have the following fields populated in ALM to be selected:
   * Defect Status: Migration to production ready for CAB
   * Assigned to (6A) field: cab - change advisory board
   * Production Target Date: Set to IBW Review Meeting Date
   * Target Phase: Production > IBW
-![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_22.PNG)
-![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_CAB.PNG)
+
 
 * Attend the IBW [meeting](https://dow.webex.com/dow/j.php?MTID=m279241673eaad05d51c5b94935682dd3) _(contact Eric Friedeberg if meeting is incorrect)_ and explain the changes.
 
