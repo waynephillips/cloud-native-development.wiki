@@ -1,7 +1,11 @@
+*Note: This is a Work In Progress! Check with [DevOps](https://github.com/orgs/ChicagoDMC/teams/devops) for the any assistance!*
+
+# Create Release Definition
+
 In VSTS, create a new release.
 
 
-Template: Empty process  
+**Template:** Empty process  
 
 ## Configure Release 
 
