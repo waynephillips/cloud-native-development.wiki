@@ -24,6 +24,19 @@ _This has to be done using IE, doesn't work in Edge/Chrome/Modern browsers_
 
 ## Request Access to Application Lifecycle Management
 Follow instructions here: https://workspace.bsnconnect.com/sites/NEA/itt/Lists/QualityCenterAccessRequestForm/MyItems.aspx
+Fill out the form with the following information:
+
+![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_25.PNG)
+* **User ID:** Your user ID
+* **Last Name, First Name:** Enter your last name, first name and then select your account
+* **ALM Role:** Defect Triage
+* **QC Project:** DIAMOND_SYSTEMS_Prod_Support
+* **Team:** Market Sell
+* **Comments:** _Optional_
+* **Submission Date: ** Select current date
+Click Save
+
+
 
 # Defect Creation Process
 A defect has to be created so that the work done to move the changes into production can be tracked.
