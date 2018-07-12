@@ -28,6 +28,10 @@ http://www.easymarketplace.de/transactions.php
 * Click the SAP Gateway Client button towards the bottom.  It has a wrench icon on it
 * Select the entity you wish to test against using the EntitySets button towards the top
 * When you have the correct entity, selectors, filters, ect in your Request URI click the Execute button on the left of the menu that contains EntitySets
-# HP Application Lifecycle Management
+
+
+### SAP Solutions Manager
+* Go to PXD
+* Use SOLAR01 transaction
 
 
