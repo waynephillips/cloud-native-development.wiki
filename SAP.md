@@ -9,6 +9,8 @@ http://www.easymarketplace.de/transactions.php
   * Displays table structure
 * se16
   * Displays table data
+* se16n
+  * Displays table data in read only mode (used to view data in TRD)
 * [se21](http://www.saptransactions.com/codes/SE21/)
   * Displays information around packages so you can understand all of the tables, functions, methods and transactions that were developed as part of a change
 * [SEGW](https://blogs.sap.com/2013/03/26/netweaver-gateway-t-code-summary/)
