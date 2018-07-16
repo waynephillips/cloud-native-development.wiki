@@ -8,7 +8,7 @@
 *  [Create Change Document](#change-document)
 *  [Create Transport Request](#transport-request)
 *  [Move to TRD](#to-trd-test)
-*  [Move to PRD](t#to-prd-prod)
+*  [Move to PRD](#to-prd-prod)
 
 ### Other Defects
 *  [Add security]()
