@@ -6,6 +6,7 @@
 # Developer Handbook _(Getting Started Guide)_
 * [Developer Handbook](https://github.com/ChicagoDMC/development/wiki/Developer-Handbook)
   * **SAP**
+    * [Install SAPGUI](https://github.com/ChicagoDMC/development/wiki/SAPGUI-Install,-Upgrade,-Update-or-Repair-Guide)
     * [Tips & Tricks](https://github.com/ChicagoDMC/development/wiki/SAP)
     * [Change Management](https://github.com/ChicagoDMC/development/wiki/SAP-Change-Management)
 * [Peer Reviews](https://github.com/ChicagoDMC/development/wiki/Peer-Reviews)
