@@ -11,8 +11,8 @@
 *  [Move to PRD](#to-prd-prod)
 
 ### Other Defects
-*  [Add security]()
-*  [Schedule Program]()
+*  [Add security](#add-security)
+*  [Schedule Program](#schedule-a-program)
 
 ### Common Issues
 *  [Random Warnings](#random-warnings)
