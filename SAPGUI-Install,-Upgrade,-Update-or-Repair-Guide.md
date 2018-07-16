@@ -14,7 +14,7 @@ Throughout the script, read and follow the prompts given.
 
 1.  Shutdown NWBC (if installed), SAPGUI, and Saplogon if they are running.
 2.  Control-Click the following link (OPEN when prompted):
-[install.1.bat](\\downeavm061.dow.com\Installation_Server\Scripts\install.1.bat)<file:///\\downeavm061.dow.com\Installation_Server\Scripts\install.1.bat>
+[install.1.bat](downeavm061.dow.com/Installation_Server/Scripts/install.1.bat)<file:///\\downeavm061.dow.com\Installation_Server\Scripts\install.1.bat>
 A Command Window will open and run for a minute, describing the next steps (which are also detailed below).
 3.  Press any key once the Command window has completed its work, and the Command window will close.
 If you get a UAC prompt asking for permission to copy a file, or run a file - Select YES or OK.
