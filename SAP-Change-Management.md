@@ -231,7 +231,7 @@ If a new transaction is created, many times a security role will needed to be ad
 2. Fill out the information the same as there but with the following changes:
   * **Defect Category:** Security/Permissions
   * **Defect Sub Category:** Role Design/Build
-  * **Assigned To:** team_scm
+  * **Assigned To:** team_tms_security
   * **Assigned Team:** TMS-Security
 3. There will be no Transport List and the change can move at any time.
 
