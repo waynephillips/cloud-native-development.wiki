@@ -13,6 +13,21 @@ _Create page and include the steps to use ionic locally_
 _Create page with instructions of how to get access to the Digatas wiki and link to that_
 
 ## SAP
+### Contacts
+|Name|Email|Responsibility|
+|----|-----|--------------|
+|Mark Hartley|MHartley@dow.com|Responsible for ALM and change management|
+|Mike Sharrar|mike.sharrar@dowcorning.com|BASIS contact, in charge of moving changes to PRD|
+|Dan Overholt|DOverholt@dow.com| ? Helped move changes before|
+|Aji Thomas|athomas2@dow.com|RICEF developer for DSS Market/Sell|
+|Jeremie Guillermic|JGuillermic@dow.com|SAP Security BW HANA|
+|Umakanth Jammu|UJammu@dow.com|SAP Security Support Team (TATA)|
+
+
+
+
+
+* How to instal the SAP GUI [here](https://github.com/ChicagoDMC/development/wiki/SAPGUI-Install,-Upgrade,-Update-or-Repair-Guide)
 * [SAP Tips and Tricks](https://github.com/ChicagoDMC/development/wiki/SAP).
 * Instructions on how to move and manage changes in SAP can be found [here](https://github.com/ChicagoDMC/development/wiki/SAP-Change-Management)
 
