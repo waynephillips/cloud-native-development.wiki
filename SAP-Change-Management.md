@@ -222,7 +222,27 @@ Now that everything has been set up you can start moving the change request thro
   * Target Phase: Production > IBW
 
 
-* Attend the IBW [meeting](https://dow.webex.com/dow/j.php?MTID=m279241673eaad05d51c5b94935682dd3) _(contact Eric Friedeberg if meeting is incorrect)_ and explain the changes.
+* Attend the IBW [meeting](https://dow.webex.com/dow/j.php?MTID=m279241673eaad05d51c5b94935682dd3) _(contact Mark Hartley  if meeting is incorrect)_ and explain the changes.
+
+# Other Defects
+## Add Security
+If a new transaction is created, many times a security role will needed to be added to the transaction so that people can access the transaction.  The following steps explain how to complete that process after the transaction has been moved all the way to PRD:
+1. Create a defect in ALM.  _See [Defect Creation Process](#defect-creation-process)_
+2. Fill out the information the same as there but with the following changes:
+  * **Defect Category:** Security/Permissions
+  * **Defect Sub Category:** Role Design/Build
+  * **Assigned To:** team_scm
+  * **Assigned Team:** TMS-Security
+3. There will be no Transport List and the change can move at any time.
+
+## Schedule a Program
+If a transaction/program needs to be scheduled so that it can run daily, weekly, monthly, e.g., follow the steps below:
+1. Create a defect in ALM.  _See [Defect Creation Process](#defect-creation-process)_
+2. Fill out the information the same as there but with the following changes:
+  * **Defect Category:** Batch Jobs
+  * **Assigned To:** team_basis
+  * **Assigned Team:** TM-Basis
+3. There will be no Transport List and the change can move at any time.
 
 # Common Issues
 ## Random Warnings
