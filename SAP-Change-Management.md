@@ -12,7 +12,7 @@
 
 ### Other Defects
 *  [Add security]()
-*  [Schedule Program()
+*  [Schedule Program]()
 
 ### Common Issues
 *  [Random Warnings](#random-warnings)
