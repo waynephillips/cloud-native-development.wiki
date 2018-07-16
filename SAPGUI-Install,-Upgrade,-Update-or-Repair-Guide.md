@@ -17,7 +17,7 @@ Throughout the script, read and follow the prompts given.
 A Command Window will open and run for a minute, describing the next steps (which are also detailed below).
 3.  Press any key once the Command window has completed its work, and the Command window will close.
 If you get a UAC prompt asking for permission to copy a file, or run a file - Select YES or OK.
-  *  If for some reason you don't have access to the server that the files are located, you can retrieve install.2.vbs from [here](https://github.com/ChicagoDMC/development/blob/master/docs/sap)
+    *  If for some reason you don't have access to the server that the files are located, you can retrieve install.2.vbs from [here](https://github.com/ChicagoDMC/development/blob/master/docs/sap)
 4.  Then right click and RUN AS ADMINISTRATOR the file on your Desktop named  "install.2.vbs"
 If you do not have Run as Administrator as an option, then run "run.as.admin.reg" from your Desktop, and try again.
 Run as administrator:
