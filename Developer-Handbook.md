@@ -22,9 +22,10 @@ _Create page with instructions of how to get access to the Digatas wiki and link
 |Aji Thomas|athomas2@dow.com|RICEF developer for DSS Market/Sell|
 |Jeremie Guillermic|JGuillermic@dow.com|SAP Security BW HANA|
 |Umakanth Jammu|UJammu@dow.com|SAP Security Support Team (TATA)|
-
-
-
+|Khaliluddin(Khalil) Siddiqui|KSiddiqui@dow.com|DSS API Gateway (Accenture)|
+|Dave Ross|DLRoss@dow.com|Solution Delivery Lead DSS|
+|Thyagarajan(Raj) Balasubramanian|TBalasubramanian@dow.com|AS for SAP Shared Services|
+|Koteshkumar(Kotesh) Kattamuri|KKattamuri@dow.com|RICEF for Shared Services|
 
 
 * How to instal the SAP GUI [here](https://github.com/ChicagoDMC/development/wiki/SAPGUI-Install,-Upgrade,-Update-or-Repair-Guide)
