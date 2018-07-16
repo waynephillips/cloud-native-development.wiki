@@ -1,5 +1,24 @@
-# Obtain Access
-## [Application Lifecycle Management Access](#request-access-to-application-lifecycle-management)
+### Obtain Access
+*  [Application Lifecycle Management Access](#request-access-to-application-lifecycle-management)
+*  [Change Request Access](#change-request-access)
+
+### Change Management Process
+*  [Create Defect](#defect-creation-process)
+*  [Create Change Request](#change-request)
+*  [Create Change Document](#change-document)
+*  [Create Transport Request](#transport-request)
+*  [Move to TRD](#to-trd-test)
+*  [Move to PRD](t#to-prd-prod)
+
+### Other Defects
+*  [Add security]()
+*  [Schedule Program()
+
+### Common Issues
+*  [Random Warnings](#random-warnings)
+*  [Access Issue](#access-issue)
+
+***
 
 # Access needed to complete the Change Management Process
 ## Request Access to Application Lifecycle Management
