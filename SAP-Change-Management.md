@@ -1,4 +1,12 @@
+# Obtain Access
+## [Application Lifecycle Management Access](#request-access-to-application-lifecycle-management)
+
 # Access needed to complete the Change Management Process
+## Request Access to Application Lifecycle Management
+Follow instructions here: https://workspace.bsnconnect.com/sites/NEA/itt/Lists/QualityCenterAccessRequestForm/MyItems.aspx
+Fill out the form with the following information:
+
+## Change Request Access
 _This has to be done using IE, doesn't work in Edge/Chrome/Modern browsers_
 * Navigate to the [Diamond System Roles Access Management](http://requestcenter.jvservices.com/RequestCenter/myservices/navigate.do?query=orderform&sid=315&layout=&userid_for_service_search=194587&)
   * _If the link doesn't work search Request Center. Click "Diamond Systems Access Request" in the top right cell. Click "Request" link that is on the far right side of the Services box_
@@ -21,10 +29,6 @@ _This has to be done using IE, doesn't work in Edge/Chrome/Modern browsers_
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_3.PNG)
 * Click the "Submit Order" at the bottom of the screen to complete your request
 
-
-## Request Access to Application Lifecycle Management
-Follow instructions here: https://workspace.bsnconnect.com/sites/NEA/itt/Lists/QualityCenterAccessRequestForm/MyItems.aspx
-Fill out the form with the following information:
 
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_25.PNG)
 * **User ID:** Your user ID
