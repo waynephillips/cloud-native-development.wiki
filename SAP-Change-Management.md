@@ -193,7 +193,7 @@ Now that everything has been set up you can start moving the change request thro
 
 
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_20.PNG)
-* Go back into the Defect created and add the Transport Number to the Transport List
+* Go back into the Defect created in [Application Lifecycle Management](http://downeapvm072:8080/qcbin/start_a.jsp) and add the Transport Number to the Transport List
 
 
 # Move Changes
