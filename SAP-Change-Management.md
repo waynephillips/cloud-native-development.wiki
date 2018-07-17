@@ -185,7 +185,7 @@ Now that everything has been set up you can start moving the change request thro
 * Leave "Short Description" and "System and Client" as is.
 * Deselect "Customizing Request"
 * Change "Request Owner" and "User" to the RICEF developer doing the actual work.
-* Click Create and then save the Change Document.
+* Click Create (This might take a couple of minute) and then save the Change Document.
 
 ## Transport Request
 * The Transport request is now created.  You don't have to do anything with that, the RICEF developer will just attach their changes to that. 
