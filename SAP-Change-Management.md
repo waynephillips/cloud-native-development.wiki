@@ -25,6 +25,17 @@
 Follow instructions here: https://workspace.bsnconnect.com/sites/NEA/itt/Lists/QualityCenterAccessRequestForm/MyItems.aspx
 Fill out the form with the following information:
 
+**Images needs to include DIAMOND_SYSTEMS_DSS_Core_Releases**
+![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_25.PNG)
+* **User ID:** Your user ID
+* **Last Name, First Name:** Enter your last name, first name and then select your account
+* **ALM Role:** Defect Triage
+* **QC Project:** DIAMOND_SYSTEMS_Prod_Support & DIAMOND_SYSTEMS_DSS_Core_Releases 
+* **Team:** Market Sell
+* **Comments:** _Optional_
+* **Submission Date:** Select current date
+Click Save
+
 ## Change Request Access
 _This has to be done using IE, doesn't work in Edge/Chrome/Modern browsers_
 * Navigate to the [Diamond System Roles Access Management](http://requestcenter.jvservices.com/RequestCenter/myservices/navigate.do?query=orderform&sid=315&layout=&userid_for_service_search=194587&)
@@ -47,17 +58,6 @@ _This has to be done using IE, doesn't work in Edge/Chrome/Modern browsers_
 
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_3.PNG)
 * Click the "Submit Order" at the bottom of the screen to complete your request
-
-**Images needs to include DIAMOND_SYSTEMS_DSS_Core_Releases**
-![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_25.PNG)
-* **User ID:** Your user ID
-* **Last Name, First Name:** Enter your last name, first name and then select your account
-* **ALM Role:** Defect Triage
-* **QC Project:** DIAMOND_SYSTEMS_Prod_Support & DIAMOND_SYSTEMS_DSS_Core_Releases 
-* **Team:** Market Sell
-* **Comments:** _Optional_
-* **Submission Date:** Select current date
-Click Save
 
 
 
