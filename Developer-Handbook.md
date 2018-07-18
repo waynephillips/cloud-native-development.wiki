@@ -18,7 +18,7 @@ _Create page with instructions of how to get access to the Digatas wiki and link
 |----|-----|--------------|
 |Mark Hartley|MHartley@dow.com|Responsible for ALM and change management|
 |Mike Sharrar|mike.sharrar@dowcorning.com|BASIS contact, in charge of moving changes to PRD|
-|Dan Overholt|DOverholt@dow.com| ? Helped move changes before|
+|Dan Overholt|DOverholt@dow.com| SAP GRC - Handles Roles and Authorizations|
 |Aji Thomas|athomas2@dow.com|RICEF developer for DSS Market/Sell|
 |Jeremie Guillermic|JGuillermic@dow.com|SAP Security BW HANA|
 |Umakanth Jammu|UJammu@dow.com|SAP Security Support Team (TATA)|
