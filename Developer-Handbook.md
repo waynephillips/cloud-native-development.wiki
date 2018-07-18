@@ -28,7 +28,7 @@ _Create page with instructions of how to get access to the Digatas wiki and link
 |Koteshkumar(Kotesh) Kattamuri|KKattamuri@dow.com|RICEF for Shared Services|
 
 
-* How to instal the SAP GUI [here](https://github.com/ChicagoDMC/development/wiki/SAPGUI-Install,-Upgrade,-Update-or-Repair-Guide)
+* How to install the SAP GUI [here](https://github.com/ChicagoDMC/development/wiki/SAPGUI-Install,-Upgrade,-Update-or-Repair-Guide)
 * [SAP Tips and Tricks](https://github.com/ChicagoDMC/development/wiki/SAP).
 * Instructions on how to move and manage changes in SAP can be found [here](https://github.com/ChicagoDMC/development/wiki/SAP-Change-Management)
 
