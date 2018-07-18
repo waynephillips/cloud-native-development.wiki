@@ -48,12 +48,12 @@ _This has to be done using IE, doesn't work in Edge/Chrome/Modern browsers_
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_3.PNG)
 * Click the "Submit Order" at the bottom of the screen to complete your request
 
-
+**Images needs to include DIAMOND_SYSTEMS_DSS_Core_Releases**
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_25.PNG)
 * **User ID:** Your user ID
 * **Last Name, First Name:** Enter your last name, first name and then select your account
 * **ALM Role:** Defect Triage
-* **QC Project:** DIAMOND_SYSTEMS_Prod_Support
+* **QC Project:** DIAMOND_SYSTEMS_Prod_Support & DIAMOND_SYSTEMS_DSS_Core_Releases 
 * **Team:** Market Sell
 * **Comments:** _Optional_
 * **Submission Date:** Select current date
