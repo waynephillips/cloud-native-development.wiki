@@ -5,6 +5,8 @@
 If a package you are looking for is not listed below, check the job jar if there is already an issue open to create one.  
 [Job Jar](https://github.com/orgs/ChicagoDMC/projects/1)
 
+//To Do: Add links to global Dow package feeds
+
 ## NPM Packages
 _Link to instructions on how to create and consume NPM_
 
