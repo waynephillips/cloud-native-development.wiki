@@ -23,4 +23,9 @@ Angular is the recommended front-end framework for web apps developed at the CDM
 ## FAQs
 * How do I connect to the CDMC Package Feed?
 * [How do I deploy to an Azure App Service?](https://github.com/ChicagoDMC/development/wiki/Angular-%3A-Deploying-to-an-App-Service)
-* Why is the generator making css files instead of scss files?
+<details>
+  <summary>Why is the generator making css files instead of scss files?</summary>
+  Your content here...
+  > markup like blockquote's should even work on github!
+  more content here...
+</details>
