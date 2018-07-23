@@ -2,6 +2,9 @@ Angular is the recommended front-end framework for web apps developed at the CDM
 
 ## Learn:
 * [Angular Tutorial](https://angular.io/tutorial)
+* [Angular: Getting Started](https://app.pluralsight.com/library/courses/angular-2-getting-started-update/table-of-contents)
+* [Angular Routing](https://app.pluralsight.com/library/courses/angular-routing/table-of-contents)
+* [Angular Best Practices](https://app.pluralsight.com/library/courses/best-practices-angular/table-of-contents)
 
 ## Commonly Used Packages
 * [@angular/material](https://github.com/angular/material2)
