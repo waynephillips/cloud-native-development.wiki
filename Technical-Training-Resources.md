@@ -17,6 +17,7 @@ Below are different group learnings that members from our center are planning on
 |Event Name| Url| Technology | Dates | Location | Attendees|Recap|
 |----------|----|------------|-------|----------|----------|-----|
 |ADKAR for Change Practitioners - Change Academy| |ADKAR|5/22-5/24|Midland|Austin, Aaron| |
+|Human Centered Design| |HCD|8/28-8/30|Midland|Kody, Eric F| |
 
 ### Summits
 |Event Name| Url| Technology | Dates | Location | Attendees|Recap|
