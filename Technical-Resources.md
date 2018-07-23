@@ -20,7 +20,7 @@ We use a variety of different technologies, programming languages, and framework
 ### Apple
 | Name | Email | Expertise |
 | ---- | ----- | --------- |
-| Tim Cook | tim.cook@apple.com | Nothing |
+| |  | |
 
 ### GitHub
 | Name | Email | Expertise |
