@@ -25,7 +25,14 @@ Angular is the recommended front-end framework for web apps developed at the CDM
 * [How do I deploy to an Azure App Service?](https://github.com/ChicagoDMC/development/wiki/Angular-%3A-Deploying-to-an-App-Service)
 <details>
   <summary>Why is the generator making css files instead of scss files?</summary>
-  Your content here...
-  > markup like blockquote's should even work on github!
-  more content here...
+  You will need to update the generators schematics. In Angular 6, that will look like this
+
+```
+"schematics": {
+    "@schematics/angular:component": {
+      "styleext": "scss"
+    }
+  }
+```
+
 </details>
