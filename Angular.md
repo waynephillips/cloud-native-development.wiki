@@ -4,6 +4,8 @@ Angular is the recommended front-end framework for web apps developed at the CDM
 * [Angular Tutorial](https://angular.io/tutorial)
 
 ## Commonly Used Packages
+* [@angular/material](hhttps://github.com/angular/material2)
+* [@angular/flex-layout](https://github.com/angular/flex-layout)
 
 ## FAQs
 * How do I connect to the CDMC Package Feed?
