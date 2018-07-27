@@ -26,7 +26,6 @@
 * [Tech Design Diagrams](https://github.com/ChicagoDMC/development/wiki/Tech-Design-Diagram)
 
 # Team Work
-* [Github Skill Teams](https://github.com/ChicagoDMC/development/wiki/Github-Skill-Teams)
 * [Pair Programming](https://github.com/ChicagoDMC/development/wiki/Pair-Programming)
 # Business knowledge
 * [SAP BW from Sales Planning](https://github.com/ChicagoDMC/sales-planning/wiki/Business-Knowledge)
