@@ -36,3 +36,10 @@ Angular is the recommended front-end framework for web apps developed at the CDM
 ```
 
 </details>
+<details>
+  <summary>Why is `fxLayout="column"` not working on IE?</summary>
+  This is a known problem with IE. In order to fix it you should take one of the following steps
+
+- Use `fxFlex="auto"` to indicate to IE to format the element properly
+- Give a width to the element (such as `width: 100px`)
+</details>
