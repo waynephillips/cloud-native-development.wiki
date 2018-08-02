@@ -13,7 +13,7 @@ The first 5-10 minutes of each of these meetings will be dedicated to discussing
 |Jared| HTTP/2 :fire:|
 
 <details>
-<summary><h1>Previous Sessions</h1></summary>
+<summary><h2>Previous Sessions</h2></summary>
 
 ### 4-20
 | Presenter | Topic| 
