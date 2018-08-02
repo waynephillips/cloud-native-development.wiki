@@ -12,7 +12,8 @@ The first 5-10 minutes of each of these meetings will be dedicated to discussing
 |Team Goose Island| Shared PDF Service|
 |Jared| HTTP/2 :fire:|
 
-
+<details>
+<summary>## Previous Sessions</summary>
 
 ### 4-20
 | Presenter | Topic| 
@@ -58,6 +59,8 @@ No meeting due to Keep Chicago Beautiful
 | Presenter | Topic| 
 |-----------|------|
 |DMC | Hackathon Road Show|
+
+</details>
 
 ### 8-03
 | Presenter | Topic| 
