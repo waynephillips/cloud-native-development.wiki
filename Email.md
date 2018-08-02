@@ -1,0 +1,1 @@
+https://github.com/ChicagoDMC/Dow.Cdmc.Shared.Core/tree/master/src/Shared/Core/Dow.Cdmc.Shared.Core.DataContracts/Email 
