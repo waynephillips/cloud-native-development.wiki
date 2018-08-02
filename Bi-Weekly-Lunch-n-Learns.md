@@ -1,10 +1,3 @@
-# Friday Learnings
-Here is where we can reflect on all of our friday learnings
-
-| Technology | Members | Notes | Presentation Date |
-|------------|---------|-------|-------------------|
-|Nuget|Austin|Build out the steps of creating/consuming Nuget Packages| <ul><li>- [x] April</li></ul>
-
 # Bi-Weekly Developer Lunch and Learn Topics
 The first 5-10 minutes of each of these meetings will be dedicated to discussing new Open Source packages that teams have decided to add to their code.  This way we can share new knowledge or decide on if the new packages are repeating existing functionality that other teams may not be aware of.
 
