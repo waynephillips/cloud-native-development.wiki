@@ -12,7 +12,7 @@
 * [Peer Reviews](https://github.com/ChicagoDMC/development/wiki/Peer-Reviews)
   * [Tech Design Review](https://github.com/ChicagoDMC/development/wiki/Tech-Design-Review)
 # Learnings/Training
-* [Friday Learnings](https://github.com/ChicagoDMC/development/wiki/Friday-Learnings)
+* [Bi-weekly Lunch-n-Learns](https://github.com/ChicagoDMC/development/wiki/Bi-Weekly-Lunch-n-Learns)
 * [Technical Resources](https://github.com/ChicagoDMC/development/wiki/Technical-Resources)
 * [Technical Training Resources](https://github.com/ChicagoDMC/development/wiki/Technical-Training-Resources)
 
