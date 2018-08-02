@@ -59,9 +59,3 @@ No meeting due to Keep Chicago Beautiful
 | Presenter | Topic| 
 |-----------|------|
 |Steve, Eric, Alain| DevOps POC (sprint review)|
-
-
-### 7-13
-| Presenter | Topic| 
-|-----------|------|
-|DMC | Hackathon Road Show|
