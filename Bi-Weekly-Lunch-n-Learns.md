@@ -7,7 +7,6 @@ The first 5-10 minutes of each of these meetings will be dedicated to discussing
 |Eric & Haitam|Go over api management|
 |Jared | Npm Package Creation |
 |Nick       |Go over Graph API|
-|Austin| SAP|
 |Kody & Damaso| VS Live Share |
 |Martin     |🤖🤖🤖 & [Durable Functions](https://docs.microsoft.com/en-us/azure/azure-functions/durable-functions-overview)|
 |Prinu | Dow.Cdmc.Core|
