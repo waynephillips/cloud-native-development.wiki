@@ -10,6 +10,7 @@ The first 5-10 minutes of each of these meetings will be dedicated to discussing
 |Prinu | Dow.Cdmc.Core|
 |Team Goose Island| Shared PDF Service|
 |Jared| HTTP/2 :fire:|
+|Damaso|Extended Storage for AppInsights + Power BI|
 
 ## Upcoming Sessions
 
