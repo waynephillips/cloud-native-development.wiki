@@ -4,7 +4,6 @@ The first 5-10 minutes of each of these meetings will be dedicated to discussing
 | Presenter | Topic| 
 |-----------|------|
 |Eric & Haitam|Go over api management|
-|Jared | Npm Package Creation |
 |Nick       |Go over Graph API|
 |Kody & Damaso| VS Live Share |
 |Martin     |🤖🤖🤖 & [Durable Functions](https://docs.microsoft.com/en-us/azure/azure-functions/durable-functions-overview)|
