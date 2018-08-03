@@ -5,7 +5,7 @@ There are several ways to send email in your application.
 1. As the user logged in
 2. As a functional account
 
-If you want to send the email as the user logged in make sure your Azure AD application has the `Mail.Send` delegated permission. https://developer.microsoft.com/en-us/graph/docs/api-reference/v1.0/api/user_sendmail 
+If you want to send the email as the user logged in, make sure your Azure AD application has the `Mail.Send` delegated permission. https://developer.microsoft.com/en-us/graph/docs/api-reference/v1.0/api/user_sendmail 
 
 If you want to send the email as a Functional Account we have a public exchange endpoint which replaces the legacy Hybrid Connection (CDMCSharedService) approach: 
 
