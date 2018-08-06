@@ -41,5 +41,5 @@ Angular is the recommended front-end framework for web apps developed at the CDM
   This is a known problem with IE. In order to fix it you should take one of the following steps
 
 - Use `fxFlex="auto"` to indicate to IE to format the element properly
-- Give a width to the element (such as `width: 100px`)
+- Give a width to the element (such as `width: 100%`)
 </details>
