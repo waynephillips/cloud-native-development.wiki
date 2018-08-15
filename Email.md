@@ -11,7 +11,7 @@ If you want to send the email as a Functional Account we have a public exchange 
 
 `https://outlook.office365.com/EWS/Exchange.asmx`
 
-You simply need to pull in the following Nuget packages:
+You simply need to pull in the following Nuget packages: `Microsoft.Exchange.WebServices.NETStandard `
 
 `using Microsoft.Exchange.WebServices.Data;`
 
