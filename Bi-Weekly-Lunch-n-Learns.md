@@ -58,3 +58,8 @@ No meeting due to Keep Chicago Beautiful
 | Presenter | Topic| 
 |-----------|------|
 |Steve, Eric, Alain| DevOps POC (sprint review)|
+
+### 9-28
+| Presenter | Topic| 
+|-----------|------|
+|||
