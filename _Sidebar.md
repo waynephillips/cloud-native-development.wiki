@@ -9,7 +9,7 @@
     * [Install SAPGUI](https://github.com/ChicagoDMC/development/wiki/SAPGUI-Install,-Upgrade,-Update-or-Repair-Guide)
     * [Tips & Tricks](https://github.com/ChicagoDMC/development/wiki/SAP)
     * [Change Management](https://github.com/ChicagoDMC/development/wiki/SAP-Change-Management)
-  * **Unity3D**(https://github.com/ChicagoDMC/development/wiki/Unity3D)
+  * **Unity3D**
     * [What is Unity](https://github.com/ChicagoDMC/development/wiki/Unity3D)
     * Licensing FAQ
 * [Peer Reviews](https://github.com/ChicagoDMC/development/wiki/Peer-Reviews)
