@@ -31,11 +31,11 @@ _Create page with instructions of how to get access to the Digatas wiki and link
 * [SAP Tips and Tricks](https://github.com/ChicagoDMC/development/wiki/SAP).
 * Instructions on how to move and manage changes in SAP can be found [here](https://github.com/ChicagoDMC/development/wiki/SAP-Change-Management)
 
-## Unity
+## [Unity3D](https://github.com/ChicagoDMC/development/wiki/Unity3D)
 Desktop platform/game engine for building AR/VR experiences
 
-## Vuforia
-SDK for creating image-target, model-target, or marker-less AR experiences.
+## [Vuforia](https://github.com/ChicagoDMC/development/wiki/Vuforia---What-Is-Vuforia)
+SDK for creating image-target, model-target, or marker-less AR experiences. Primarily used within Unity3D.
 
 ## Other
 [Git tips and tricks](https://github.com/ChicagoDMC/development/wiki/Git-Tips-and-Tricks)
