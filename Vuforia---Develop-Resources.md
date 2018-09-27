@@ -1,0 +1,1 @@
+* Dev portal: [https://developer.vuforia.com/](https://developer.vuforia.com/)
