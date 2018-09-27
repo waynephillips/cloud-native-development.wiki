@@ -16,7 +16,7 @@
     * [What is Vuforia?](https://github.com/ChicagoDMC/development/wiki/Vuforia---What-Is-Vuforia)
     * [Developer Resources](https://github.com/ChicagoDMC/development/wiki/Vuforia---Develop-Resources)
     * [DMC Apps That Use Vuforia](https://github.com/ChicagoDMC/development/wiki/Vuforia---DMC-Apps)
-    * Managing Our Vuforia License
+    * [Managing Our Vuforia License](https://github.com/ChicagoDMC/development/wiki/Vuforia---Managing-Our-License-(NLIR-NLWD))
 * [Peer Reviews](https://github.com/ChicagoDMC/development/wiki/Peer-Reviews)
   * [Tech Design Review](https://github.com/ChicagoDMC/development/wiki/Tech-Design-Review)
 # Learnings/Training
