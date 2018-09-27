@@ -27,15 +27,15 @@ _Create page with instructions of how to get access to the Digatas wiki and link
 |Thyagarajan(Raj) Balasubramanian|TBalasubramanian@dow.com|AS for SAP Shared Services|
 |Koteshkumar(Kotesh) Kattamuri|KKattamuri@dow.com|RICEF for Shared Services|
 
+* How to install the SAP GUI [here](https://github.com/ChicagoDMC/development/wiki/SAPGUI-Install,-Upgrade,-Update-or-Repair-Guide)
+* [SAP Tips and Tricks](https://github.com/ChicagoDMC/development/wiki/SAP).
+* Instructions on how to move and manage changes in SAP can be found [here](https://github.com/ChicagoDMC/development/wiki/SAP-Change-Management)
+
 ## Unity
 Desktop platform/game engine for building AR/VR experiences
 
 ## Vuforia
 SDK for creating image-target, model-target, or marker-less AR experiences.
-
-* How to install the SAP GUI [here](https://github.com/ChicagoDMC/development/wiki/SAPGUI-Install,-Upgrade,-Update-or-Repair-Guide)
-* [SAP Tips and Tricks](https://github.com/ChicagoDMC/development/wiki/SAP).
-* Instructions on how to move and manage changes in SAP can be found [here](https://github.com/ChicagoDMC/development/wiki/SAP-Change-Management)
 
 ## Other
 [Git tips and tricks](https://github.com/ChicagoDMC/development/wiki/Git-Tips-and-Tricks)
