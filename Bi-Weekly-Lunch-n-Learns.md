@@ -14,10 +14,10 @@ The first 5-10 minutes of each of these meetings will be dedicated to discussing
 
 ## Upcoming Sessions
 
-### 10-12
+### 10-12-2018
 | Presenter | Topic| 
 |-----------|------|
-| Prinu | |
+| Prinu | Integrating Azure Search with HydroCarbon Deal project and Rebate Tracker Gen 3 |
 
 ## Previous Sessions
 
