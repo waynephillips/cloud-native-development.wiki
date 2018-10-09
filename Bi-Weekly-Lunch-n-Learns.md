@@ -21,34 +21,30 @@ The first 5-10 minutes of each of these meetings will be dedicated to discussing
 
 ## Previous Sessions
 
-### 4-20
+### 6-29-2018
 | Presenter | Topic| 
 |-----------|------|
-|Austin     |Go over wiki and general info. Explain how to consume and create Nuget Packages|
-|Eric       |YAML Builds & Pipeline as Code|
+|Steve, Eric, Alain| DevOps POC (sprint review)|
 
+### 6-15-2018
+| Presenter | Topic| 
+|-----------|------|
+|Jake | Unity and VR|
 
-### 5-4
+### 5-25-2018
+| Presenter | Topic| 
+|-----------|------|
+|Haitam| Api management aka gateway overview & potential uses at the center.[documentation to review before attending preferably](https://azure.microsoft.com/en-us/services/api-management/) |
+
+### 5-4-2018
 | Presenter | Topic| 
 |-----------|------|
 |Erik  | Covalent|
 |Jared | Linting standards |
 |Alain      | Dow's new sandbox environment |
 
-### 5-25
+### 4-20-2018
 | Presenter | Topic| 
 |-----------|------|
-|Haitam| Api management aka gateway overview & potential uses at the center.[documentation to review before attending preferably](https://azure.microsoft.com/en-us/services/api-management/) |
-
-### 6-1
-No meeting due to Keep Chicago Beautiful 
-
-### 6-15
-| Presenter | Topic| 
-|-----------|------|
-|Jake | Unity and VR|
-
-### 6-29
-| Presenter | Topic| 
-|-----------|------|
-|Steve, Eric, Alain| DevOps POC (sprint review)|
+|Austin     |Go over wiki and general info. Explain how to consume and create Nuget Packages|
+|Eric       |YAML Builds & Pipeline as Code|
