@@ -35,12 +35,6 @@ The first 5-10 minutes of each of these meetings will be dedicated to discussing
 |Jared | Linting standards |
 |Alain      | Dow's new sandbox environment |
 
-
-### 5-18
-| Presenter | Topic| 
-|-----------|------|
-|Martin     ||
-
 ### 5-25
 | Presenter | Topic| 
 |-----------|------|
