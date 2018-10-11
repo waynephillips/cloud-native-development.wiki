@@ -1,3 +1,13 @@
+---
+
+# Notice
+
+**Using Basic Auth using the exchange endpoint below for functional accounts is being deprecated by Microsoft and is not supported by ICRM. A more acceptable solution is being worked out with ICRM and the Cloud team.** -elhutchi
+
+https://developer.microsoft.com/en-us/graph/blogs/upcoming-changes-to-exchange-web-services-ews-api-for-office-365/
+
+---
+
 Intro:
 ------
 There are several ways to send email in your application.
