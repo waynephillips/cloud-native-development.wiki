@@ -9,6 +9,8 @@
     * [Install SAPGUI](https://github.com/ChicagoDMC/development/wiki/SAPGUI-Install,-Upgrade,-Update-or-Repair-Guide)
     * [Tips & Tricks](https://github.com/ChicagoDMC/development/wiki/SAP)
     * [Change Management](https://github.com/ChicagoDMC/development/wiki/SAP-Change-Management)
+  * **Azure**
+    * [Azure Search](https://github.com/ChicagoDMC/hydrocarbons-edeal/tree/master/docs/architecture/azure_search)
   * **Unity3D**
     * [What is Unity](https://github.com/ChicagoDMC/development/wiki/Unity3D)
     * [Licensing FAQ](https://support.unity3d.com/hc/en-us/categories/201268913-Licenses)
