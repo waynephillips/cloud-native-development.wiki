@@ -70,10 +70,10 @@ Overview of process and documentation management in SOLMAN (initial training giv
 # SOLMAN Request Access
 CoE website, including material covering requesting access to SOLMAN:
 * Navigate to [CoE website](https://workspaces.bsnconnect.com/sites/BsgItGloDSSCOE/SitePages/Home.aspx)
-SOLMAN Roles (request via Request Center per user).
-•	1028 – Solution Manager Project Manager (Read Only) 
-•	403 – Solution Manager - Project Designer (edit/create access) roles
-•	1093 – Solution Manager - RICEFW / Development Governance
+*SOLMAN Roles (request via Request Center per user).
+*•	1028 – Solution Manager Project Manager (Read Only) 
+*•	403 – Solution Manager - Project Designer (edit/create access) roles
+*•	1093 – Solution Manager - RICEFW / Development Governance
 
 # Defect Creation Process
 A defect has to be created so that the work done to move the changes into production can be tracked.
