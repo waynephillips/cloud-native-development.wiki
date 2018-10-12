@@ -2,6 +2,10 @@
 *  [Application Lifecycle Management Access](#request-access-to-application-lifecycle-management)
 *  [Change Request Access](#change-request-access)
 
+### SOLMAN Documentation 
+*  [Solution Manager Documentation](#solman-documentation)
+*  [SOLMAN Request Access](#solman-request-access)
+
 ### Change Management Process
 *  [Create Defect](#defect-creation-process)
 *  [Create Change Request](#change-request)
@@ -59,7 +63,17 @@ _This has to be done using IE, doesn't work in Edge/Chrome/Modern browsers_
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/SAP/sap_change_3.PNG)
 * Click the "Submit Order" at the bottom of the screen to complete your request
 
+#solman-documentation
+Overview of process and documentation management in SOLMAN (initial training given to users):
+*Navigate to [Training Materials[(https://workspace.bsnconnect.com/sites/NEA/MnT/solmanuser/Solution Manager Pages/Training Materials.aspx) in IE.
 
+#solman-request-access
+CoE website, including material covering requesting access to SOLMAN:
+*Navigate to [CoE website [(https://workspaces.bsnconnect.com/sites/BsgItGloDSSCOE/SitePages/Home.aspx) in IE.
+SOLMAN Roles (request via Request Center per user).
+•	1028 – Solution Manager Project Manager (Read Only) 
+•	403 – Solution Manager - Project Designer (edit/create access) roles
+•	1093 – Solution Manager - RICEFW / Development Governance
 
 # Defect Creation Process
 A defect has to be created so that the work done to move the changes into production can be tracked.
