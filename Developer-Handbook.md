@@ -31,6 +31,9 @@ _Create page with instructions of how to get access to the Digatas wiki and link
 * [SAP Tips and Tricks](https://github.com/ChicagoDMC/development/wiki/SAP).
 * Instructions on how to move and manage changes in SAP can be found [here](https://github.com/ChicagoDMC/development/wiki/SAP-Change-Management)
 
+## Azure
+* [Azure Search Documentation](https://github.com/ChicagoDMC/hydrocarbons-edeal/tree/master/docs/architecture/azure_search)
+
 ## [Unity3D](https://github.com/ChicagoDMC/development/wiki/Unity3D)
 Desktop platform/game engine for building AR/VR experiences
 
