@@ -65,12 +65,12 @@ _This has to be done using IE, doesn't work in Edge/Chrome/Modern browsers_
 
 # Solution Manager Documentation
 Overview of process and documentation management in SOLMAN (initial training given to users):
-* Navigate to [Training Materials](https://workspace.bsnconnect.com/sites/NEA/MnT/solmanuser/Solution Manager Pages/Training Materials.aspx)
+* Navigate to [Training Materials](https://workspace.bsnconnect.com/sites/NEA/MnT/solmanuser/Solution%20Manager Pages/Training Materials.aspx)
 
 # SOLMAN Request Access
 CoE website, including material covering requesting access to SOLMAN:
 * Navigate to [CoE website](https://workspaces.bsnconnect.com/sites/BsgItGloDSSCOE/SitePages/Home.aspx)
-*SOLMAN Roles (request via Request Center per user).
+- SOLMAN Roles (request via Request Center per user).
 - 1028 – Solution Manager Project Manager (Read Only)
 - 403 – Solution Manager - Project Designer (edit/create access) roles
 - 1093 – Solution Manager - RICEFW / Development Governance
