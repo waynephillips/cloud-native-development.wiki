@@ -26,7 +26,8 @@
 
 # Access needed to complete the Change Management Process
 ## Request Access to Application Lifecycle Management
-Follow instructions here: https://workspace.bsnconnect.com/sites/NEA/itt/Lists/QualityCenterAccessRequestForm/MyItems.aspx
+Follow instructions here: https://workspaces.bsnconnect.com/sites/BsgItGloDSSCOE/TPS/Lists/QualityCenterAccessRequestForm/MyItems.aspx
+
 Fill out the form with the following information:
 
 **Images needs to include DIAMOND_SYSTEMS_DSS_Core_Releases**
