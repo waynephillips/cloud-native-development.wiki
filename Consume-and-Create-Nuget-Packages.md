@@ -18,7 +18,7 @@ There are multiple ways to download NuGet packages and they can all be found [he
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/nuget/nuget_2.PNG)
 
 4. Enter https://dow-vsts.pkgs.visualstudio.com/_packaging/CDMC-Code-Share/nuget/v3/index.json
-for the Source and for the name.
+for the Source and CDMC-Code-Share for the name.
 5. Click Update to update the new package
 6. Click ok to close the window
 ![](https://github.com/ChicagoDMC/development/blob/master/docs/images/nuget/nuget_3.PNG)
