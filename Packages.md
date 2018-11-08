@@ -27,3 +27,15 @@ The B2BInvite nuget package wraps up all of the data objects and requests to be 
 **[Package](https://dow-vsts.visualstudio.com/Market%20Sell/_packaging?feed=CDMC-Code-Share&upstreamSource=local&package=Cdmc.Xamarin.Controls&version=1.0.1&protocolType=NuGet&_a=package) | [Source](https://github.com/ChicagoDMC/xamarin-controls)**
 
 The Xamarin controls nuget package provides easy access to custom controls regularly used across projects.
+
+### Shared.Core
+
+### Shared.Core.Caching
+
+### Shared.Core.Cloud.Azure
+
+### Shared.Core.DataContracts
+
+### Shared.Core.Logging
+
+### Shared.Core.TokenStorage
