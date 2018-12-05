@@ -1,9 +1,18 @@
-## Find out how to:
+## Overview
 
-* [Start a new project](Project-Startup) - create your GitHub repository and setup a basic VSTS build
-* Customize your build steps *&ndash; Coming soon!*
-* Provision your Azure resources *&ndash; Coming soon!*
-* [Configure your Release definition](vsts-application-release) to deploy and configure your app
+TODO: Add link to new high level (conceptual) DevOps documentation.
+
+## Getting Started
+
+### New Project
+
+[Starting a **new project** from scratch](Project-Startup)
+
+### Existing Project
+
+*Coming soon &ndash;* Continue work on a project that's already DevOps-enabled.
+
+*Coming soon &ndash;* Implement DevOps for a existing project
 
 ## DevOps enabled services:
 
@@ -11,7 +20,7 @@
 
 ## More information
 
-* Azure resource notes and documentation *&ndash; Coming soon!*
+* Azure resource notes and documentation *Coming soon!*
 
 
 
