@@ -1,9 +1,9 @@
 
-## Note 
+## Note
 
-A project might consist of multiple components (frontend/backend/microservices). In that case you should follow these steps for each components. This means each component will have its own repository and deployment pipeline, allowing you to deploy the components independently.
+A project might consist of multiple components (frontend/backend/microservices). In that case you should follow these steps for each of the components, meaning that each one will have its own repository and deployment pipeline, allowing you to deploy the components independently.
 
-If you need to share a Visual Studio project between components, perhaps this can be converted to a Nuget package or be separated out to its own microservice. *Let's discuss in the Technical Architecture meeting as the need arises.*
+If you need to share a Visual Studio project between components, perhaps it can be converted to a Nuget package or be separated out to its own microservice. *Let's discuss in the Technical Architecture meeting as the need arises.*
 
 ## Steps
 
