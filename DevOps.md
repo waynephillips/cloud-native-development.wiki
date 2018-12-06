@@ -4,11 +4,12 @@
 
 ## Getting Started
 
-* [Starting a **new project**](Project-Startup)
+
+* [Starting a **new application or service**](Project-Startup)
 * [Continue work on an **existing project**](#) *(Coming soon)*
 
 ## More information
 
-* [List of DevOps enabled services](DevOps-Enabled-Services) *(Coming soon)*
-* [Track progress of our DevOps capabilities](https://github.com/Dow/devops/wiki/release-notes)
-* [Submit issues or request new features](https://github.com/Dow/devops/issues)
+* [List of **DevOps enabled services**](DevOps-Enabled-Services) *(Coming soon)*
+* [**Track progress** of our DevOps capabilities](https://github.com/Dow/devops/wiki/release-notes)
+* [**Submit issues** or **request features**](https://github.com/Dow/devops/issues/new)
