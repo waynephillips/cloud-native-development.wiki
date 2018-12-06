@@ -1,31 +1,14 @@
-## Overview
+## Introduction
 
-TODO: Add link to new high level (conceptual) DevOps documentation.
+* [DevOps Overview](https://workspaces.bsnconnect.com/sites/ChicagoDMC/_layouts/15/Doc.aspx?OR=teams&action=edit&sourcedoc={3665E929-C499-48D7-919B-384F639D6DFE}) (Draft)
 
 ## Getting Started
 
-### New Project
-
-[Starting a **new project** from scratch](Project-Startup)
-
-### Existing Project
-
-*Coming soon &ndash;* Continue work on a project that's already DevOps-enabled.
-
-*Coming soon &ndash;* Implement DevOps for a existing project
-
-## DevOps enabled services:
-
-*Coming soon!*
+* [Starting a **new project**](Project-Startup)
+* [Continue work on an **existing project**](#) *(Coming soon)*
 
 ## More information
 
-* Azure resource notes and documentation *Coming soon!*
-
-
-
-Go to the [devops repository](https://github.com/ChicagoDMC/devops) to:
-
-* Track progress of our DevOps capabilities
-* Submit issues with the process
-* Request new features
+* [List of DevOps enabled services](DevOps-Enabled-Services) *(Coming soon)*
+* [Track progress of our DevOps capabilities](https://github.com/Dow/devops/wiki/release-notes)
+* [Submit issues or request new features](https://github.com/Dow/devops/issues)
