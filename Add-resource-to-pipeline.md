@@ -1,17 +1,17 @@
-### For each resource
+## Intro
 
-For the simplest approach, do the following one at a time for each of your resources, ideally each on their own Pull Request:
+For the simplest and least troublesome approach, you should try implementing your resource provisioning, configuration, and deployment one at a time, ideally each on their own Pull Request.
+
+## Steps
 
 1. Define its environment variables
 1. Configure its provisioning task(s)
 1. If there's inital code to deploy to it: [Customize your YAML build steps for your app](YAML-build-getting-started)
 1. Edit the resource configuration scripts
 
-This approach will help simplify your implementation, and help reduce the amount of troubleshooting you will need to do if something goes wrong.
-
 **Example**
 
-Each of these could be implemented separately in the following order.
+Each of these could be implemented separately.
 
 - Create App Reg
 - App Service Plan & Web App
