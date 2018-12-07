@@ -3,7 +3,8 @@
   * [Once and Only Once](https://github.com/ChicagoDMC/development/wiki/Once-and-Only-Once)
   * [Code and Style Analysis](https://github.com/ChicagoDMC/development/wiki/Code-and-Style-Analysis)
   * [Test Driven Development (TDD)](https://github.com/ChicagoDMC/development/wiki/Test-Driven-Development-(TTD))
-# Developer Handbook _(Getting Started Guide)_
+# Getting Started Guide
+* [DevOps](https://github.com/Dow/development/wiki/DevOps)
 * [Developer Handbook](https://github.com/ChicagoDMC/development/wiki/Developer-Handbook)
   * **SAP**
     * [Install SAPGUI](https://github.com/ChicagoDMC/development/wiki/SAPGUI-Install,-Upgrade,-Update-or-Repair-Guide)
