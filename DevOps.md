@@ -1,6 +1,6 @@
 ## Introduction
 
-* [DevOps Overview](https://workspaces.bsnconnect.com/sites/ChicagoDMC/_layouts/15/Doc.aspx?OR=teams&action=edit&sourcedoc={3665E929-C499-48D7-919B-384F639D6DFE}) (Draft)
+* [DevOps Overview(https://github.com/Dow/development/blob/bb7f850839ff2800e9fa391b5dcb248f518b03f9/docs/devops/overview.md) (Draft)
 
 ## Getting Started
 
