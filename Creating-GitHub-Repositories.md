@@ -1,6 +1,6 @@
 ## Intro
 
-Even if you're able to create repositories directly in GitHub, follow [the steps below](#Steps) if your repository will contain code. [[See Why](#Why-not-just-create-my-code-repository-through-GitHub?)]
+Even if you're able to create repositories directly in GitHub, follow [the steps below](#Steps) if your repository will contain code. [[See Why](#why-not-just-create-my-code-repository-through-github)]
 
 ## Steps
 
