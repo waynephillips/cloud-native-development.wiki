@@ -7,7 +7,7 @@ In general, services related to the same application development project should 
 
 **For each project or shared service/component**, follow these steps: 
 
-1. [Create Repository with Build Pipeline and Build Definition File](Creating-Repository-with-Build-Pipeline-and-Build-Definition-File)
+1. [Create Repository with Build Pipeline and Build Definition File](Creating-GitHub-Repositories)
 
 1. [Create your intial YAML Build definition](create-build-definition)
 
