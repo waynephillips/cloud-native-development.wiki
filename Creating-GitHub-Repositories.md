@@ -1,12 +1,14 @@
-## Intro
+## Introduction
 
-Even if you're able to create repositories directly in GitHub, follow [the steps below](#Steps) if your repository will contain code. [See Why...](#why-not-just-create-my-code-repository-through-github)
+In the following steps described below, a project repository and an associated build definition is created in GitHub and Azure DevOps, respectively, along with a template build definition file (YAML).
+**Note:** Even if you are able to create repositories directly in GitHub, follow [the steps below](#Steps) if your repository will contain code. [See Why...](#why-not-just-create-my-code-repository-through-github).
 
 ## Steps
 
 1. In Azure DevOps, queue the build [Create GitHub Repo](https://dev.azure.com/dow-vsts/Market%20Sell/_build?definitionId=541). 
    *  Set `RepoName` in the queue build dialog.
-1. To help prevent YAML syntax issues, you should immediately continue with the [Create Build Definition (creating the Build)](create-build-definition) before editing the YAML file that is generated in the step above.
+2. To help prevent YAML syntax issues, you should immediately continue with the [Create Build Definition (creating the Build)](create-build-definition) before editing the YAML file that is generated in the step above.
+3. 
 
 ---
 
