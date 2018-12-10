@@ -1,5 +1,4 @@
-If you are off the Dow network and are trying to connect to an Azure SQL Database, you will be blocked by the Azure database firewall. To resolve this, you will need to use a full-tunnel VPN connection. This will utilize Express Route for your connection. (We should not add IP addresses in the Azure portal.) 
-## Full Tunnel VPN connection 
+## Connect via Full Tunnel VPN in Cisco AnyConnect
 
 _Note that this is not supported by the GSD._
 
