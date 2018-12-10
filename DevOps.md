@@ -5,7 +5,7 @@
 ## Getting Started
 
 
-* [Starting a **new application or service**](Project-Startup)
+* [Starting a **new project or shared service**](Project-Startup)
 * [Continue work on an **existing project**](#) *(Coming soon)*
 
 ## More information
