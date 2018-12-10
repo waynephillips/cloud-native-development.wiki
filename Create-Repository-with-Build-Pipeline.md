@@ -8,8 +8,8 @@ In the following steps described below, a project repository and an associated b
 
 1. In Azure DevOps, queue the build [Create GitHub Repo](https://dev.azure.com/dow-vsts/Market%20Sell/_build?definitionId=541). 
    *  Set `RepoName` in the queue build dialog.
-2. To help prevent YAML syntax issues, you should immediately continue with the [Create Build Definition (creating the Build)](create-build-definition) before editing the YAML file that is generated in the step above.
-3. 
+2. Create a build pipeline in Azure DevOps described here: [Create Build Definition (creating the Build)](create-build-definition).
+3. Edit the build definition file located in the root directory of your repository from a feature branch. Create pull request (PR) and merge to master to solidify changes. Pushing changes to the feature branch should trigger an automated build every time after creating a PR. 
 
 ---
 
