@@ -22,7 +22,7 @@ The following steps are performed during an automated repository creation:
 * Set the branch policies on `master` to require:
   * Code reviews through Pull Requests
   * Ensure the code builds and runs all required tests successfully (Checkmarx, unit testing, etc)
-* Create the default YAML build file with Checkmarx scans, which are required by Dow policy when deploying to Internet facing locations. The YAML file can be difficult to setup after branch policies are applied. (due to YAML syntax issues, GitHub endpoint authorization, etc.)
+* Create the default YAML build file with Checkmarx static code scans, which are required by Dow policy when deploying to Internet facing locations. The YAML file can be difficult to setup after branch policies are applied. (due to YAML syntax issues, GitHub endpoint authorization, etc.)
 
 ### What if my repository was already created in GitHub?
 
