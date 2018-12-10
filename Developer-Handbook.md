@@ -33,6 +33,8 @@ _Create page with instructions of how to get access to the Digatas wiki and link
 
 ## Azure
 * [Azure Search Documentation](https://github.com/ChicagoDMC/hydrocarbons-edeal/tree/master/docs/architecture/azure_search)
+* Azure SQL
+  * [How to connect to Azure SQL database](Connect-to-Azure-SQL)
 
 ## [Unity3D](https://github.com/ChicagoDMC/development/wiki/Unity3D)
 Desktop platform/game engine for building AR/VR experiences
