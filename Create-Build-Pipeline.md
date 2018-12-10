@@ -1,4 +1,4 @@
-## Creating your Build in Azure DevOps
+## Create Build Pipeline in Azure DevOps
 
 Note: This build needs to have a specific name to match the GitHub pull request status check.
 
