@@ -5,7 +5,7 @@ For your project, you might decide to create a reusable microservice or a sharab
 
 ## Steps
 
-**For each independently deployable service/component**, follow these steps: 
+**For each project or shared service/component**, follow these steps: 
 
 1. [Create & initialize your GitHub repository](Creating-Github-Repositories)
 
