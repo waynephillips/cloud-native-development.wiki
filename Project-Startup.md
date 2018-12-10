@@ -11,7 +11,7 @@ In general, services related to the same application development project should 
 
 1. [Create your intial YAML Build definition](create-build-definition)
 
-1. Request creation of App Registration(s) _(optional)_
+1. [Request creation of App Registration(s)](https://github.com/Dow/devops/blob/master/resources/azure-ad-application/README.md#creating-an-app-registration) (optional)
 
 1. Scaffold out deploy folder based on resources required _(Coming Soon)_
 
