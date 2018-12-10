@@ -1,7 +1,7 @@
 
 ## Intro
 
-For your project, you might decide to create a reusable microservice or a sharable Nuget package along with your "core" application. Each of these should be independently deployable. To accomplish this, you should have separate repositories and deployment pipelines for each independently-deployable service or package.
+In general, services related to the same application development project should be organized in a single dedicated repository. Nevertheless, you might decide to create additional repositories for reusable/shared components such as a microservice or a Nuget package. This is a good practice whenever the service or code base will be likely reused in other applications. These shared services should be each independently deployable. To accomplish this, follow the steps below and create separate repositories with build and deployment pipelines.
 
 ## Steps
 
