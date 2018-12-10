@@ -6,7 +6,7 @@ Even if you're able to create repositories directly in GitHub, follow [the steps
 
 1. In Azure DevOps, queue the build [Create GitHub Repo](https://dev.azure.com/dow-vsts/Market%20Sell/_build?definitionId=541). 
    *  Set `RepoName` in the queue build dialog.
-1. To help prevent YAML syntax issues, you should immediately continue with the [next step in the Project Startup (creating the Build)](create-build-definition) before editing the YAML file that is generated in the step above.
+1. To help prevent YAML syntax issues, you should immediately continue with the [Create Build Definition (creating the Build)](create-build-definition) before editing the YAML file that is generated in the step above.
 
 ---
 
