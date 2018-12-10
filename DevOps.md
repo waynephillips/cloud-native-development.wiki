@@ -5,7 +5,7 @@
 ## Getting Started
 
 
-* [Starting a **new app development project**](Project-Startup)
+* [Starting a **new project**](Project-Startup)
 * [Continue work on an **existing project**](#) *(Coming soon)*
 
 ## More information
