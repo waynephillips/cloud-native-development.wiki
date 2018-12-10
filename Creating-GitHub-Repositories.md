@@ -1,6 +1,7 @@
 ## Introduction
 
 In the following steps described below, a project repository and an associated build definition is created in GitHub and Azure DevOps, respectively, along with a template build definition file (YAML).
+
 **Note:** Even if you are able to create repositories directly in GitHub, follow [the steps below](#Steps) if your repository will contain code. [See Why...](#why-not-just-create-my-code-repository-through-github).
 
 ## Steps
