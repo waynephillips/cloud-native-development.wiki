@@ -9,7 +9,7 @@ In the following steps described below, a project repository and an associated b
 1. In Azure DevOps, queue the build [Create GitHub Repo](https://dev.azure.com/dow-vsts/Market%20Sell/_build?definitionId=541). 
    *  Set `RepoName` in the queue build dialog.
 2. Create a build pipeline in Azure DevOps following the steps in [Create Build Pipeline](create-build-pipeline).
-3. Edit the build definition file `.vsts-ci.yml` located in the root directory of your repository from a feature branch. Create pull request (PR) and merge to master to solidify changes. Pushing changes to the feature branch should trigger an automated build every time after creating a PR. 
+3. Create a feature branch and edit the build definition file `.vsts-ci.yml` to add any necessary build steps specific to your project. Create pull request (PR) and merge to master to solidify changes. Pushing changes to the feature branch should trigger an automated build every time after creating a PR. 
 
 ---
 
