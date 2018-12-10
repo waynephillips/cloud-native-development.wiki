@@ -1,6 +1,6 @@
 ## Create Build Pipeline in Azure DevOps
 
-Note: This build needs to have a specific name to match the GitHub pull request status check.
+Note: This build needs to have the name `<repository-name> CI` to match the GitHub pull request status check.
 
 1. In Azure DevOps, create a new build
 2. Set Sources to GitHub, with default branch set to 'master'
