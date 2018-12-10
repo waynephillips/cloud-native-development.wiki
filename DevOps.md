@@ -1,6 +1,6 @@
 ## Introduction
 
-* [DevOps Overview](https://github.com/Dow/development/blob/devops-docs/docs/devops/overview.md) (Draft)
+* [DevOps Overview](https://github.com/Dow/development/blob/devops-docs/docs/devops/overview.md)
 
 ## Getting Started
 
