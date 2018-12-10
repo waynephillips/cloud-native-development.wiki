@@ -14,12 +14,12 @@ Even if you're able to create repositories directly in GitHub, follow [the steps
 
 ### Why not just create my code repository through GitHub?
 
-These steps do the following:
+The following steps are performed during an automated repository creation:
 * Add `README.md` and `CONTRIBUTING.md` templates to help with standardization across our projects.
 * Set the branch policies on `master` to require:
   * Code reviews through Pull Requests
   * Ensure the code builds and runs all required tests successfully (Checkmarx, unit testing, etc)
-* Create the default YAML build file with Checkmarx scans, which are required by Dow policy when deploying to Internet facing locations. The YAML file can be difficult to setup after the branch policies are applied. (due to YAML syntax issues, GitHub endpoint authorization, etc.)
+* Create the default YAML build file with Checkmarx scans, which are required by Dow policy when deploying to Internet facing locations. The YAML file can be difficult to setup after branch policies are applied. (due to YAML syntax issues, GitHub endpoint authorization, etc.)
 
 ### What if my repository was already created in GitHub?
 
