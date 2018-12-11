@@ -18,7 +18,7 @@ There are a limited number of Dow employees who can create App Registrations in 
 
 The creation of app registrations is not automated as of today. IaC is nevertheless supported for app registration updates and should be used for version control and other benefits such as consistency. More information on how to update an app registration using IaC can be found here: [Update App Registration(s)](Update-App-Registrations).
 
-### Requesting an App Registration
+### How to Request an App Registration
 
 When you request an Azure AD Application Registration, include the following details:
 
