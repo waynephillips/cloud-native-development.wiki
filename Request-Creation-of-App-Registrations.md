@@ -1,5 +1,6 @@
 # Azure AD Applications
 
+## Intro
 ## Create an App Registration
 
 There are a limited number of people who can create App Registrations in our Azure AD tenant. This will not be automated at this time.
