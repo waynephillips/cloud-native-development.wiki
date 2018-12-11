@@ -17,8 +17,8 @@ In general, services related to the same application development project should 
 
     **Note:** At this point you should have a Build and Release Pipeline in place, but it won't really accomplish very much (if anything) yet.
 ---
-5. Provision Cloud Resources Using IaC
-1. Request Access to Resources
+5. [Provision Cloud Resources Using IaC](Provision-Cloud-Resources-Using-IaC)
+1. [Request Access to Resources](Request-Access-to-Resources)
 1. [Configure Cloud Resources Using IaC](Configure-Cloud-Resources-Using-IaC) 
-1. Update App Registration(s) (optional)
-1. Request Adding User Groups to App Registrations
+1. [Update App Registration(s)](Update-App-Registrations) (optional)
+1. [Request Adding User Groups to App Registrations](Request-Adding-User-Groups-to-App-Registrations)
