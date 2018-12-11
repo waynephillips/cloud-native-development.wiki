@@ -6,6 +6,8 @@ At Dow, Azure AD is typically used for authentication purposes. Azure AD is a co
 - the definition of application-specific user groups and roles
 - Single Sign-on (SSO), etc.
 
+If you have any requirements for authentication or just communication between services, you need to request the creation of one or more app registrations for your solution. 
+
 ## Create an App Registration
 
 There are a limited number of people who can create App Registrations in our Azure AD tenant. This will not be automated at this time.
