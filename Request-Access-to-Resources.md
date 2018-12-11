@@ -1,0 +1,2 @@
+- Dev Resource Group access
+- Dev Database access
