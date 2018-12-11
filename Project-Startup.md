@@ -10,7 +10,7 @@ In general, services related to the same application development project should 
 
 **For each project or shared service/component**, follow these steps: 
 
-1. Initiate Risk Assessment
+1. [Initiate Risk Assessment](Initiate-Risk-Assessment)
 1. [Create Repository with Build Pipeline](Create-Repository-with-Build-Pipeline)
 1. [Request Creation of App Registration(s)](https://github.com/Dow/devops/blob/master/resources/azure-ad-application/README.md#creating-an-app-registration) (optional)
 1. [Create Initial Release definition](vsts-application-release)
