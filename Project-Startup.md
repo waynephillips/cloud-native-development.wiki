@@ -15,7 +15,7 @@ In general, services related to the same application development project should 
 1. [Request Creation of App Registration(s)](Request-Creation-of-App-Registrations) (optional)
 1. [Create Initial Release definition](vsts-application-release)
 
-    **Note:** At this point you should have a Build and Release Pipeline in place, but it won't really accomplish very much (if anything) yet.
+    **Note:** At this point you should have a Build and Release Pipeline in place, but it won't really accomplish very much yet.
 ---
 
 5. [Provision Cloud Resources Using IaC](Provision-Cloud-Resources-Using-IaC)
