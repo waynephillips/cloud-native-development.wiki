@@ -1,0 +1,22 @@
+# Azure AD Applications
+
+## Create an App Registration
+
+There are a limited number of people who can create App Registrations in our Azure AD tenant. This will not be automated at this time.
+
+### Requesting an App Registration
+
+When you request an Azure AD Application Registration, include the following details:
+
+* Display Name
+* Native (public) vs. Web/API (confidential)
+* A unique URL for the application
+
+Note: Only the public/confidential option cannot be changed later.
+
+Also, ensure that it is setup as follows:
+
+* The functional account fglmsaz@dow.com is added as an Owner of the App Registration **and** Service Principal
+* 'User Assignment Required' is enabled on the Service Principal
+
+Once it's created, make sure you obtain the Application ID.
