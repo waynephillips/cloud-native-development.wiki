@@ -22,5 +22,3 @@ In general, services related to the same application development project should 
 1. [Configure Cloud Resources Using IaC](Configure-Cloud-Resources-Using-IaC) 
 1. Update App Registration(s) (optional)
 1. Request Adding User Groups to App Registrations
-
-1. For each of your resources: [Add a resource to your pipeline](Add-resource-to-pipeline) to provision, configure, and deploy it.
