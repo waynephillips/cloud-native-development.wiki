@@ -4,7 +4,7 @@ This documentation described the necessary steps to take when starting with a ne
 
 In DevOps, the repository of an application project is the entry point for any automated change - whether it's infrastructure or application related. Changes originating from the same repository typically trigger the same automation workflow. Therefore, it is important to choose the right segregation of services/repositories. 
 
-In general, services related to the same application development project should be organized in a single dedicated repository. Nevertheless, you might decide to create additional repositories for reusable/shared components such as a microservice or a Nuget package. This is a good practice whenever the service or code base will be likely reused in other applications and should be therefore independently deployable. In addition, you might want to create a dedicated application registration for your shared services.
+In general, services related to the same application development project should be organized in a single dedicated repository. Nevertheless, you might decide to create additional repositories for reusable/shared components such as a microservice or a Nuget package. This is a good practice whenever the service or code base will be likely reused in other applications and should be therefore independently deployable. For this segregation, you should follow the steps described below for each of your dedicated services.
 
 ## Steps
 
