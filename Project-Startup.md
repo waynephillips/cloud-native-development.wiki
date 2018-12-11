@@ -13,7 +13,8 @@ In general, services related to the same application development project should 
 1. Initiate Risk Assessment
 1. [Create Repository with Build Pipeline](Create-Repository-with-Build-Pipeline)
 1. [Request creation of App Registration(s)](https://github.com/Dow/devops/blob/master/resources/azure-ad-application/README.md#creating-an-app-registration) (optional)
-1. [Create initial (skeleton) Release definition](vsts-application-release)
+1. [Create Initial Release definition](vsts-application-release)
+
     **Note:** At this point you should have a Build and Release Pipeline in place, but it won't really accomplish very much (if anything) yet.
 ---
 5. Provision Cloud Resources Using IaC
