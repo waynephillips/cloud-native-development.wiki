@@ -31,6 +31,6 @@ When you request an Azure AD Application Registration, include the following det
 Also, ensure that it is set up as follows:
 
 * The functional account fglmsaz@dow.com is added as an Owner of the App Registration **and** Service Principal
-* 'User Assignment Required' is enabled on the Service Principal
+* 'User Assignment Required' is enabled on the Service Principal.
 
 Once it's created, make sure you obtain the Application ID.
