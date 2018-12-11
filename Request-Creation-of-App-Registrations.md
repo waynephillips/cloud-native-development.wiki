@@ -16,7 +16,9 @@ The following rules of thumb apply here:
 
 ## Create an App Registration
 
-There are a limited number of people who can create App Registrations in our Azure AD tenant. This will not be automated at this time.
+There are a limited number of Dow employees who can create App Registrations in the Dow Azure AD tenant. The request needs typically to be sent to an Embedded Security Specialist. 
+
+The creation of app registrations is not automated as of today. IaC is nevertheless supported for app registration updates and should be used for version control and other benefits such as consistency. More information on updating app registration using IaC can be found here: 
 
 ### Requesting an App Registration
 
