@@ -1,0 +1,2 @@
+## Intro
+A risk assessment must be created for every application developed at Dow. The process involves a time-extensive preparation of security documentation and multiple rounds of reviews with the Dow Security team (ISS). Please make sure this process is initiated with your Embedded Security Specialist as soon as possible after the project start.
