@@ -16,7 +16,7 @@ The following rules of thumb apply here:
 
 There are a limited number of Dow employees who can create App Registrations in the Dow Azure AD tenant. The request needs typically to be sent to an Embedded Security Specialist. 
 
-The creation of app registrations is not automated as of today. IaC is nevertheless supported for app registration updates and should be used for version control and other benefits such as consistency. More information on how to update an app registration using IaC can be found here: [Update App Registration(s)](Update-App-Registrations).
+The creation of app registrations is not automated as of today. IaC is nevertheless supported for app registration update and needs to be implemented after the creation of an app registration to configure it. IaC provides benefits such as version control and consistency for an app registration. More information on how to update an app registration using IaC can be found here: [Update App Registration(s)](Update-App-Registrations).
 
 ### How to Request an App Registration
 
@@ -33,4 +33,4 @@ Also, ensure that it is set up as follows:
 * The functional account fglmsaz@dow.com is added as an Owner of the App Registration **and** Service Principal
 * 'User Assignment Required' is enabled on the Service Principal.
 
-Once it's created, make sure you obtain the Application ID.
+Once it's created, make sure you obtain the Application ID. It will be needed later when updating the app registration.
