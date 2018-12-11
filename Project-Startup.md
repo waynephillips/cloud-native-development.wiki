@@ -10,9 +10,9 @@ In general, services related to the same application development project should 
 
 **For each project or shared service/component**, follow these steps: 
 
-1. [Initiate Risk Assessment](Initiate-Risk-Assessment)
-1. [Create Repository with Build Pipeline](Create-Repository-with-Build-Pipeline)
-1. [Request Creation of App Registration(s)](Request-Creation-of-App-Registrations) (optional)
+1. [Initiate Risk Assessment](Initiate-Risk-Assessment) (Ready for Review)
+1. [Create Repository with Build Pipeline](Create-Repository-with-Build-Pipeline) (Ready for Review)
+1. [Request Creation of App Registration(s)](Request-Creation-of-App-Registrations) (optional) (Ready for Review)
 1. [Create Initial Release definition](vsts-application-release)
 
     **Note:** At this point you should have a Build and Release Pipeline in place, but it won't really accomplish very much yet.
@@ -23,5 +23,5 @@ In general, services related to the same application development project should 
 1. [Request Access to Resources](Request-Access-to-Resources)
 1. [Request Access for Automated Database Deployments](Request-Access-for-Automated-Database-Deployments) (optional)
 1. [Configure Cloud Resources Using IaC](Configure-Cloud-Resources-Using-IaC) 
-1. [Update App Registration(s)](Update-App-Registrations) (optional)
+1. [Update App Registration(s)](Update-App-Registrations) (optional)  (Ready for Review)
 1. [Request Adding User Groups to App Registrations](Request-Adding-User-Groups-to-App-Registrations)
