@@ -1,5 +1,3 @@
-# Azure Active Directory (AD) Applications
-
 ## Intro
 At Dow, Azure AD is typically used for authentication purposes. Azure AD is a comprehensive identity and access management solution (SaaS) allowing 
 - the authentication of services and users without directly managing accounts in an application
@@ -18,7 +16,7 @@ The following rules of thumb apply here:
 
 There are a limited number of Dow employees who can create App Registrations in the Dow Azure AD tenant. The request needs typically to be sent to an Embedded Security Specialist. 
 
-The creation of app registrations is not automated as of today. IaC is nevertheless supported for app registration updates and should be used for version control and other benefits such as consistency. More information on updating app registration using IaC can be found here: 
+The creation of app registrations is not automated as of today. IaC is nevertheless supported for app registration updates and should be used for version control and other benefits such as consistency. More information on updating app registration using IaC can be found here: [Update App Registration(s)](Update-App-Registrations).
 
 ### Requesting an App Registration
 
