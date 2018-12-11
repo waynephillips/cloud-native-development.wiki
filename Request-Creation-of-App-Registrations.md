@@ -26,9 +26,9 @@ When you request an Azure AD Application Registration, include the following det
 * Native (public) vs. Web/API (confidential)
 * A unique URL for the application
 
-Note: Only the public/confidential option cannot be changed later.
+**Note:** Only the public/confidential option cannot be changed later during an app registration update.
 
-Also, ensure that it is setup as follows:
+Also, ensure that it is set up as follows:
 
 * The functional account fglmsaz@dow.com is added as an Owner of the App Registration **and** Service Principal
 * 'User Assignment Required' is enabled on the Service Principal
