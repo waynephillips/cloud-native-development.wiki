@@ -17,6 +17,7 @@ In general, services related to the same application development project should 
 
     **Note:** At this point you should have a Build and Release Pipeline in place, but it won't really accomplish very much (if anything) yet.
 ---
+
 5. [Provision Cloud Resources Using IaC](Provision-Cloud-Resources-Using-IaC)
 1. [Request Access to Resources](Request-Access-to-Resources)
 1. [Request Access for Automated Database Deployments](Request-Access-for-Automated-Database-Deployments) (optional)
