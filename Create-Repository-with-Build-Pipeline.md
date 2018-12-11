@@ -1,4 +1,4 @@
-## Intro
+## Overview
 
 In the following steps described below, a project repository and an associated build pipeline is created in GitHub and Azure DevOps, respectively, along with a template build definition file (YAML).
 
