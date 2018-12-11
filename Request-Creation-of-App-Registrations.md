@@ -1,6 +1,12 @@
-# Azure AD Applications
+# Azure Active Directory (AD) Applications
 
 ## Intro
+At Dow, Azure AD is typically used for authentication purposes. Azure AD is a comprehensive identity and access management solution allowing 
+- the authentication of services and users without directly managing accounts in an application
+- the definition of application-specific user groups and roles
+- Single Sign-on (SSO)
+- etc.
+
 ## Create an App Registration
 
 There are a limited number of people who can create App Registrations in our Azure AD tenant. This will not be automated at this time.
