@@ -19,7 +19,5 @@ In general, services related to the same application development project should 
 1. [Create initial (skeleton) Release definition](vsts-application-release)
 
     Note: At this point you should have a Build and Release Pipeline in place, but it won't really accomplish very much (if anything) yet.
-
 ---
-
 1. For each of your resources: [Add a resource to your pipeline](Add-resource-to-pipeline) to provision, configure, and deploy it.
