@@ -8,6 +8,12 @@ At Dow, Azure AD is typically used for authentication purposes. Azure AD is a co
 
 If you have any requirements for authentication or just communication between services, you need to request the creation of one or more app registrations for your solution. 
 
+## How man app registrations does my project need?
+The following rules of thumb apply here:
+- Each environment should have its dedicated app registration (Dev, Test, Prod, etc.)
+- Shareable services should have their dedicated registrations
+- Any project-specific scenarios, such as a second-tier service or Azure Function needs to have dedicated authentication rules, roles, etc.
+
 ## Create an App Registration
 
 There are a limited number of people who can create App Registrations in our Azure AD tenant. This will not be automated at this time.
