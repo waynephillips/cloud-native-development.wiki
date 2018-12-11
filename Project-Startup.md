@@ -1,5 +1,5 @@
 
-## Intro
+## Overview
 This documentation described the necessary steps to take when starting with a new software development project.
 
 In DevOps, the repository of an application project is the entry point for any automated change - whether it's infrastructure or application related. Changes originating from the same repository typically trigger the same automation workflow. Therefore, it is important to choose the right segregation of services/repositories. 
