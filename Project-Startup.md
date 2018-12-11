@@ -19,6 +19,7 @@ In general, services related to the same application development project should 
 ---
 5. [Provision Cloud Resources Using IaC](Provision-Cloud-Resources-Using-IaC)
 1. [Request Access to Resources](Request-Access-to-Resources)
+1. [Request Access for Automated Database Deployments](Request-Access-for-Automated-Database-Deployments)
 1. [Configure Cloud Resources Using IaC](Configure-Cloud-Resources-Using-IaC) 
 1. [Update App Registration(s)](Update-App-Registrations) (optional)
 1. [Request Adding User Groups to App Registrations](Request-Adding-User-Groups-to-App-Registrations)
