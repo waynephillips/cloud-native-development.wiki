@@ -24,8 +24,4 @@ In general, services related to the same application development project should 
 1. Request Adding User Groups to App Registrations
 
 1. Scaffold out deploy folder based on resources required _(Coming Soon)_
-
-
-5. For each of your resources: [Add a resource to your pipeline](Add-resource-to-pipeline) to provision, configure, and deploy it.
-1.
-1.
+1. For each of your resources: [Add a resource to your pipeline](Add-resource-to-pipeline) to provision, configure, and deploy it.
