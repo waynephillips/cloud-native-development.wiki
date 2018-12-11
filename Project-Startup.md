@@ -10,9 +10,14 @@ In general, services related to the same application development project should 
 
 **For each project or shared service/component**, follow these steps: 
 
+1. Initiate Risk Assessment
 1. [Create Repository with Build Pipeline](Create-Repository-with-Build-Pipeline)
-
 1. [Request creation of App Registration(s)](https://github.com/Dow/devops/blob/master/resources/azure-ad-application/README.md#creating-an-app-registration) (optional)
+1. Provision Cloud Resources Using IaC
+1. Request Access to Resources
+1. Configure Cloud Resources Using IaC
+1. Update App Registration(s) (optional)
+1. Request Adding User Groups to App Registrations
 
 1. Scaffold out deploy folder based on resources required _(Coming Soon)_
 
