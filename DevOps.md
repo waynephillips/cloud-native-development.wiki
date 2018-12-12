@@ -5,9 +5,7 @@
 
 ## Getting Started
 
-
-* [Starting a **new project**](Project-Startup)
-* [Continue work on an **existing project**](#) *(Coming soon)*
+* [Starting a **new project**](Starting-a-new-project)
 
 ## More information
 
