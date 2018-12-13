@@ -39,8 +39,7 @@ Follow these steps to create your repository and wire up a bare-bones build & re
 5. [Request Azure Resource Groups](Request-Azure-Resource-Groups)
 1. [Create Repository with Build Pipeline](Create-Repository-with-Build-Pipeline) [Ready for Review]
 1. [Create Initial Release Pipeline](vsts-application-release)
-1. [Provision, Configure, Build, and Deploy your resources](provision-configure-deploy-resources) _Will be a new page with more steps. Rename as appropriate. This should explain the approach to build out the release pipeline, and can link to individual resource types._
-Start implementing your individual resources. You may want to perform these steps as independent pull requests.
+1. [Provision, Configure, Build, and Deploy your resources](provision-configure-deploy-resources)
 
 ---
 --> This will likely go below step 8
