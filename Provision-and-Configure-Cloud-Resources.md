@@ -17,6 +17,8 @@ The steps below assume that you created the repository and release pipeline stru
 Please check the following template details in the resource's documentation before implementing the necessary provisioning steps:
 - Template type: Azure ARM file (JSON) or Azure Powershell
 - Required and optional parameters.
+
+### Add Release Variables
  
 ### Add Artifact to Release Definition
 1. Open release definition
