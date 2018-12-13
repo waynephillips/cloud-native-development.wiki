@@ -3,6 +3,8 @@ _This should also include the following steps:_
 - _Scaffold out initial repo folder/file structure with brief explanation of the structure_
 - _We should also consider including the the IaC publishing step (deploy folder) in the YAML template_
 
+_The scaffolded repository includes a `deploy\ReleaseVariables\Json` directory in which all release variables are stored for deployments. Within the folder, there are JSON files associated with each stage as well as a stage-agnostic release variable file. Any release variable should be added in one of these files instead of directly storing them in Azure DevOps for the sake of version control and due to some Azure-DevOps limitations._
+
 ## Overview
 
 In the following steps described below, a project repository and an associated build pipeline is created in GitHub and Azure DevOps, respectively, along with a template build definition file (YAML).
