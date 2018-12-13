@@ -34,14 +34,26 @@ Please check the following template details in the resource's documentation befo
 
 ### Add Provisioning Task to Release Pipeline
 #### Azure ARM Template
-1. Go to Tasks tab and choose the desired stage.
-1. Within the Provision phase, add a new Azure Powershell or Azure Resource Group Deployment task. Please refer to resource's documentation to see which task type to choose.
-1. 
+1. Go to Tasks tab and choose the targeted stage.
+1. In the Provision phase, add a new Azure Resource Group Deployment task.
+1. Select targeted Azure subscription.
+1. Add environment variable reference `$(ResourceGroupName)` as the Resource Group name.
+1. Add environment variable reference `$(ResourceGroupLocation)` as the deployment location.
+1. Define the path of the targeted ARM template.
+1. Define any required template parameters at a minimum. Use environment variable references wherever possible.
+1. Choose deployment mode `Incremental`.
+1. Save changes in release definition
 
 #### Azure Powershell Template
-1. Go to Tasks tab and choose the desired stage.
-1. Within the Provision phase, add a new Azure Powershell or Azure Resource Group Deployment task. Please refer to resource's documentation to see which task type to choose.
-1. 
+1. Go to Tasks tab and choose the targeted stage.
+1. In the Provision phase, add a new Azure Resource Group Deployment task.
+1. Select targeted Azure subscription.
+1. Add environment variable reference `$(ResourceGroupName)` as the Resource Group name.
+1. Add environment variable reference `$(ResourceGroupLocation)` as the deployment location.
+1. Define the path of the targeted ARM template.
+1. Define any required/optional template parameters in the `Override template variables` section. Use environment variable references wherever possible for version control.
+1. Choose deployment mode `Incremental`.
+1. Save changes in release definition
 
 Wire up necessary resources in release
 define input variables if possible in repo
