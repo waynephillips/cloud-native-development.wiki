@@ -14,7 +14,7 @@ It is essential that you understand the high-level DevOps and IaC concepts befor
 The steps below assume that you created the repository and release pipeline structures described in the [Create Repository with Build Pipeline](Create-Repository-with-Build-Pipeline) and [Create Initial Release Pipeline](vsts-application-release) steps.
 
 ## Provision a Cloud Resource
-1. Open your Release Definition
+1. Open release definition
 1. Add new artifact
     1. Click add new artifact
     1. Choose artifact type: build
