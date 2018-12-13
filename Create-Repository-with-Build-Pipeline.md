@@ -1,3 +1,7 @@
+** This should also include the following steps:
+- Add application code to repository (create app project/solution) and customize YAML (recommending using GUI first and then copy YAML code)
+- Scaffold out initial repo folder/file structure
+
 ## Overview
 
 In the following steps described below, a project repository and an associated build pipeline is created in GitHub and Azure DevOps, respectively, along with a template build definition file (YAML).
