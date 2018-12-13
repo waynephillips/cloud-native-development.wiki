@@ -2,17 +2,36 @@ _Will be a new page with more steps. Rename as appropriate. This should explain 
 Start implementing your individual resources. You may want to perform these steps as independent pull requests.
 
 ## Overview
-This page describes the necessary steps to take to provision and configure cloud resources. The steps described below should be applied to each cloud resource that needs to be part of the overall cloud architecture for a solution.
+This page describes the necessary steps to take to provision and configure cloud resources using IaC. The steps described below should be applied to each cloud resource that needs to be part of the overall cloud architecture for a solution.
 
-You can also find further references to the specific resources currently supported in the Resource Library in the ??? section.
-## Provision
+You can also find further references to the cloud resources currently supported in the Resource Library in the ??? section.
 
-## Configure
+### Infrastructure as Code (IaC) Overview
+
+### Recommended Release Definition Structure
+
 ### Recommended Repository Structure
 
-### Steps
+## Preparation Steps
+Need to be done for the first time / resource
 
-1. asd
+## Create Repository Structure
+- If first time, create configuration orchestration script and update build definition (YAML)
+
+## Modify Build Definition
+
+## Create Release Structure
+- if first time, create phases (provision, etc.) (recommended)
+
+## Provision Cloud Resource
+- Wire up necessary resources in release
+define input variables if possible in repo
+- save release definition, create and run release
+
+## Configure Cloud Resource
+- Add directory for resource, create config script
+- Refer to resource-specific doc for configuration examples
+
 
 ---
 
