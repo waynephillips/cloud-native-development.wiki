@@ -30,7 +30,7 @@ Please check the following template details in the resource's documentation befo
     1. Click save
 ![Select Artifact](https://github.com/Dow/development/blob/devops-docs/docs/devops/images/iac-provision-steps/01_select-artifact.PNG)
 
-### 
+### Add Provisioning Task to Release Pipeline
 1. Do NOT enable Continuous Deployment for the resource artifact. This is required as backward compatibility cannot be guaranteed for IaC templates.
 1. Go to Tasks tab.
 1. Within the Provision phase, add a new Azure Powershell or Azure Resource Group Deployment task. Please refer to resource's documentation to see which task type to choose.
