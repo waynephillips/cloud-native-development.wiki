@@ -6,12 +6,12 @@ This page describes the necessary steps to take to provision and configure cloud
 
 You can also find further references to the cloud resources currently supported in the Resource Library in the ??? section.
 
+## Prerequisites
 ### DevOps and IaC Concept Overview
-It is essential to understand the high-level DevOps and IaC concepts before trying to implement them. Please check out the [DevOps Overview](https://github.com/Dow/development/blob/devops-docs/docs/devops/overview.md#devops) documentation if you haven't done so.
+It is essential that you understand the high-level DevOps and IaC concepts before trying to implement them. Please check out the [DevOps Overview](https://github.com/Dow/development/blob/devops-docs/docs/devops/overview.md#devops) documentation if you haven't done so.
 
-### Recommended Release Definition Structure
-
-### Recommended Repository Structure
+### Recommended Repository and Release Pipeline Structures
+This documentation assumes that you use the repository and release pipeline structures described in [Create Repository with Build Pipeline](Create-Repository-with-Build-Pipeline) and [Create Initial Release Pipeline](vsts-application-release) steps.
 
 ## Preparation Steps
 Need to be done for the first time / resource
