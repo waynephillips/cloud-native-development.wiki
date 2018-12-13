@@ -44,8 +44,8 @@ Once you added the required template variables to the release variable file(s), 
 1. Go to Tasks tab and choose the targeted stage.
 1. In the Provision phase, add a new Azure Resource Group Deployment task. Give it a meaningful name, such as `Provision App Service`.
 1. Select the targeted Azure subscription.
-1. Add environment variable reference `$(ResourceGroupName)` as the Resource Group name.
-1. Add environment variable reference `$(ResourceGroupLocation)` as the deployment location.
+1. Add environment variable reference `$(ResourceGroupName)` as the Resource Group name. For this, there should be a release variable `ResourceGroupName` defined in the release variable JSON file.
+1. Add environment variable reference `$(ResourceGroupLocation)` as the deployment location. For this, there should be a release variable `ResourceGroupLocation` defined in the release variable JSON file.
 1. Define the path of the targeted ARM template.
 1. Define any required/optional template parameters in the `Override template variables` section. Use environment variable references wherever possible for version control.
 1. Choose deployment mode `Incremental`.
@@ -55,8 +55,8 @@ Once you added the required template variables to the release variable file(s), 
 1. Go to Tasks tab and choose the targeted stage.
 1. In the Provision phase, add a new Azure Resource Group Deployment task. Give it a meaningful name, such as `Provision App Service`.
 1. Select the targeted Azure subscription.
-1. Add environment variable reference `$(ResourceGroupName)` as the Resource Group name.
-1. Add environment variable reference `$(ResourceGroupLocation)` as the deployment location.
+1. Add environment variable reference `$(ResourceGroupName)` as the Resource Group name. For this, there should be a release variable `ResourceGroupName` defined in the release variable JSON file.
+1. Add environment variable reference `$(ResourceGroupLocation)` as the deployment location. For this, there should be a release variable `ResourceGroupLocation` defined in the release variable JSON file.
 1. Define the path of the targeted ARM template.
 1. Define any required/optional template parameters in the `Override template variables` section. Use environment variable references wherever possible for version control.
 1. Choose deployment mode `Incremental`.
