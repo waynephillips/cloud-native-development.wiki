@@ -32,12 +32,13 @@ Please check the following template details in the resource's documentation befo
 
 **Note:** _Do NOT enable Continuous Deployment for resource artifacts. This is important as backward compatibility cannot be guaranteed for IaC templates._
 
-### Add an Azure ARM Provisioning Task to Release Pipeline
+### Add Provisioning Task to Release Pipeline
+#### Azure ARM Template
 1. Go to Tasks tab and choose the desired stage.
 1. Within the Provision phase, add a new Azure Powershell or Azure Resource Group Deployment task. Please refer to resource's documentation to see which task type to choose.
 1. 
 
-### Add an Azure Powershell Provisioning Task to Release Pipeline
+#### Azure Powershell Template
 1. Go to Tasks tab and choose the desired stage.
 1. Within the Provision phase, add a new Azure Powershell or Azure Resource Group Deployment task. Please refer to resource's documentation to see which task type to choose.
 1. 
