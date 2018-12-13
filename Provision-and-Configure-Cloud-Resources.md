@@ -13,14 +13,6 @@ It is essential that you understand the high-level DevOps and IaC concepts befor
 ### Recommended Repository and Release Pipeline Structures
 The steps below assume that you use the repository and release pipeline structures described in the [Create Repository with Build Pipeline](Create-Repository-with-Build-Pipeline) and [Create Initial Release Pipeline](vsts-application-release) steps.
 
-## Preparation Steps
-Need to be done for the first time / resource
-
-### Create Repository Structure
-- If first time, create configuration orchestration script and update build definition (YAML)
-
-### Modify Build Definition
-
 ### Create Release Structure
 - if first time, create phases (provision, etc.) (recommended)
 
