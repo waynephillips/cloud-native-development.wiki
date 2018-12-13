@@ -19,7 +19,9 @@ Please check the following template details in the resource's documentation befo
 - Required and optional parameters.
 
 ### Add Release Variables
- 
+The scaffolded repository includes a `deploy\ReleaseVariables\Json` folder in which all release variables are stored for deployments. Within the folder, there is a JSON file associated with each stage as well as a stage-agnostic JSON template. Any release variable should be added in one of the release variable files instead of directly storing them in Azure DevOps for the sake of version control and other Azure-DevOps-related limitations.
+
+
 ### Add Artifact to Release Definition
 1. Open release definition
 1. Add new artifact
