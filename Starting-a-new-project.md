@@ -43,7 +43,7 @@ Follow these steps to create your repository and wire up a bare-bones build & re
 Start implementing your individual resources. You may want to perform these steps as independent pull requests.
 
 ---
-
+--> This will likely go under step 8
 Other tasks that could be moved to resource specific sections?
 
 - [Update App Registration(s)](Update-App-Registrations) (optional)  [Ready for Review]
