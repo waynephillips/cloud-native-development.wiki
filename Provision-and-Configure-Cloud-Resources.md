@@ -46,7 +46,7 @@ Please check the following template details in the resource's documentation befo
 
 #### Azure Powershell Template
 1. Go to Tasks tab and choose the targeted stage.
-1. In the Provision phase, add a new Azure Resource Group Deployment task.
+1. In the Provision phase, add a new Azure Powershell task.
 1. Select targeted Azure subscription.
 1. Add environment variable reference `$(ResourceGroupName)` as the Resource Group name.
 1. Add environment variable reference `$(ResourceGroupLocation)` as the deployment location.
