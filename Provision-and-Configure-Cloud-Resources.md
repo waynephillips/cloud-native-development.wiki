@@ -23,12 +23,12 @@ Need to be done for the first time / resource
 ### Create Release Structure
 - if first time, create phases (provision, etc.) (recommended)
 
-## Provision Cloud Resource
+## Provision a Cloud Resource
 - Wire up necessary resources in release
 define input variables if possible in repo
 - save release definition, create and run release
 
-## Configure Cloud Resource
+## Configure a Cloud Resource
 - Add directory for resource, create config script
 - Refer to resource-specific doc for configuration examples
 
