@@ -10,8 +10,6 @@ There's no specific Service Now request to create DNS subdomain aliases, so you 
    |-----------------------------|-----------------|
    |**Request Type**             | New Static IP Address|
    |**Registration ID**          | N/A|
-   |**Request Type**             | New Static IP Address|
-   |**Registration ID**          | N/A|
    |**Existing Device**          | N/A|
    |**Gateway Address or Desired IP Address**| 0.0.0.0|
    |**Alias Name, if needed**    | _your-subdomain.dow.com_|
