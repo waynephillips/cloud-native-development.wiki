@@ -1,4 +1,4 @@
-**This should also include the following steps:**
+_This should also include the following steps:_
 - Add application code to repository (create app project/solution) and customize YAML (recommending using GUI first and then copy YAML code)
 - Scaffold out initial repo folder/file structure_
 
