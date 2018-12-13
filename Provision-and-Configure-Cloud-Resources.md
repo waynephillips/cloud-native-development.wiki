@@ -8,6 +8,9 @@ You can also find further references to the specific resources currently support
 ## Provision
 
 ## Configure
+### Recommended Repository Structure
+
+### Steps
 
 1. asd
 
