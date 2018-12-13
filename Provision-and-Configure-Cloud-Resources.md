@@ -42,7 +42,7 @@ Once you added the required template variables to the release variable file(s), 
 ### Add Provisioning Task to Release Pipeline
 #### Azure ARM Template
 1. Go to Tasks tab and choose the targeted stage.
-1. In the Provision phase, add a new Azure Resource Group Deployment task.
+1. In the Provision phase, add a new Azure Resource Group Deployment task. Give it a meaningful name, such as `Provision App Service`.
 1. Select targeted Azure subscription.
 1. Add environment variable reference `$(ResourceGroupName)` as the Resource Group name.
 1. Add environment variable reference `$(ResourceGroupLocation)` as the deployment location.
