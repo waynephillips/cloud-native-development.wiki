@@ -14,7 +14,11 @@ It is essential that you understand the high-level DevOps and IaC concepts befor
 The steps below assume that you created the repository and release pipeline structures described in the [Create Repository with Build Pipeline](Create-Repository-with-Build-Pipeline) and [Create Initial Release Pipeline](vsts-application-release) steps.
 
 ## Provision a Cloud Resource
-- Wire up necessary resources in release
+1. Open your Release Definition.
+1. Click add new artifact. Choose artifact type: build. Select the type of cloud resource you want to provision under the `devops-infrastructure-azure` repository:
+![Select Artifact](https://github.com/Dow/development/blob/devops-docs/docs/devops/images/iac-provision-steps/01_select-artifact.PNG)
+
+Wire up necessary resources in release
 define input variables if possible in repo
 - save release definition, create and run release
 
