@@ -6,7 +6,7 @@ This page describes the necessary steps to take to provision and configure cloud
 
 You can also find further references to the cloud resources currently supported in the Resource Library in the ??? section.
 
-### Concept Overview
+### DevOps and IaC Concept Overview
 It is essential to understand the high-level DevOps and IaC concepts before trying to implement them. Please check out the [DevOps Overview](https://github.com/Dow/development/blob/devops-docs/docs/devops/overview.md#devops) documentation if you haven't done so.
 
 ### Recommended Release Definition Structure
