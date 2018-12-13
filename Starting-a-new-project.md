@@ -28,16 +28,16 @@ You'll need to name quite a few things in the steps ahead, so it's good to make 
 ### Every project
 
 1. [Create or Update the Application Portfolio entry](#)
-1. [Initiate Security Risk Assessment process](Initiate-Risk-Assessment) [Ready for Review]
+1. [Initiate Security Risk Assessment process](Initiate-Risk-Assessment)
 1. [Initiate the Export Compliance Assessment](#)
-1. [Request Creation of App Registration(s)](Request-Creation-of-App-Registrations) (optional) [Ready for Review]
+1. [Request Creation of App Registration(s)](Request-Creation-of-App-Registrations) (optional)
 
 ### Every new repository
 
 Follow these steps to create your repository and wire up a bare-bones build & release pipeline.
 
 5. [Request Azure Resource Groups](Request-Azure-Resource-Groups)
-1. [Create Repository with Build Pipeline](Create-Repository-with-Build-Pipeline) [Ready for Review]
+1. [Create Repository with Build Pipeline](Create-Repository-with-Build-Pipeline)
 1. [Create Initial Release Pipeline](vsts-application-release)
 1. [Provision and Configure Cloud Resources](Provision-and-Configure-Cloud-Resources)
 
@@ -46,6 +46,6 @@ Follow these steps to create your repository and wire up a bare-bones build & re
 
 Other tasks that could be moved to resource specific sections?
 
-- [Update App Registration(s)](Update-App-Registrations) (optional)  [Ready for Review]
+- [Update App Registration(s)](Update-App-Registrations) (optional)
 - [Request Access for Automated Database Deployments](Request-Access-for-Automated-Database-Deployments) (optional)
 - [Request Adding User Groups to App Registrations](Request-Adding-User-Groups-to-App-Registrations) - _should be an implementation detail for App Registrations_
