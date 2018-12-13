@@ -1,6 +1,7 @@
 _This should also include the following steps:_
 - _Add application code to repository (create app project/solution) and customize YAML (recommending using GUI first and then copy YAML code)_
 - _Scaffold out initial repo folder/file structure with brief explanation of the structure_
+- _We should also consider including the the IaC publishing step (deploy folder) in the YAML template
 
 ## Overview
 
