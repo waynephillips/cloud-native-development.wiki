@@ -62,7 +62,7 @@ define input variables if possible in repo
 - save release definition, create and run release
 
 ## Configure a Cloud Resource
-- Add directory for resource, create config script
+- Add directory for resource if it doesn't exist, create config script if it doesn't exist
 - Refer to resource-specific doc for configuration examples
 
 
