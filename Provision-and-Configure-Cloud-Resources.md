@@ -7,7 +7,7 @@ This page describes the necessary steps to take to provision and configure cloud
 You can also find further references to the cloud resources currently supported in the Resource Library in the ??? section.
 
 ### Concept Overview
-It is important to understand the high-level DevOps concept before trying to implement it. Please refer to the [DevOps Overview](https://github.com/Dow/development/blob/devops-docs/docs/devops/overview.md#all-together-cicd-and-iac) documentation.
+It is essential to understand the high-level DevOps concept before trying to implement it. Please check out the [DevOps Overview](https://github.com/Dow/development/blob/devops-docs/docs/devops/overview.md#devops) documentation if you have not done so.
 
 ### Recommended Release Definition Structure
 
