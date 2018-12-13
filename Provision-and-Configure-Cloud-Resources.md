@@ -15,12 +15,12 @@ You can also find further references to the cloud resources currently supported 
 ## Preparation Steps
 Need to be done for the first time / resource
 
-## Create Repository Structure
+### Create Repository Structure
 - If first time, create configuration orchestration script and update build definition (YAML)
 
-## Modify Build Definition
+### Modify Build Definition
 
-## Create Release Structure
+### Create Release Structure
 - if first time, create phases (provision, etc.) (recommended)
 
 ## Provision Cloud Resource
