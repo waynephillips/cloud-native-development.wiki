@@ -1,5 +1,8 @@
 *Note: This is a Work In Progress! Check with [DevOps](https://github.com/orgs/ChicagoDMC/teams/devops) for the any assistance!*
 
+*This should be updated*
+*Add section about Recommended Release Pipeline Structure, etc.*
+
 # Create Release Definition
 
 In VSTS, create a new release.
