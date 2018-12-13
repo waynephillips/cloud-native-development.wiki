@@ -1,6 +1,8 @@
 _Will be a new page with more steps. Rename as appropriate. This should explain the approach to build out the release pipeline, and can link to individual resource types._
 Start implementing your individual resources. You may want to perform these steps as independent pull requests.
 
+_SANDBOX ENVIRONMENT????_
+
 ## Overview
 This page describes the necessary steps to take to provision and configure cloud resources using Infrastructure as Code (IaC). The steps described below should be applied to each cloud resource that needs to be part of the overall cloud architecture for a solution.
 
@@ -19,7 +21,6 @@ Please check the following template details in the resource's documentation befo
 - Required and optional parameters.
 
 ### Add Release Variables
-The scaffolded repository includes a `deploy\ReleaseVariables\Json` directory in which all release variables are stored for deployments. Within the folder, there are JSON files associated with each stage as well as a stage-agnostic release variable file. Any release variable should be added in one of these files instead of directly storing them in Azure DevOps for the sake of version control and due to some Azure-DevOps limitations.
 
 
 ### Add Artifact to Release Definition
