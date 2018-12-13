@@ -6,7 +6,7 @@ This page describes the necessary steps to take to provision and configure cloud
 
 You can also find further references to the cloud resources currently supported in the Resource Library in the ??? section.
 
-### IaC Concept Overview
+### Concept Overview
 
 ### Recommended Release Definition Structure
 
