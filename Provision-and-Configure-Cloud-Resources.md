@@ -40,7 +40,7 @@ Please check the following template details in the resource's documentation befo
 1. Add environment variable reference `$(ResourceGroupName)` as the Resource Group name.
 1. Add environment variable reference `$(ResourceGroupLocation)` as the deployment location.
 1. Define the path of the targeted ARM template.
-1. Define any required template parameters at a minimum. Use environment variable references wherever possible.
+1. Define any required/optional template parameters in the `Override template variables` section. Use environment variable references wherever possible for version control.
 1. Choose deployment mode `Incremental`.
 1. Save changes in release definition
 
