@@ -14,6 +14,11 @@ It is essential that you understand the high-level DevOps and IaC concepts befor
 The steps below assume that you created the repository and release pipeline structures described in the [Create Repository with Build Pipeline](Create-Repository-with-Build-Pipeline) and [Create Initial Release Pipeline](vsts-application-release) steps.
 
 ## Provision a Cloud Resource
+Please check the following template details in the resource's documentation before implementing the necessary provisioning steps:
+1. Template type: Azure ARM file (JSON) or Azure Powershell
+1. Required and optional parameters.
+ 
+### Add Artifact to Release Definition
 1. Open release definition
 1. Add new artifact
     1. Click add new artifact
@@ -22,7 +27,14 @@ The steps below assume that you created the repository and release pipeline stru
     1. Choose Specific version as Default version. This is required as backward compatibility cannot be guaranteed for IaC templates.
     1. Choose latest available version
     1. Remove underscore from default artifact name.
+    1. Click save
 ![Select Artifact](https://github.com/Dow/development/blob/devops-docs/docs/devops/images/iac-provision-steps/01_select-artifact.PNG)
+
+### 
+1. Do NOT enable Continuous Deployment for the resource artifact. This is required as backward compatibility cannot be guaranteed for IaC templates.
+1. Go to Tasks tab.
+1. Within the Provision phase, add a new Azure Powershell or Azure Resource Group Deployment task. Please refer to resource's documentation to see which task type to choose.
+1. 
 
 Wire up necessary resources in release
 define input variables if possible in repo
