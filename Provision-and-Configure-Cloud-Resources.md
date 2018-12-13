@@ -24,13 +24,13 @@ Please check the following template details in the resource's documentation befo
     1. Click add new artifact
     1. Choose artifact type: build
     1. Select the type of cloud resource you want to provision under the `devops-infrastructure-azure` repository
-    1. Choose Specific version as Default version. This is required as backward compatibility cannot be guaranteed for IaC templates.
+    1. Choose Specific version as Default version. This is important as backward compatibility cannot be guaranteed for IaC templates.
     1. Choose latest available version
     1. Remove underscore from default artifact name.
     1. Click save
 ![Select Artifact](https://github.com/Dow/development/blob/devops-docs/docs/devops/images/iac-provision-steps/01_select-artifact.PNG)
 
-**Note:** _Do NOT enable Continuous Deployment for resource artifacts. This is required as backward compatibility cannot be guaranteed for IaC templates._
+**Note:** _Do NOT enable Continuous Deployment for resource artifacts. This is important as backward compatibility cannot be guaranteed for IaC templates._
 
 ### Add Provisioning Task to Release Pipeline
 1. Go to Tasks tab.
