@@ -43,9 +43,10 @@ Follow these steps to create your repository and wire up a bare-bones build & re
 Start implementing your individual resources. You may want to perform these steps as independent pull requests.
 
 ---
---> This will likely go under step 8
+--> This will likely go below step 8
+
 Other tasks that could be moved to resource specific sections?
 
 - [Update App Registration(s)](Update-App-Registrations) (optional)  [Ready for Review]
-- [Request Access for Automated Database Deployments](Request-Access-for-Automated-Database-Deployments) (optional) - _should be an implementation detail for App Registrations_
+- [Request Access for Automated Database Deployments](Request-Access-for-Automated-Database-Deployments) (optional)
 - [Request Adding User Groups to App Registrations](Request-Adding-User-Groups-to-App-Registrations) - _should be an implementation detail for App Registrations_
