@@ -19,7 +19,7 @@ The steps below assume that you created the repository and release pipeline stru
     1. Click add new artifact
     1. Choose artifact type: build
     1. Select the type of cloud resource you want to provision under the `devops-infrastructure-azure` repository
-    1. Choose Specific version as Default version
+    1. Choose Specific version as Default version. This is required as backward compatibility cannot be guaranteed for IaC templates.
     1. Choose latest available version
     1. Remove underscore from default artifact name.
 ![Select Artifact](https://github.com/Dow/development/blob/devops-docs/docs/devops/images/iac-provision-steps/01_select-artifact.PNG)
