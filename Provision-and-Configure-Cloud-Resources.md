@@ -1,8 +1,6 @@
 ## Overview
 This page describes the necessary steps to take to provision and configure cloud resources using Infrastructure as Code (IaC). The steps described below should be applied to each cloud resource that needs to be part of the overall cloud architecture for a solution.
 
-You can also find further references to the cloud resources currently supported in the Resource Library in the ??? section.
-
 ## Prerequisites
 ### Concept Overview
 It is essential that you understand the high-level DevOps and IaC concepts before trying to implement them. Please check out the [DevOps Overview](https://github.com/Dow/development/blob/devops-docs/docs/devops/overview.md#devops) documentation first if you haven't done so yet.
