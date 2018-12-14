@@ -23,7 +23,7 @@ Please check the following template details in the resource's documentation befo
 - Template type: Azure ARM file (JSON) or Azure Powershell
 - Required and optional parameters.
 
-It is recommended that you first provision the cloud resources in a Sandbox environment following the steps in this section and then write any necessary configuration scripts described in [Configure a Cloud Resource](https://github.com/Dow/development/wiki/Provision-and-Configure-Cloud-Resources#configure-a-cloud-resource). By doing so, you can quickly test your configuration scripts locally before merging them to the repository and you'll need to spend significantly less time with debugging in Azure DevOps.
+It is recommended that you first provision the cloud resources in a Sandbox environment following the steps in this section and then write any necessary configuration scripts described in [Configure a Cloud Resource](https://github.com/Dow/development/wiki/Provision-and-Configure-Cloud-Resources#configure-a-cloud-resource). By doing so, you can quickly test your configuration scripts locally before merging them to the repository and you will likely need to spend much less time with debugging in Azure DevOps.
 
 ### Add Release Variables
 Add any necessary template variables to the appropriate release variable JSON file in your repository. The release variable JSON files can be found under `deploy\ReleaseVariables\Json`. For more information about the repository structure and the files included, refer to [Create Repository with Build Pipeline](Create-Repository-with-Build-Pipeline).
