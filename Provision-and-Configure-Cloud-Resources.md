@@ -90,7 +90,7 @@ Write-Host "Configuring ApiAppService..."
 ````
 4. Write any desired configurations within the resource configuration script. 
 
-**Recommendations:** 
+#### Recommendations
 - If your logic involves many steps, you might want to use functions or even create and call multiple sub-scripts in a similar way to the example above.
 - Use available release variables whenever possible for referencing resource name, settings, etc. Release variables in Azure DevOps are environment variables stored at the start of an agent's sessions. Do not forget to explicitly check for null/empty values. For example:
 ```` powershell
