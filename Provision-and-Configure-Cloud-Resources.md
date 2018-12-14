@@ -88,7 +88,7 @@ The following steps need to be done only if your resource does not have a config
 Write-Host "Configuring ApiAppService..."
 & "$PSScriptRoot\ApiAppService\ConfigureApiAppService.ps1"
 ````
-1. Write any desired configurations within the resource configuration script. If your logic involves many steps, you might want to use functions or even create and call multiple sub-scripts in a similar way to the previous example.
+4. Write any desired configurations within the resource configuration script. If your logic involves many steps, you might want to use functions or even create and call multiple sub-scripts in a similar way to the previous example.
 
 ---
 
