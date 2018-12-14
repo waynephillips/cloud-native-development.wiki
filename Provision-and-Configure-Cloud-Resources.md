@@ -57,6 +57,7 @@ Once you added the required release variables in the repository, create a PR and
 1. Wire up any required/optional template arguments in the `Override template variables` section. Use the release variables previously saved in the repository's release variable JSON file(s) wherever possible.
 1. Choose deployment mode `Incremental`.
 1. Save changes in release definition
+1. Create (run) new release.
 
 #### Azure Powershell Template
 1. Go to Tasks tab and choose the targeted stage.
@@ -70,10 +71,7 @@ Once you added the required release variables in the repository, create a PR and
 **Note:** _Secure strings such as SQL connection strings must always be wired up explicitly as they are not stored as environment variables on the agent for security reasons._
 1. Select preferred Azure Powershell version (see resource documentation for latest supported version).
 1. Save changes in release definition
-
-Wire up necessary resources in release
-define input variables if possible in repo
-- save release definition, create and run release
+1. Create (run) new release.
 
 ## Configure a Cloud Resource
 - Add directory for resource if it doesn't exist, create config script if it doesn't exist
