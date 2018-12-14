@@ -18,14 +18,15 @@ The steps below also assume that you defined the following release variables for
 For more information about the repository structure and the files included, refer to [Create Repository with Build Pipeline](Create-Repository-with-Build-Pipeline).
 
 ## Provision a Cloud Resource
+It is recommended that you first provision the cloud resources in a Sandbox environment following the steps in this section and then write any necessary configuration scripts described in [Configure a Cloud Resource](https://github.com/Dow/development/wiki/Provision-and-Configure-Cloud-Resources#configure-a-cloud-resource). By doing so, you can quickly test your configuration scripts locally before merging them to the repository and you will likely need to spend much less time with debugging in Azure DevOps.
+
+### Preparation Steps
 Please check the following template details in the resource's documentation before starting with the provisioning steps:
 - Any required dependencies
 - Template type: Azure ARM file (JSON) or Azure Powershell
 - Required and optional parameters.
 
-Resource documentations can be found in the `dow/devops` repository under `resources`.
-
-It is recommended that you first provision the cloud resources in a Sandbox environment following the steps in this section and then write any necessary configuration scripts described in [Configure a Cloud Resource](https://github.com/Dow/development/wiki/Provision-and-Configure-Cloud-Resources#configure-a-cloud-resource). By doing so, you can quickly test your configuration scripts locally before merging them to the repository and you will likely need to spend much less time with debugging in Azure DevOps.
+Resource documentations can be found in the `dow/devops` repository within the `resources` folder.
 
 ### Add Release Variables
 Add any necessary template variables to the appropriate release variable JSON file in your repository. The release variable JSON files can be found under `deploy\ReleaseVariables\Json`. For more information about the repository structure and the files included, refer to [Create Repository with Build Pipeline](Create-Repository-with-Build-Pipeline).
