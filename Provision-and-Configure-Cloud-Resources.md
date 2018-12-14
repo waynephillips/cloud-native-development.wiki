@@ -16,7 +16,11 @@ It is essential that you understand the high-level DevOps and IaC concepts befor
 The steps below assume that you created the repository and release pipeline structures described in the [Create Repository with Build Pipeline](Create-Repository-with-Build-Pipeline) and [Create Initial Release Pipeline](vsts-application-release) steps.
 
 ### Release Variables
-The steps below also assume that you defined the 
+The steps below also assume that you defined the following release variables for each stage under `deploy\ReleaseVariables\Json` in your repository:
+- `ResourceGroupName`
+- `ResourceGroupLocation`.
+
+For more information about the repository structure and the files included, refer to [Create Repository with Build Pipeline](Create-Repository-with-Build-Pipeline).
 
 ## Provision a Cloud Resource
 Please check the following template details in the resource's documentation before starting with the provisioning steps:
@@ -28,10 +32,6 @@ It is recommended that you first provision the cloud resources in a Sandbox envi
 
 ### Add Release Variables
 Add any necessary template variables to the appropriate release variable JSON file in your repository. The release variable JSON files can be found under `deploy\ReleaseVariables\Json`. For more information about the repository structure and the files included, refer to [Create Repository with Build Pipeline](Create-Repository-with-Build-Pipeline).
-
-In addition to the resource-specific parameters, makes sure you specified the following release variables for each stage:
-- `ResourceGroupName`
-- `ResourceGroupLocation`
 
 Once you added the required release variables in the repository, create a PR and merge the changes to master.
 
