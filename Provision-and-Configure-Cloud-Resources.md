@@ -23,6 +23,8 @@ Please check the following template details in the resource's documentation befo
 - Template type: Azure ARM file (JSON) or Azure Powershell
 - Required and optional parameters.
 
+Resource-specific documentations can be found in the `devops-infrastructure-azure` repository
+
 It is recommended that you first provision the cloud resources in a Sandbox environment following the steps in this section and then write any necessary configuration scripts described in [Configure a Cloud Resource](https://github.com/Dow/development/wiki/Provision-and-Configure-Cloud-Resources#configure-a-cloud-resource). By doing so, you can quickly test your configuration scripts locally before merging them to the repository and you will likely need to spend much less time with debugging in Azure DevOps.
 
 ### Add Release Variables
@@ -35,7 +37,7 @@ Once you added the required release variables in the repository, create a PR and
 1. Add new artifact
     1. Click add new artifact
     1. Choose artifact type: build
-    1. Select the type of cloud resource you want to provision under the `devops-infrastructure-azure` repository
+    1. Select the type of cloud resource you want to provision under `devops-infrastructure-azure`
     1. Choose Specific version as Default version. This is important as backward compatibility cannot be guaranteed for IaC templates.
     1. Choose latest available version
     1. Remove underscore from default artifact name.
