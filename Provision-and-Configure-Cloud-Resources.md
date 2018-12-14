@@ -25,6 +25,10 @@ Please check the following template details in the resource's documentation befo
 ### Add Release Variables
 Add any necessary template variables to the appropriate release variable JSON file in your repository. The release variable JSON files can be found under `deploy\ReleaseVariables\Json`. For more information about the repository structure and the files included, refer to [Create Repository with Build Pipeline](Create-Repository-with-Build-Pipeline).
 
+In addition to the resource-specific parameters, makes sure you specified the following release variables:
+- `ResourceGroupName`
+- `ResourceGroupLocation`
+
 Once you added the required template variables to the release variable file(s), create a PR and merge your changes to master.
 
 ### Add Artifact to Release Definition
