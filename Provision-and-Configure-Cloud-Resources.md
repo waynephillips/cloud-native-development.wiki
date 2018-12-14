@@ -82,11 +82,11 @@ The following steps need to be done only if your resource does not have a config
 
 1. Add a folder with a descriptive name, such as `ApiAppService`, for your resource configuration within the `PreDeploy` directory.
 1. Add a `.ps1` Powershell script file, such as `ConfigureApiAppService.ps1` within the folder.
-1. Reference the resource configuration script within the `PreDeploy.ps1` script so that it gets triggered. For example:
+1. Reference the resource configuration script within the `PreDeploy.ps1` script so that it gets triggered. It is recommended that you write descriptive logs in your scripts for easier debugging in Azure DevOps. For example:
 ```` powershell
-# Configure FunctionApp
-Write-Host "Configuring FunctionApp..."
-& "$PSScriptRoot\FunctionApp\ConfigureFunctionApp.ps1"
+# Configure ApiAppService
+Write-Host "Configuring ApiAppService..."
+& "$PSScriptRoot\ApiAppService\ConfigureApiAppService.ps1"
 ````
 
 ---
