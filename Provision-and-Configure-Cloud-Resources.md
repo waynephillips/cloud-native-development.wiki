@@ -16,9 +16,9 @@ It is essential that you understand the high-level DevOps and IaC concepts befor
 The steps below assume that you created the repository and release pipeline structures described in the [Create Repository with Build Pipeline](Create-Repository-with-Build-Pipeline) and [Create Initial Release Pipeline](vsts-application-release) steps.
 
 ### Release Variables
-The steps below also assume that you defined the following release variables for each stage under `deploy\ReleaseVariables\Json` in your repository:
+The steps below also assume that you defined the following release variables for each stage in your repository under `deploy\ReleaseVariables\Json` at a minimum:
 - `ResourceGroupName`
-- `ResourceGroupLocation`.
+- `ResourceGroupLocation`
 
 For more information about the repository structure and the files included, refer to [Create Repository with Build Pipeline](Create-Repository-with-Build-Pipeline).
 
