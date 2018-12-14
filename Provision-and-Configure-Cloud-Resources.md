@@ -102,7 +102,3 @@ Param(
     [string] $AppRegistrationJsonPath = $env:AppRegistrationJsonPath
 )
 ````
-
----
-
-## Q&A
