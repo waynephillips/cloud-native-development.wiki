@@ -89,7 +89,7 @@ The following steps need to be done only if your resource does not have a config
 Write-Host "Configuring ApiAppService..."
 & "$PSScriptRoot\ApiAppService\ConfigureApiAppService.ps1"
 ````
-4. Write any desired configurations within the resource configuration script.
+5. Write any desired configurations within the resource configuration script.
 1. If you have previously set up an environment (for example, in the Sandbox subscription) for testing configuration scripts, test all scripts by running `LocalTestSandbox.ps1` from your local machine.
 1. Once done, create PR and merge changes to master.
 
