@@ -66,7 +66,7 @@ Once you added the required release variables in the repository, create a PR and
 1. Add environment variable reference `$(ResourceGroupName)` as the Resource Group name.
 1. Add environment variable reference `$(ResourceGroupLocation)` as the deployment location.
 1. Define the path of the targeted ARM template.
-1. In the `Script Arguments` section, wire up any script arguments that must be passed in to the script explicitly. Any other arguments that were set as release variables in the release variable JSON file(s) don't need to be defined here as long as the script references them with the correct names. 
+1. In the `Script Arguments` section, wire up any script arguments that must be passed in to the script explicitly. Any other arguments that were set as release variables in the release variable JSON file(s) don't need to be defined here as long as the script references them with the correct names.
 
 **Note:** _Secure strings such as SQL connection strings must always be wired up explicitly as they are not stored as environment variables on the agent for security reasons._
 1. Select preferred Azure Powershell version (see resource documentation for latest supported version).
@@ -74,14 +74,11 @@ Once you added the required release variables in the repository, create a PR and
 1. Create (run) new release.
 
 ## Configure a Cloud Resource
-- Add directory for resource if it doesn't exist, create config script if it doesn't exist
-- Refer to resource-specific doc for configuration examples
 
+Although the provisioning templates have default configurations and offer options for some customization in the form of input parameters, there is a good chance that a resource needs further custom configurations. These additional project-specific configuration scripts can be written using Powershell and should be stored in a dedicated resource folder within the `PreDeploy` directory. For more information about the repository structure and the files included, refer to [Create Repository with Build Pipeline](Create-Repository-with-Build-Pipeline). You can also check the resource documentation for recommended configurations and Powershell script examples.
+
+### A
 
 ---
 
 ## Q&A
-
-### asd
-
-### asd
