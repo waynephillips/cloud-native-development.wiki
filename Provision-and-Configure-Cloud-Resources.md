@@ -77,7 +77,17 @@ Once you added the required release variables in the repository, create a PR and
 
 Although the provisioning templates have default configurations and offer options for some customization in the form of input parameters, there is a good chance that a resource needs further custom configurations. These additional project-specific configuration scripts can be written using Powershell and should be stored in a dedicated resource folder within the `PreDeploy` directory. For more information about the repository structure and the files included, refer to [Create Repository with Build Pipeline](Create-Repository-with-Build-Pipeline). You can also check the resource documentation for recommended configurations and Powershell script examples.
 
-### A
+### Add Configuration File for Resource
+The following steps need to be done only if your resource does not have a configuration script in the repository yet.
+
+1. Add a folder with a descriptive name, such as `ApiAppService`, for your resource configuration within the `PreDeploy` directory.
+1. Add a `.ps1` Powershell script file, such as `ConfigureApiAppService.ps1` within the folder.
+1. Reference the resource configuration script within the `PreDeploy.ps1` script so that it gets triggered. For example:
+```` powershell
+# Configure FunctionApp
+Write-Host "Configuring FunctionApp..."
+& "$PSScriptRoot\FunctionApp\ConfigureFunctionApp.ps1"
+````
 
 ---
 
