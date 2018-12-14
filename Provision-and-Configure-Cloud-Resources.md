@@ -15,6 +15,9 @@ It is essential that you understand the high-level DevOps and IaC concepts befor
 ### Repository and Release Pipeline Structures
 The steps below assume that you created the repository and release pipeline structures described in the [Create Repository with Build Pipeline](Create-Repository-with-Build-Pipeline) and [Create Initial Release Pipeline](vsts-application-release) steps.
 
+### Release Variables
+The steps below also assume that you defined the 
+
 ## Provision a Cloud Resource
 Please check the following template details in the resource's documentation before starting with the provisioning steps:
 - Any required dependencies
@@ -69,7 +72,7 @@ Once you added the required release variables in the repository, create a PR and
 1. In the `Script Arguments` section, wire up any script arguments that must be passed in to the script explicitly. Any other arguments that were set as release variables in the release variable JSON file(s) don't need to be defined here as long as the script references them with the correct names.
 
 **Note:** _Secure strings such as SQL connection strings must always be wired up explicitly as they are not stored as environment variables on the agent for security reasons._
-1. Select preferred Azure Powershell version (see resource documentation for latest supported version).
+1. Select `6.4.0` as the preferred Azure Powershell version
 1. Save changes in release definition
 1. Create (run) new release.
 
