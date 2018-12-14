@@ -54,7 +54,7 @@ Once you added the required release variables in the repository, create a PR and
 1. Add environment variable reference `$(ResourceGroupName)` as the Resource Group name.
 1. Add environment variable reference `$(ResourceGroupLocation)` as the deployment location.
 1. Define the path of the targeted ARM template.
-1. Wire up any required/optional template parameters in the `Override template variables` section. Use the release variables previously saved in the repository's release variable JSON file(s) wherever possible.
+1. Wire up any required/optional template arguments in the `Override template variables` section. Use the release variables previously saved in the repository's release variable JSON file(s) wherever possible.
 1. Choose deployment mode `Incremental`.
 1. Save changes in release definition
 
@@ -65,7 +65,7 @@ Once you added the required release variables in the repository, create a PR and
 1. Add environment variable reference `$(ResourceGroupName)` as the Resource Group name.
 1. Add environment variable reference `$(ResourceGroupLocation)` as the deployment location.
 1. Define the path of the targeted ARM template.
-1. Wire up any required/optional template parameters in the `Override template variables` section. Use the release variables previously saved in the repository's release variable JSON file(s) wherever possible.
+1. In the `Script Arguments` section, wire up any script arguments that must be passed in to the script explicitly. Any other arguments that were set as release variables in the release variable JSON file(s) don't need to be defined here as long as the script references their correct names.
 1. Choose deployment mode `Incremental`.
 1. Save changes in release definition
 
