@@ -2,7 +2,7 @@
 
 *This should be updated.*
 
-*Add section about Recommended Release Pipeline Structure with brief description of phase (what is it going to be used for), etc.*
+*Add section about Recommended Release Pipeline Structure with brief description of each phase (what is it going to be used for), etc.*
 
 # Create Release Definition
 
