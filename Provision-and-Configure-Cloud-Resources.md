@@ -29,7 +29,7 @@ In addition to the resource-specific parameters, makes sure you specified the fo
 - `ResourceGroupName`
 - `ResourceGroupLocation`
 
-Once you added the required template variables to the release variable file(s), create a PR and merge your changes to master.
+Once you added the required release variables in the repository, create a PR and merge the changes to master.
 
 ### Add Artifact to Release Definition
 1. Open release definition
