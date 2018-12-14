@@ -3,7 +3,7 @@ Start implementing your individual resources. You may want to perform these step
 
 _SANDBOX ENVIRONMENT????_
 
-_Add preparation step somewhere for filling out scaffolded release variables in project repository_
+_Add preparation step somewhere for filling out scaffolded release variables (such as ResourceGroupName, etc.) in project repository_
 
 ## Overview
 This page describes the necessary steps to take to provision and configure cloud resources using Infrastructure as Code (IaC). The steps described below should be applied to each cloud resource that needs to be part of the overall cloud architecture for a solution.
