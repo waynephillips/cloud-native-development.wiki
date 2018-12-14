@@ -1,7 +1,7 @@
 _This should also include the following steps:_
 - _Add application code to repository (create app project/solution) and customize YAML (recommending using GUI first and then copy YAML code)_
-- _Scaffold out initial repo folder/file structure with brief explanation of the structure_
-- _We should also consider including the the IaC publishing step (deploy folder) in the YAML template_
+- _Automated scaffolding of initial repo IaC folder/file structure with brief explanation of the structure_
+- _We should also consider including the IaC publishing step (deploy folder) in the YAML template_
 
 _Release Variables_
 _The scaffolded repository includes a `deploy\ReleaseVariables\Json` directory in which all release variables are stored for deployments. Within the folder, there are JSON files associated with each stage as well as a stage-agnostic release variable file. Any release variable should be added in one of these files instead of directly storing them in Azure DevOps for the sake of version control and due to some Azure-DevOps limitations._
