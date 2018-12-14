@@ -49,7 +49,7 @@ Once you added the required release variables in the repository, create a PR and
 #### Azure ARM Template
 1. Go to Tasks tab and choose the targeted stage.
 1. In the Provision phase, add a new Azure Resource Group Deployment task. Give it a meaningful name, such as `Provision App Service`.
-1. Select the targeted Azure subscription.
+1. Select the targeted Azure subscription. Use `DWZ-MS-Corp-01` for Dev, Test and Prod environments; select `DWZ-MS-Sandbox-Dev-Test` for a Sandbox environment.
 1. Add environment variable reference `$(ResourceGroupName)` as the Resource Group name.
 1. Add environment variable reference `$(ResourceGroupLocation)` as the deployment location.
 1. Define the path of the targeted ARM template.
