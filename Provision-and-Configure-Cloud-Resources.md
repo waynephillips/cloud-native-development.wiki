@@ -80,6 +80,7 @@ Although the provisioning templates have default configurations and offer option
 ### Add Configuration File for Resource
 The following steps need to be done only if your resource does not have a configuration script in the repository yet.
 
+1. Create feature branch.
 1. Add a folder with a descriptive name, such as `ApiAppService`, for your resource configuration within the `PreDeploy` directory.
 1. Add a `.ps1` Powershell script file, such as `ConfigureApiAppService.ps1` within the folder.
 1. Reference the resource configuration script within the `PreDeploy.ps1` script so that it gets triggered. It is recommended that you write descriptive logs in your scripts for easier debugging in Azure DevOps. For example:
@@ -89,7 +90,8 @@ Write-Host "Configuring ApiAppService..."
 & "$PSScriptRoot\ApiAppService\ConfigureApiAppService.ps1"
 ````
 4. Write any desired configurations within the resource configuration script.
-1. If you have previously set up an environment (for example, in the Sandbox subscription) for testing configuration scripts, Test all scripts by running `LocalTestSandbox.ps1` from your local machine.
+1. If you have previously set up an environment (for example, in the Sandbox subscription) for testing configuration scripts, test all scripts by running `LocalTestSandbox.ps1` from your local machine.
+1. Once done, create PR and merge changes to master.
 
 #### Recommendations
 - If your logic involves many steps, you might want to use functions or even create and call multiple sub-scripts in a similar way to the example above.
