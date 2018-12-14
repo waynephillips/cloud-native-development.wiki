@@ -65,7 +65,9 @@ Once you added the required release variables in the repository, create a PR and
 1. Add environment variable reference `$(ResourceGroupName)` as the Resource Group name.
 1. Add environment variable reference `$(ResourceGroupLocation)` as the deployment location.
 1. Define the path of the targeted ARM template.
-1. In the `Script Arguments` section, wire up any script arguments that must be passed in to the script explicitly. Any other arguments that were set as release variables in the release variable JSON file(s) don't need to be defined here as long as the script references their correct names.
+1. In the `Script Arguments` section, wire up any script arguments that must be passed in to the script explicitly. Any other arguments that were set as release variables in the release variable JSON file(s) don't need to be defined here as long as the script references them with the correct names. 
+
+**Note:** _Secure strings such as SQL connection strings must always be wired up explicitly as they are not stored as environment variables on the agent for security reasons._
 1. Choose deployment mode `Incremental`.
 1. Save changes in release definition
 
