@@ -9,6 +9,6 @@
 
 ## More information
 
-* [List of **DevOps enabled services**](DevOps-Enabled-Services) *(Coming soon)*
+* [List of **DevOps enabled services**](https://github.com/Dow/devops/README.md) *(Coming soon)*
 * [**Track progress** of our DevOps capabilities](https://github.com/Dow/devops/wiki/release-notes)
 * [**Submit issues** or **request features**](https://github.com/Dow/devops/issues/new)
