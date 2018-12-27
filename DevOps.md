@@ -1,6 +1,6 @@
 ## Introduction
 
-* [DevOps Overview](https://github.com/Dow/development/blob/devops-docs/docs/devops/overview.md)
+* [DevOps Overview](https://github.com/Dow/development/blob/master/docs/devops/overview.md)
 * [DevOps Working Agreement](https://workspaces.bsnconnect.com/:p:/s/DigitalMarketPlaceCenter/EUnlzIMdZWFLnDtzBZ8of1sBSB4qV0LZKUBY9mnDy20-Xg)
 
 ## Getting Started
