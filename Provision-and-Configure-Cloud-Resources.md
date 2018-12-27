@@ -1,21 +1,44 @@
 ## Overview
-This page describes the necessary steps to take to provision and configure cloud resources using Infrastructure as Code (IaC). The steps described below should be applied to each cloud resource that needs to be part of the overall cloud architecture for a solution.
 
-## Prerequisites
-### Concept Overview
-It is essential that you understand the high-level DevOps and IaC concepts before trying to implement them. Please check out the [DevOps Overview](https://github.com/Dow/development/blob/devops-docs/docs/devops/overview.md#devops) documentation first if you haven't done so yet.
+By now, you should understand the [concept of DevOps](https://github.com/Dow/development/blob/devops-docs/docs/devops/overview.md#devops). 
 
-### Repository and Release Pipeline Structures
-The steps below assume that you created the repository and release pipeline structures described in the [Create Repository with Build Pipeline](Create-Repository-with-Build-Pipeline) and [Create Initial Release Pipeline](vsts-application-release) steps.
+DevOps automation can be done in many ways. Below is the standardized approach the Digital Marketplace Centers should be using for platform provisioning, configuration, and deployment.
+
+---
+
+## Deploy script and pipeline structure
+
+> _A section to give information about file and folder structure_
 
 ### Release Variables
-The steps below also assume that you defined the following release variables for each stage in your repository under `deploy\ReleaseVariables\Json` at a minimum:
-- `ResourceGroupName`
-- `ResourceGroupLocation`
 
-For more information about the repository structure and the files included, refer to [Create Repository with Build Pipeline](Create-Repository-with-Build-Pipeline).
+The scaffolded repository includes a `\deploy\ReleaseVariables\Json` directory in which all release variables are stored for deployments. This folder contains JSON files associated with each stage as well as a stage-agnostic release variable file. Any release variable should be added in one of these files instead of directly storing them in Azure DevOps for the sake of version control and due to some Azure-DevOps limitations.
+
+_[Image of folder structure]_
+
+### Phases
+
+- Provision
+- App Registration (private agent)
+- Pre-Deploy
+- Deployment
+- Post-Deploy (optional)
+
+---
+
+## Platform Provisioning and Configuration
+
+### Prerequisites
+
+- You've already [created the repository](Create-Repository-with-Build-Pipeline) and [created the release pipeline](vsts-application-release)
+- You've already defined the following variables in your JSON release variable configuration (`\deploy\ReleaseVariables\Json`):
+    - `ResourceGroupName`
+    - `ResourceGroupLocation`
+
+### Steps
 
 ## Provision a Cloud Resource
+
 It is recommended that you first provision the cloud resources in a Sandbox environment following the steps in this section and then write any necessary configuration scripts described in [Configure a Cloud Resource](https://github.com/Dow/development/wiki/Provision-and-Configure-Cloud-Resources#configure-a-cloud-resource). By doing so, you can quickly test your configuration scripts locally before merging them to the repository and you will likely need to spend much less time with debugging in Azure DevOps.
 
 ### Preparation Steps
