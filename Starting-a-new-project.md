@@ -73,7 +73,7 @@ You'll need to name quite a few things in the steps ahead, so it's good to make 
 
    - Request Admin Consent for any new App Registration permissions (as needed, in each environment). _Note that this usually takes at least overnight to complete._
 
-   - Repeat :repeat:
+   :repeat: Repeat the steps above...
 ---
 
 Other tasks that could be moved to resource specific sections?
