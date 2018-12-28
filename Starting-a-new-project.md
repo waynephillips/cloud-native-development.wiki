@@ -44,6 +44,7 @@ You'll need to name quite a few things in the steps ahead, so it's good to make 
 1. [Request Creation of App Registration(s)](Request-Creation-of-App-Registrations) (optional)
 1. [Request Azure Resource Groups](Request-Azure-Resource-Groups)
 1. [Create Repository with Build Pipeline](Create-Repository-with-Build-Pipeline)
+1. Scaffold out the `/deploy` folder (coming soon)
 1. [Create Initial Release Pipeline](vsts-application-release)
 
 ### 3. Implementing a Resource
