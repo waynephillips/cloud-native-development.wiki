@@ -27,40 +27,51 @@ You'll need to name quite a few things in the steps ahead, so it's good to make 
 
 ## Steps
 
-### 1. Every Project...
+### 1. At the Start of Every Project
 
-> _**For:** Every new project whether it's a new app or an update to an existing app._
->
-> _**Timeline:** As early as possible at the start of your project, ideally at the very beginning of Sprint 0._
+
+**Timeline:** As early as possible at the start of your project, ideally at the very beginning of Sprint 0.
+
+This applies to any new project, whether it's a new app or an update to an existing app.
 
 
 1. [Create or Update the Application Portfolio entry](#)
 1. [Initiate Security Risk Assessment process](Initiate-Risk-Assessment)
 1. [Initiate the Export Compliance Assessment](#)
 
-### 2. Any new Repository & Pipeline for your project...
+### 2. Any New Repository
 
-> _**Timeline:** Perform these steps prior to any development related to your new repo. In most cases this will be part of Sprint 0 activities._
+**Timeline:** Perform these steps prior to any development related to your new repo. In most cases this will be part of Sprint 0 activities.
 
 1. [Request Creation of App Registration(s)](Request-Creation-of-App-Registrations) (optional)
 1. [Request Azure Resource Groups](Request-Azure-Resource-Groups)
 1. [Create Repository with Build Pipeline](Create-Repository-with-Build-Pipeline)
 1. [Create Initial Release Pipeline](vsts-application-release)
 
-### 3. Any new Resource in your Pipeline...
+### 3. Implementing a Resource
 
-> _**Timeline:** Just prior to when you need to start working on the new resource and related code. You do not need to implement every resource in Sprint 0 if they are not needed right away._
->
-> _**Prerequisite:** Your repository should already be created as noted above, with at least a barebones build & release pipeline._
+**Timeline:** Just prior to when you need to start working on the new resource and related code. You do not need to implement every resource in Sprint 0 if they are not needed right away.
 
+**Prerequisite:** Your repository should already be created as noted above, with at least a barebones build & release pipeline.
 
-For each resource that your repository defines, you'll need to setup the **infrastructure provisioning** and optionally **configuration** and **code deployment** for that resource, by following these steps:
+1. [Provision](Provision-and-Configure-Cloud-Resources) your resource
 
-1. [Update App Registration(s)](Update-App-Registrations) (optional)
-1. [Provision Cloud Resources](Provision-and-Configure-Cloud-Resources)
-1. [Configure Cloud Resources](Provision-and-Configure-Cloud-Resources)
-1. Create simple code project, and add build steps to YAML build
-1. Deploy your code
+1. :repeat: Develop, configure, and deploy your resource: 
+
+   - Develop your code (start with something basic).
+
+   - Update the repository's YAML build definition.
+
+   - [Configure](Provision-and-Configure-Cloud-Resources) your resource.
+
+   - [Configure your App Registration(s)](Update-App-Registrations). 
+     - _**Important:** take into account the timing and coordination required for this due Dow's Admin Consent process for Required Permissions!_
+
+   - Open a Pull Request, review, and merge.
+
+   - Deploy your infrastructure, configuration, and code from `master`.
+
+   - Request Admin Consent for your new App Registration permissions (in each environment).
 
 ---
 
