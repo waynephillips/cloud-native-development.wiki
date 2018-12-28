@@ -30,10 +30,9 @@ You'll need to name quite a few things in the steps ahead, so it's good to make 
 ### 1. At the Start of Every Project
 
 
-:clock10: Start this as early as possible at the start of your project, ideally at the very beginning of Sprint 0.
+:clock10: Start this as early as possible at the beginning of your project, ideally early in Sprint 0.
 
-This applies to any new project, whether it's a new app or an update to an existing app.
-
+:information_source: This applies to any new project, whether it's a new app or an update to an existing app.
 
 1. [Create or Update the Application Portfolio entry](#)
 1. [Initiate Security Risk Assessment process](Initiate-Risk-Assessment)
@@ -50,7 +49,7 @@ This applies to any new project, whether it's a new app or an update to an exist
 
 ### 3. Implementing a Resource
 
-:clock10: Just prior to when you need to start working on the new resource and related code. You do not need to implement every resource in Sprint 0 if they are not needed right away.
+:clock10: Start just prior to when you need to begin working on the new resource and related code. You do not need to implement every resource in Sprint 0 if they are not needed right away. In fact, it can be easier to implement your resources in smaller chunks.
 
 :information_source: **Prerequisite:** Your repository should already be created as noted above, with at least a barebones build & release pipeline.
 
