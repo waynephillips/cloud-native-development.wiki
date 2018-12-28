@@ -56,9 +56,9 @@ This applies to any new project, whether it's a new app or an update to an exist
 
 1. [Provision](Provision-and-Configure-Cloud-Resources) your resource
 
-1. :repeat: Develop, configure, and deploy your resource: 
+1. Develop, configure, and deploy your resource:
 
-   - Develop your code (start with something basic).
+   - Develop your code, starting with something basic.
 
    - Update the repository's YAML build definition.
 
@@ -69,10 +69,11 @@ This applies to any new project, whether it's a new app or an update to an exist
 
    - Open a Pull Request, review, and merge.
 
-   - Deploy your infrastructure, configuration, and code from `master`.
+   - Use Azure DevOps to provision your infrastructure, configure your resources, and deploy code. This will happen from `master` branch.
 
-   - Request Admin Consent for your new App Registration permissions (in each environment).
+   - Request Admin Consent for any new App Registration permissions (as needed, in each environment). _Note that this usually takes at least overnight to complete._
 
+   - Repeat :repeat:
 ---
 
 Other tasks that could be moved to resource specific sections?
