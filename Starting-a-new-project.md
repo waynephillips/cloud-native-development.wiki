@@ -30,7 +30,7 @@ You'll need to name quite a few things in the steps ahead, so it's good to make 
 ### 1. At the Start of Every Project
 
 
-**Timeline:** As early as possible at the start of your project, ideally at the very beginning of Sprint 0.
+:clock10: Start this as early as possible at the start of your project, ideally at the very beginning of Sprint 0.
 
 This applies to any new project, whether it's a new app or an update to an existing app.
 
@@ -41,7 +41,7 @@ This applies to any new project, whether it's a new app or an update to an exist
 
 ### 2. Any New Repository
 
-**Timeline:** Perform these steps prior to any development related to your new repo. In most cases this will be part of Sprint 0 activities.
+:clock10: Perform these steps prior to any development related to your new repo. In most cases this will be part of Sprint 0 activities.
 
 1. [Request Creation of App Registration(s)](Request-Creation-of-App-Registrations) (optional)
 1. [Request Azure Resource Groups](Request-Azure-Resource-Groups)
@@ -50,9 +50,9 @@ This applies to any new project, whether it's a new app or an update to an exist
 
 ### 3. Implementing a Resource
 
-**Timeline:** Just prior to when you need to start working on the new resource and related code. You do not need to implement every resource in Sprint 0 if they are not needed right away.
+:clock10: Just prior to when you need to start working on the new resource and related code. You do not need to implement every resource in Sprint 0 if they are not needed right away.
 
-**Prerequisite:** Your repository should already be created as noted above, with at least a barebones build & release pipeline.
+:information_source: **Prerequisite:** Your repository should already be created as noted above, with at least a barebones build & release pipeline.
 
 1. [Provision](Provision-and-Configure-Cloud-Resources) your resource
 
@@ -65,7 +65,8 @@ This applies to any new project, whether it's a new app or an update to an exist
    - [Configure](Provision-and-Configure-Cloud-Resources) your resource.
 
    - [Configure your App Registration(s)](Update-App-Registrations). 
-     - _**Important:** take into account the timing and coordination required for this due Dow's Admin Consent process for Required Permissions!_
+     
+     :warning: Take into account the timing and coordination required for this due Dow's Admin Consent process for Required Permissions!
 
    - Open a Pull Request, review, and merge.
 
