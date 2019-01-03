@@ -11,4 +11,4 @@ In order to create a resource group, contact your Security Solutions Specialist 
     *Example:* `RG-CommercialPortal-DV-01`
 1. Developer team that should have developer-level access to the resource group
 
-The Security Solutions Specialist will make sure the developer team will be given the right level of access to the requested resource group depending on the type of associated environment. You can find more information on the DevOps security concept in [DevOps Security Concept](https://github.com/Dow/development/blob/master/docs/devops/overview.md#security)
+The Security Solutions Specialist will make sure the developer team will be given the right level of access to the requested resource group depending on the type of associated environment. You can find more information on the DevOps security concept in [DevOps Security Concept](https://github.com/Dow/development/blob/master/docs/devops/overview.md#security).
