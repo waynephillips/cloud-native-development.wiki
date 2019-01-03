@@ -6,8 +6,8 @@ In a project, multiple resource groups are typically created for different envir
 
 In order to create a resource group, contact your Security Solutions Specialist and provide the following information:
 1. Desired name of the resource group according to Dow naming conventions. Example: `RG-CommercialPortal-DV-01`, where:
-  - RG stands for Resource Group
-  - CommercialPortal is the name of the app
-  - DV stands for Dev environment
-  - 01 is a number used for differentiating between multiple resource groups in the same environment
+    - RG stands for Resource Group
+    - CommercialPortal is the name of the app
+    - DV stands for Dev environment
+    - 01 is a number used for differentiating between multiple resource groups in the same environment
 2. Type of the environment the resource group will be used for (Dev,Test, Prod, etc.)
