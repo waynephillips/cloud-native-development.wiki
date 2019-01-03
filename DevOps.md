@@ -5,7 +5,7 @@
 
 ## Getting Started
 
-* [Starting a **new project**](Starting-a-new-project)
+* [Starting a **New Project**](Starting-a-new-project)
 
 ## More information
 
