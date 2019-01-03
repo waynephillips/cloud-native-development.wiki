@@ -3,7 +3,7 @@ In Azure, every cloud resource needs to be placed in a resource group. A resourc
 In a project, multiple resource groups are typically created for different environments (Dev, Test, Prod, etc.).
 
 In order to create a resource group, contact your Security Solutions Specialist and provide the following information:
-1. Desired name of the resource group according to Dow naming conventions: `RG-<app-name>-<environment-type>-<resource-group-number>`. Possible environment types:
+1. Desired name of the resource group according to Dow naming conventions: `RG-<app-name>-<environment-type>-<resource-group-number>`. Typical environment types are:
     - `DV` - Dev
     - `NP` - Test or Non-Prod
     - `PD` - Prod
