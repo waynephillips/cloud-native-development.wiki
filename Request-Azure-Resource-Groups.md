@@ -1,0 +1,2 @@
+- Security Solutions Specialist -> makes sure right level of access depending on environment type
+- For more information on access levels in different environments -> high level devops documentation
