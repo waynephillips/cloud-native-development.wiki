@@ -41,7 +41,7 @@ You'll need to name quite a few things in the steps ahead, so it's good to make 
 
 :clock10: Perform these steps prior to any development related to your new repo. In most cases this will be part of Sprint 0 activities.
 
-1. [Request Creation of App Registration(s)](Request-Creation-of-App-Registrations) (optional)
+1. [Request the Creation of App Registration(s)](Request-Creation-of-App-Registrations) (optional)
 1. [Request Azure Resource Groups](Request-Azure-Resource-Groups)
 1. [Create Repository with Build Pipeline](Create-Repository-with-Build-Pipeline)
 1. Scaffold out the `/deploy` folder (coming soon)
