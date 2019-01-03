@@ -5,9 +5,11 @@
   * [Test Driven Development (TDD)](https://github.com/ChicagoDMC/development/wiki/Test-Driven-Development-(TTD))
 # Getting Started Guide
 * [DevOps](https://github.com/Dow/development/wiki/DevOps)
-  * [DevOps Overview](https://github.com/Dow/development/blob/master/docs/devops/overview.md)
-  * [DevOps Working Agreement](https://workspaces.bsnconnect.com/:p:/s/DigitalMarketPlaceCenter/EUnlzIMdZWFLnDtzBZ8of1sBSB4qV0LZKUBY9mnDy20-Xg)
-  * [Starting a New Project](https://github.com/Dow/development/wiki/Starting-a-New-Project)
+  * **Introduction**
+    * [DevOps Overview](https://github.com/Dow/development/blob/master/docs/devops/overview.md)
+    * [DevOps Working Agreement](https://workspaces.bsnconnect.com/:p:/s/DigitalMarketPlaceCenter/EUnlzIMdZWFLnDtzBZ8of1sBSB4qV0LZKUBY9mnDy20-Xg)
+  * **Getting Started**
+    * [Starting a New Project](https://github.com/Dow/development/wiki/Starting-a-New-Project)
 * [Developer Handbook](https://github.com/ChicagoDMC/development/wiki/Developer-Handbook)
   * **SAP**
     * [Install SAPGUI](https://github.com/ChicagoDMC/development/wiki/SAPGUI-Install,-Upgrade,-Update-or-Repair-Guide)
