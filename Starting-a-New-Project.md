@@ -33,7 +33,7 @@ You'll need to name quite a few things in the steps ahead, so it's good to make 
 
 :clock10: Start this as early as possible at the beginning of your project, ideally early in Sprint 0.
 
-1. [Create or Update the Application Portfolio entry](#)
+1. [Create or Update the Application Portfolio Entry](#)
 1. [Initiate Security Risk Assessment process](Initiate-Risk-Assessment)
 1. [Initiate the Export Compliance Assessment](#)
 
