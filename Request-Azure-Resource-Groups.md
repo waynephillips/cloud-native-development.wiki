@@ -5,7 +5,7 @@ In a project, multiple resource groups are typically created for different envir
 In order to create a resource group, contact your Security Solutions Specialist and provide the following information:
 1. Desired name of the resource group according to Dow naming conventions: `RG-<app-name>-<environment-type>-<resource-group-number>`. 
 
-    *Example: `RG-CommercialPortal-DV-01`, where:*
+    *Example:* `RG-CommercialPortal-DV-01`, where:
     - `RG` stands for Resource Group
     - `CommercialPortal` is the name of the app
     - `DV` stands for Dev environment
