@@ -4,7 +4,8 @@
 
 asdf
 
-### Directory and File Structure
+### IaC Directory and File Structure
+
 
 ## Steps
 
