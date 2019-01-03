@@ -8,7 +8,7 @@ In order to create a resource group, contact your Security Solutions Specialist 
     *Example:* `RG-CommercialPortal-DV-01`, where:
     - `RG` stands for Resource Group
     - `CommercialPortal` is the name of the app
-    - `DV` stands for Dev environment
+    - `DV` stands for Dev environment. For Test, use `NP`; for Prod, use `PD`
     - 01 is a number used for differentiating between multiple resource groups in the same environment
 2. Type of the environment the resource group will be used for (Dev,Test, Prod, etc.)
 3. Developer team
