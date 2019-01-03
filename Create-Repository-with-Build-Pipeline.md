@@ -1,8 +1,3 @@
-_This should also include the following steps:_
-- _Add application code to repository (create app project/solution) and customize YAML (recommending using GUI first and then copy YAML code) -> Should be one of the very last steps_
-- _Automated scaffolding of initial repo IaC folder/file structure with an explanation of the structure._ 
-- _We should also consider including the IaC publishing step (deploy folder) in the YAML template_
-
 ## Overview
 
 In the steps below, a project repository and an associated build pipeline is created in GitHub and Azure DevOps, respectively, along with a template build definition file (YAML).
