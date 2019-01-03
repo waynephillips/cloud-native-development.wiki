@@ -18,7 +18,8 @@ In the steps below, a project repository and an associated build pipeline is cre
 1. Scaffold your application project and push changes.  
 1. Create a pull request (PR). Pushing changes to the feature branch should trigger a PR build automatically every time at this point.
 1. Edit build definition file `.vsts-ci.yml` to add any necessary build steps specific to your application project. It is strongly suggested that you first create a build pipeline directly in Azure DevOps using one of the built-in templates to experiment with the build steps and quickly customize them using the GUI. Once you're sure that you have the desired build pipeline, copy-paste the YAML content from Azure DevOps to the `.vsts-ci.yml` file. Push your changes.
-    **Note:**  Make sure you don't delete the mandatory static code analysis phase from the `.vsts-ci.yml` file. 
+    
+    **Note:**  *Make sure you don't delete the mandatory static code analysis phase from the `.vsts-ci.yml` file.*
 1. Once done, create pull request (PR) and merge to master to persist changes.
 
 ---
