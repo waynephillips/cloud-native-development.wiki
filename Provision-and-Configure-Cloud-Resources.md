@@ -6,26 +6,6 @@ Automation through DevOps can be accomplished in many ways. Below is the standar
 
 ---
 
-## Deploy script and pipeline structure
-
-> _A section to give information about file and folder structure_
-
-### Release Variables
-
-The scaffolded repository includes a `\deploy\ReleaseVariables\Json` directory in which all release variables are stored for deployments. This folder contains JSON files associated with each stage as well as a stage-agnostic release variable file. Any release variable should be added in one of these files instead of directly storing them in Azure DevOps for the sake of version control and due to some Azure-DevOps limitations.
-
-_[Image of folder structure]_
-
-### Phases
-
-- Provision
-- App Registration (private agent)
-- Pre-Deploy
-- Deployment
-- Post-Deploy (optional)
-
----
-
 ## Platform Provisioning and Configuration
 
 ### Prerequisites
