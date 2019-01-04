@@ -57,5 +57,5 @@ The `SetReleaseVariables.ps1` is a script that is used in Azure DevOps to set th
 `LocalTestSandbox.ps1` is an orchestration script that is used for local development and testing of the scripts that reside within the `Deploy` folder or its sub-folders.
 
 ## Release Pipeline Structure (recommended)
-A typical release pipeline consists of different stages: Dev, Test, Prod, etc. Within each stage, the steps (Azure DevOps tasks) tend to be the same. Even when looking at different projects on a broader scale, release pipelines essentially consist of the same steps. In the following, we describe a recommended, standardized pipeline structure that can help ensure easier maintenance and consistency across multiple stages and projects.
+A typical release pipeline consists of different stages: Dev, Test, Prod, etc. Within each stage, the steps (Azure DevOps tasks) tend to be the same. Even when looking at different projects on a broader scale, release pipelines essentially consist of the same steps. In the following, we describe a recommended, standardized pipeline structure leveraging the previously introduced IaC file structure. This standardization helps ensure easier maintenance and consistency across multiple stages and projects.
 
