@@ -46,9 +46,14 @@ The `Dependencies` directory is empty after scaffolding. It is a folder where an
 ##### Configuration Scripts
 The `PreDeploy` directory is intended to include all configuration scripts for cloud resources used in a project. The scaffolded configuration scripts are organized in sub-directories, such as `WebAppService`, `ApiAppService`, `AppInsights`, `FunctionApp`, etc.
 ##### PreDeploy.ps1
-The `PreDeploy.ps1` serves as an orchestration script that calls all configuration scripts in a synchronous manner by default. This script also serves as a single entry point for the release definition in Azure DevOps that will be created and configured in a later step.
+`PreDeploy.ps1` serves as an orchestration script that calls all configuration scripts in a synchronous manner. This script also serves as a single entry point for the release definition in Azure DevOps that will be created and configured in a later step.
 ##### PreDeploy-SetApplicationKey.ps1
+The `PreDeploy-SetApplicationKey.ps1` script generates a new app registration key, if needed, and stores the key in an app service as an app setting. This script needs to be separate from PreDeploy.ps1 as it can run only on a private agent using a functional account.
 #### Release Variables
+##### Json Directory
+The `Json` directory includes environment-specific JSON files that list the release variables and their values that are set as environment variables at the start of an agent's session.
+##### SetReleaseVariables.ps1
+The `SetReleaseVariables.ps1`
 #### LocalTestSandbox.ps1
 ## Steps
 
