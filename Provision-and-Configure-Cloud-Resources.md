@@ -4,13 +4,11 @@ By now, you should understand the [concept of DevOps](https://github.com/Dow/dev
 
 Automation through DevOps can be accomplished in many ways. Below is the standardized approach the Digital Marketplace Centers should be using for platform provisioning, configuration, and deployment.
 
----
-
 ## Platform Provisioning and Configuration
 
 ### Prerequisites
 
-- You've already [created the repository](Create-Repository-with-Build-Pipeline) and [created the release pipeline](vsts-application-release)
+- You've already [created the repository](Create-Repository-with-Build-Pipeline) and [created the release pipeline](vsts-application-release) and have a good understanding of the [IaC Script and Release Pipeline Structure](IaC-Script-and-Release-Pipeline-Structure).
 - You've already defined the following variables in your JSON release variable configuration (`\deploy\ReleaseVariables\Json`):
     - `ResourceGroupName`
     - `ResourceGroupLocation`
