@@ -61,9 +61,12 @@ A typical release pipeline consists of different stages: Dev, Test, Prod, etc. W
 
 ### Phases
 Within a stage, it is recommended to have the following main phases:
-1. Provision
-1. Update Azure AD App Registrations (private agent)
-1. Pre-Deploy
-1. Deploy
-1. Post-Deploy (optional)
+1. `Provision`
+1. `Update Azure AD App Registrations (private agent)`
+1. `Pre-Deploy`
+1. `Deploy`
+1. `Post-Deploy` (optional)
+#### Provision
+In the `Provision` phase, cloud resources get provisioned using the IaC templates from the Resource Library. These templates are available as artifacts and need to be added to your release definition prior to usage. For each cloud resource, there should be a dedicated provisioning step (task) within the `Provision` phase.
+####
 
