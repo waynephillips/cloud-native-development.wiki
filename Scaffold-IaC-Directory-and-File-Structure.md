@@ -15,7 +15,15 @@ repo
     |       AppRegistrations.prod.json
     └───Dependencies
     └───PreDeploy
+    |       PreDeploy.ps1
+    |       Predeploy_SetApplicationKey.ps1
     └───ReleaseVariables
+        └───Json
+                ReleaseVariables.all.json
+                ReleaseVariables.dev.json
+                ReleaseVariables.prod.json
+                ReleaseVariables.test.json
+        SetReleaseVariables.ps1
 ```
 ## Steps
 
