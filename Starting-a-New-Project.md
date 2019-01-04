@@ -63,7 +63,7 @@ You'll need to name quite a few things in the steps ahead, so it's good to make 
 
    - [Configure](Provision-and-Configure-Cloud-Resources) your resource.
 
-   - [Configure your App Registration(s)](Update-App-Registrations). 
+   - [Configure your App Registration(s)](Configure-App-Registrations). 
      
      :warning: Take into account the timing and coordination required for this due Dow's Admin Consent process for Required Permissions!
 
