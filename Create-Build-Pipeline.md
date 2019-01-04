@@ -10,4 +10,4 @@ _Note: This build needs to have the name `<repository-name> CI` to match the Git
     * No need to override the CI trigger. Should be set appropriately in YAML. (Except that batching changes is not currently available in the YAML builds. If you are seeing simultaneous builds on the same branch, you may need to customize this after all, for now.)
     * Enable PR trigger
       * **[Important!]** Include filter on master branch 
-6. Save
+6. Save.
