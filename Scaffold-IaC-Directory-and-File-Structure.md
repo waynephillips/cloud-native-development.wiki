@@ -5,6 +5,7 @@
 asdf
 
 ### IaC Directory and File Structure
+[Iac Script and Release Pipeline Structure](IaC-Script-and-Release-Pipeline-Structure)
 The scaffolded file and folder structure consist of the following components:
 ```
 repo
