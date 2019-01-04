@@ -1,6 +1,6 @@
 ## Overview
 
-By now, you should understand the [concept of DevOps](https://github.com/Dow/development/blob/devops-docs/docs/devops/overview.md#devops) we are using in the Digital Marketplace Center.
+By now, you should understand the [concept of DevOps](https://github.com/Dow/development/blob/master/docs/devops/overview.md#devops) we are using in the Digital Marketplace Center.
 
 Automation through DevOps can be accomplished in many ways. Below is the standardized approach the Digital Marketplace Centers should be using for platform provisioning, configuration, and deployment.
 
@@ -42,7 +42,7 @@ Once you added the required release variables in the repository, create a PR and
     1. Choose latest available version
     1. Remove underscore from default artifact name.
     1. Click save
-![Select Artifact](https://github.com/Dow/development/blob/devops-docs/docs/devops/images/iac-provision-steps/01_select-artifact.PNG)
+![Select Artifact](https://github.com/Dow/development/blob/master/docs/devops/images/iac-provision-steps/01_select-artifact.PNG)
 
 **Note:** _Do NOT enable Continuous Deployment for resource artifacts. This is important as backward compatibility cannot be guaranteed for IaC templates._
 
