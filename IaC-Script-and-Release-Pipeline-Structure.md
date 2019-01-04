@@ -39,7 +39,7 @@ The following sections provide more details on the different components.
 ### App Registrations
 The `AppRegistrations` directory includes JSON files for Dev, Test, Prod by default. The files are used to configure and provide details about the app registrations associated with the project. These files serve as entry points for app registration updates. When scaffolding the IaC file structure, these files do not include any particular app registrations.
 
-Here you can find more information about how to add app registrations: [Request Creation of App Registrations](Request-Creation-of-App-Registrations)
+Here you can find more information about how to add app registrations: [Request Creation of App Registrations](Request-Creation-of-App-Registrations)<br>
 Here you can find more information about how to configure app registrations: [Configure App Registrations](Configure-App-Registrations)
 
 ### Dependencies
