@@ -33,6 +33,12 @@ repo
 ```
 The following sections provide more details on the different components.
 #### App Registrations
+
+#### Dependencies
+
+#### PreDeploy Folder
+
+#### Release Variables
 ## Steps
 
 1. asdf
