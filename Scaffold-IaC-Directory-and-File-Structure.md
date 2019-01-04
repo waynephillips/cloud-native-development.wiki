@@ -24,12 +24,13 @@ repo
     |       PreDeploy.ps1
     |       Predeploy_SetApplicationKey.ps1
     └───ReleaseVariables
-        └───Json
-                ReleaseVariables.all.json
-                ReleaseVariables.dev.json
-                ReleaseVariables.prod.json
-                ReleaseVariables.test.json
-        SetReleaseVariables.ps1
+    |   └───Json
+    |           ReleaseVariables.all.json
+    |           ReleaseVariables.dev.json
+    |           ReleaseVariables.prod.json
+    |           ReleaseVariables.test.json
+    |   SetReleaseVariables.ps1
+    └───LocalTestSandbox.ps1
 ```
 The following sections provide more details on the different components.
 #### App Registrations
@@ -42,11 +43,13 @@ Here you can find more information about how to configure app registrations: ???
 #### Dependencies
 The `Dependencies` directory is empty after scaffolding. It is a folder where any IaC-related dependencies should be stored. For example, you might want to store the Entity Framework global shared library file (ef.dll) for automated SQL database migrations at this location.
 #### PreDeploy Folder
-##### Configuration Files
+##### Configuration Scripts
 The `PreDeploy` directory is intended to include all configuration scripts for cloud resources used in a project. The scaffolded configuration scripts are organized in sub-directories, such as `WebAppService`, `ApiAppService`, `AppInsights`, `FunctionApp`, etc.
 ##### PreDeploy.ps1
+The `PreDeploy.ps1` serves as an orchestration script that calls all configuration scripts in a synchronous manner by default. This script also serves as a single entry point for the releases in Azure DevOps.
 ##### PreDeploy-SetApplicationKey.ps1
 #### Release Variables
+#### LocalTestSandbox.ps1
 ## Steps
 
 1. asdf
