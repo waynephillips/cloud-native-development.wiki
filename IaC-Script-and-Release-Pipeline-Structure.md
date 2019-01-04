@@ -67,14 +67,22 @@ Within a stage, it is recommended to have the following main phases:
 1. `Deploy`
 1. `Post-Deploy` (optional)
 #### Provision
-In the `Provision` phase, cloud resources get provisioned using the IaC templates from the Resource Library. These templates are available as artifacts and need to be added to your release definition prior to usage. For each cloud resource, there should be a dedicated provisioning step (task) within the `Provision` phase.
+In the `Provision` phase, cloud resources get provisioned using the IaC templates from the Resource Library. These templates are available as artifacts and need to be added to your release definition prior to usage. For each cloud resource, there should be a dedicated provisioning step (task) within the `Provision` phase. A typical workflow in this phase include the following steps:
+1. Import release variables (using `SetReleaseVariables.ps1`)
+1. Provision resources each by one
 #### Update Azure AD App Registrations (private agent)
-In the `Update Azure AD App Registrations (private agent)` phase, the `PreDeploy-SetApplicationKey.ps1` should be wired up to configure/update any app registration keys.
+In the `Update Azure AD App Registrations (private agent)` phase, the `PreDeploy-SetApplicationKey.ps1` should be wired up to configure/update any app registration keys. For this phase, a private agent pool must be used for static IPs. A typical workflow in this phase consists of the following steps:
+1. Import release variables (using `SetReleaseVariables.ps1`)
+1. Get functional account credentials
+1. Update app registrations
+1. Set application key in app settings (using `PreDeploy-SetApplicationKey.ps1`)
 #### Pre-Deploy
 The `Pre-Deploy` phase should include a PowerShell task that points to the `PreDeploy.ps1` orchestration script. In this phase, all IaC configurations are applied.
+1. Import release variables (using `SetReleaseVariables.ps1`)
+1. Run Pre-Deploy Script (`Predeploy.ps1`)
 #### Deploy
-The deploy phase should include any steps to deploy the actual application code to different resources. In addition, database deployments should occur in this section. A typical workflow of this phase include the following steps:
-1. Import release variables
+The deploy phase should include any steps to deploy the actual application code to different resources. In addition, database deployments should occur in this section. A typical workflow in this phase include the following steps:
+1. Import release variables (using `SetReleaseVariables.ps1`)
 1. Stop all resources
 1. Deploy database updates
 1. Start all resources
