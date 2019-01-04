@@ -1,6 +1,6 @@
 ## Overview
 
-asdf
+The following steps describe how to customize your build pipeline using the YAML build definition file.
 
 ## Steps
 
