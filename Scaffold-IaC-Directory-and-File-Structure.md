@@ -39,7 +39,10 @@ Here you can find more information about how to configure app registrations: ???
 #### Dependencies
 The `Dependencies` directory is empty after scaffolding. It is a folder where any IaC-related dependencies should be stored. For example, you might want to store the Entity Framework global shared library file (ef.dll) for automated SQL database migrations at this location.
 #### PreDeploy Folder
-
+##### Configuration Files
+The `PreDeploy` directory is intended to include all configuration scripts for cloud resources used in a project. The scaffolded configuration scripts are organized in sub-directories, such as `WebAppService`, `ApiAppService`, `AppInsights`, `FunctionApp`, etc.
+##### PreDeploy.ps1
+##### PreDeploy-SetApplicationKey.ps1
 #### Release Variables
 ## Steps
 
