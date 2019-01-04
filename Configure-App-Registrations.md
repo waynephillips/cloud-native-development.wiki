@@ -1,4 +1,4 @@
-## Update Azure AD Applications
+## Configure Azure AD Applications
 
 The app registration and service principal should be configured as mentioned above.
 
