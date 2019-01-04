@@ -31,6 +31,8 @@ repo
                 ReleaseVariables.test.json
         SetReleaseVariables.ps1
 ```
+The following sections provide more details on the different components.
+#### App Registrations
 ## Steps
 
 1. asdf
