@@ -50,7 +50,7 @@ The `PreDeploy` directory is intended to include all configuration scripts for c
 The `PreDeploy-SetApplicationKey.ps1` script generates a new app registration key, if needed, and stores the key in an app service as an app setting. This script needs to be separate from PreDeploy.ps1 as it can run only on a private agent using a functional account.
 ### Release Variables
 #### Json Directory
-The `Json` directory includes environment-specific JSON files that list the release variables and their values set as environment variables at the start of an agent's session. The `ReleaseVariables.all.json` is used to define release variables that should be environment-agnostic.
+The `Json` directory includes JSON files that list the release variables set as environment variables at the start of an agent's session. The folder contains JSON files associated with each stage as well as a stage-agnostic release variable file named `ReleaseVariables.all.json`. Any release variable should be added in one of these files instead of directly storing them in Azure DevOps for the sake of version control and due to some Azure-DevOps limitations.
 #### SetReleaseVariables.ps1
 The `SetReleaseVariables.ps1` is a script that is used in Azure DevOps to set the release variables as environment variables at the start of an agent's session.
 ### LocalTestSandbox.ps1
