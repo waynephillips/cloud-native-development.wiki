@@ -91,6 +91,7 @@ The deploy phase should include any steps to deploy the actual application code 
 1. Import release variables (using `SetReleaseVariables.ps1`)
 1. Stop all resources
 1. Deploy database updates
+1. Deploy application code to resources
 1. Start all resources
 #### Post-Deploy (optional)
 A `Post-Deploy` phase can be optionally added for any tasks that must run after all deployments.
