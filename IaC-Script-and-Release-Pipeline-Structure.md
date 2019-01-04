@@ -50,6 +50,10 @@ The `PreDeploy` directory is intended to include all configuration scripts for c
 `PreDeploy.ps1` serves as an orchestration script that calls all configuration scripts in a synchronous manner. This script also serves as a single entry point for the release definition in Azure DevOps that will be created and configured in a later step.
 #### PreDeploy-SetApplicationKey.ps1
 The `PreDeploy-SetApplicationKey.ps1` script generates a new app registration key, if needed, and stores the key in an app service as an app setting. This script needs to be separate from PreDeploy.ps1 as it can run only on a private agent using a functional account.
+### PostDeploy Folder
+In the `PostDeploy` directory, any scripts should be included that must run after the code and database deployments (see [Release Pipeline Structure (recommended)](#release-pipeline-structure-recommended) section for more details). This folder with the associated pipeline phase is typically not used and can be deleted.
+#### PostDeploy.ps1
+An orchestration script serving as a single entry point in the release pipeline.
 ### Release Variables
 #### Json Directory
 The `Json` directory includes JSON files that list the release variables set as environment variables at the start of an agent's session. The folder contains JSON files associated with each stage as well as a stage-agnostic release variable file named `ReleaseVariables.all.json`. Any release variable should be added in one of these files instead of directly storing them in Azure DevOps for the sake of version control and due to some Azure-DevOps limitations.
