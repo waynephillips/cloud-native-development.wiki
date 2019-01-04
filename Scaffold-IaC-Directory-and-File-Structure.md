@@ -10,7 +10,7 @@ The scaffolded file and folder structure consist of the following components:
 repo
 |   ...
 └───deploy
-    └───AppRegistration
+    └───AppRegistrations
     |       AppRegistrations.dev.json
     |       AppRegistrations.test.json
     |       AppRegistrations.prod.json
