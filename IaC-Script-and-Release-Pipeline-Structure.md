@@ -69,8 +69,14 @@ Within a stage, it is recommended to have the following main phases:
 #### Provision
 In the `Provision` phase, cloud resources get provisioned using the IaC templates from the Resource Library. These templates are available as artifacts and need to be added to your release definition prior to usage. For each cloud resource, there should be a dedicated provisioning step (task) within the `Provision` phase.
 #### Update Azure AD App Registrations (private agent)
-In the `Update Azure AD App Registrations (private agent)` phase, the `PreDeploy-SetApplicationKey.ps1` should be wired up to update any app registration keys.
+In the `Update Azure AD App Registrations (private agent)` phase, the `PreDeploy-SetApplicationKey.ps1` should be wired up to configure/update any app registration keys.
 #### Pre-Deploy
 The `Pre-Deploy` phase should include a PowerShell task that points to the `PreDeploy.ps1` orchestration script. In this phase, all IaC configurations are applied.
 #### Deploy
-#### Post-Deploy
+The deploy phase should include any steps to deploy the actual application code to different resources. In addition, database deployments should occur in this section. A typical workflow of this phase include the following steps:
+1. Import release variables
+1. Stop all resources
+1. Deploy database updates
+1. Start all resources
+#### Post-Deploy (optional)
+A `Post-Deploy` phase can be optionally added for any tasks that must run after all deployments.
