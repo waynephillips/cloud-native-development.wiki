@@ -15,6 +15,11 @@ repo
     |       AppRegistrations.prod.json
     └───Dependencies
     └───PreDeploy
+    |   └───<cloud-service-01>
+    |   |       Configure<cloud-service-01>.ps1
+    |   └───<cloud-service-02>
+    |           Configure<cloud-service-02>.ps1
+    |   ...
     |       PreDeploy.ps1
     |       Predeploy_SetApplicationKey.ps1
     └───ReleaseVariables
