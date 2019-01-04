@@ -55,7 +55,7 @@ The `Json` directory includes environment-specific JSON files that list the rele
 ##### SetReleaseVariables.ps1
 The `SetReleaseVariables.ps1` is a script that is used in Azure DevOps to set the release variables as environment variables at the start of an agent's session.
 #### LocalTestSandbox.ps1
-`LocalTestSandbox.ps1` is an orchestration script that is used for local development and testing of the scripts that reside within the `Deploy` folder or sub-folders.
+`LocalTestSandbox.ps1` is an orchestration script that is used for local development and testing of the scripts that reside within the `Deploy` folder or its sub-folders.
 ## Steps
 
 1. asdf
