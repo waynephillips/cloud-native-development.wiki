@@ -57,3 +57,4 @@ The `SetReleaseVariables.ps1` is a script that is used in Azure DevOps to set th
 `LocalTestSandbox.ps1` is an orchestration script that is used for local development and testing of the scripts that reside within the `Deploy` folder or its sub-folders.
 
 ## Release Pipeline Structure (recommended)
+
