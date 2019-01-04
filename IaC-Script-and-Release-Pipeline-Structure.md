@@ -80,7 +80,7 @@ In the `Provision` phase, cloud resources get provisioned using the IaC template
 In the `Update Azure AD App Registrations (private agent)` phase, the `PreDeploy-SetApplicationKey.ps1` should be wired up to configure/update any app registration keys. For this phase, a private agent pool must be used for static IPs. A typical workflow in this phase consists of the following steps:
 1. Import release variables (using `SetReleaseVariables.ps1`)
 1. Get functional account credentials
-1. Update app registrations
+1. Update app registrations (using `Set-AppRegistration.ps1` from the Resource Library)
 1. Set application key in app settings (using `PreDeploy-SetApplicationKey.ps1`)
 #### Pre-Deploy
 The `Pre-Deploy` phase should include a PowerShell task that points to the `PreDeploy.ps1` orchestration script. In this phase, all IaC configurations are applied.
