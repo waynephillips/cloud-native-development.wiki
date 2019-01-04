@@ -59,7 +59,7 @@ You'll need to name quite a few things in the steps ahead, so it's good to make 
 
    - Develop your code, starting with something basic.
 
-   - [Update](Configure-YAML-Build-Definition) the repository's YAML build definition.
+   - [Update](Configure-Build-Pipeline) the repository's build pipeline.
 
    - [Configure](Provision-and-Configure-Cloud-Resources#configure-a-cloud-resource) your resource.
 
