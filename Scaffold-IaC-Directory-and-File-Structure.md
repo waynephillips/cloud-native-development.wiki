@@ -6,57 +6,7 @@ asdf
 
 ### IaC Directory and File Structure
 [Iac Script and Release Pipeline Structure](IaC-Script-and-Release-Pipeline-Structure)
-The scaffolded file and folder structure consist of the following components:
-```
-repo
-|   ...
-└───deploy
-    └───AppRegistrations
-    |       AppRegistrations.dev.json
-    |       AppRegistrations.test.json
-    |       AppRegistrations.prod.json
-    └───Dependencies
-    └───PreDeploy
-    |   └───<cloud-service-01>
-    |   |       Configure<cloud-service-01>.ps1
-    |   └───<cloud-service-02>
-    |           Configure<cloud-service-02>.ps1
-    |   ...
-    |       PreDeploy.ps1
-    |       Predeploy_SetApplicationKey.ps1
-    └───ReleaseVariables
-    |   └───Json
-    |           ReleaseVariables.all.json
-    |           ReleaseVariables.dev.json
-    |           ReleaseVariables.prod.json
-    |           ReleaseVariables.test.json
-    |   SetReleaseVariables.ps1
-    └───LocalTestSandbox.ps1
-```
-The following sections provide more details on the different components.
-#### App Registrations
-The `AppRegistrations` directory includes JSON files for Dev, Test, Prod by default. The files are used to configure and provide details about the app registrations associated with the project. These files serve as entry points for app registration updates. When scaffolding the IaC file structure, these files do not include any particular app registrations.
 
-Here you can find more information about how to add app registrations: ???
-
-Here you can find more information about how to configure app registrations: ???
-
-#### Dependencies
-The `Dependencies` directory is empty after scaffolding. It is a folder where any IaC-related dependencies should be stored. For example, you might want to store the Entity Framework global shared library file (ef.dll) for automated SQL database migrations at this location.
-#### PreDeploy Folder
-##### Configuration Scripts
-The `PreDeploy` directory is intended to include all configuration scripts for cloud resources used in a project. The scaffolded configuration scripts are organized in sub-directories, such as `WebAppService`, `ApiAppService`, `AppInsights`, `FunctionApp`, etc.
-##### PreDeploy.ps1
-`PreDeploy.ps1` serves as an orchestration script that calls all configuration scripts in a synchronous manner. This script also serves as a single entry point for the release definition in Azure DevOps that will be created and configured in a later step.
-##### PreDeploy-SetApplicationKey.ps1
-The `PreDeploy-SetApplicationKey.ps1` script generates a new app registration key, if needed, and stores the key in an app service as an app setting. This script needs to be separate from PreDeploy.ps1 as it can run only on a private agent using a functional account.
-#### Release Variables
-##### Json Directory
-The `Json` directory includes environment-specific JSON files that list the release variables and their values set as environment variables at the start of an agent's session. The `ReleaseVariables.all.json` is used to define release variables that should be environment-agnostic.
-##### SetReleaseVariables.ps1
-The `SetReleaseVariables.ps1` is a script that is used in Azure DevOps to set the release variables as environment variables at the start of an agent's session.
-#### LocalTestSandbox.ps1
-`LocalTestSandbox.ps1` is an orchestration script that is used for local development and testing of the scripts that reside within the `Deploy` folder or its sub-folders.
 ## Steps
 
 1. asdf
