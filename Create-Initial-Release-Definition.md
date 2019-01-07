@@ -9,7 +9,7 @@ Before start, you should have:
 - a build definition
 - at least one build with a published artifact (meaning that your build ran successfully at least once).
 
-In addition to the above points, you should have a good understanding of the [scaffolded script components](IaC-Script-and-Release-Pipeline-Structure) residing in your repository.
+In addition to the above points, you should have a good understanding of the [different script components](IaC-Script-and-Release-Pipeline-Structure) that have been scaffolded out previously and reside in your repository.
 
 ## Steps
 
