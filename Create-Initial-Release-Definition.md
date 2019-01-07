@@ -8,7 +8,11 @@ Before start, you should have:
 - build definition
 - at least one build with a publish build artifact (meaning that your build ran successfully at least once).
 
-In VSTS, create a new release.
+## Steps
+
+### Create Release Definition
+1. In VSTS, create a new release definition.
+1. 
 
 
 **Template:** Empty process  
