@@ -13,12 +13,9 @@ Before start, you should have:
 ### Create Release Definition
 1. In Azure DevOps, create a new release definition
 1. Choose empty job
-1. Save release definition using a descriptive name that includes your project name at a minimum. Use dashes instead of spaces per convention.
+1. Save release definition. Set the release definition name to the same name as the repository (default). Use dashes instead of spaces per convention.
 
-
-**Template:** Empty process  
-
-## Configure Release 
+### Configure Release Definition
 
 Set the release definition name to the same name as the repo (default). 
 
@@ -32,7 +29,7 @@ Set the release definition name to the same name as the repo (default).
 * Enable Continuous Deployment 
 * Add branch filter for "Build Definition's default branch"
 
-## Configure Environments
+### Configure Environments
 
 ### Dev
 1. Name your initially created stage as Dev. This is going to be your first environment in the pipeline.
