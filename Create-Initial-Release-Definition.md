@@ -11,8 +11,9 @@ Before start, you should have:
 ## Steps
 
 ### Create Release Definition
-1. In VSTS, create a new release definition.
-1. 
+1. In Azure DevOps, create a new release definition
+1. Choose empty job
+1. Save release definition using a descriptive name that includes your project name at a minimum. Use dashes instead of spaces per convention.
 
 
 **Template:** Empty process  
@@ -34,7 +35,7 @@ Set the release definition name to the same name as the repo (default).
 ## Configure Environments
 
 ### Dev
-
+1. Name your initially created stage as Dev. This is going to be your first environment in the pipeline.
 If there's an existing Environment, use it for Dev. Otherwise create an new Environment 
 
 * **Environment Name:** Dev
