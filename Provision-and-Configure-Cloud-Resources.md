@@ -104,4 +104,25 @@ Param(
     [string] $KeyVaultName = $env:KeyVaultName,
     [string] $AppRegistrationJsonPath = $env:AppRegistrationJsonPath
 )
+
+if(!$ResourceGroupName)
+{
+	throw "ResourceGroupName is null or empty."
+}
+if(!$FunctionAppName)
+{
+	throw "FunctionAppName is null or empty."
+}
+if(!$AppInsightsName)
+{
+	throw "AppInsightsName is null or empty."
+}
+if(!$KeyVaultName)
+{
+	throw "KeyVaultName is null or empty."
+}
+if(!$AppRegistrationJsonPath)
+{
+	throw "AppRegistrationJsonPath is null or empty."
+}
 ````
