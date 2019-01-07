@@ -25,7 +25,7 @@ Initially, the following artifacts need to be added to enable for DevOps automat
 
 For both artifacts, follow the steps described in the [Add Artifact in the Release Definition](https://github.com/Dow/development/wiki/Provision-and-Configure-Cloud-Resources#add-artifact-to-release-definition) section of the resource configuration documentation.
 
-For Azure AD module, make sure you do NOT enable Continuous Deployment for resource artifacts. This is important as backward compatibility cannot be guaranteed for IaC templates.
+In the case of the Azure AD module, make sure you do NOT enable Continuous Deployment for resource artifacts. This is important as backward compatibility cannot be guaranteed.
 
 #### Enable Continuous Deployment for Build Artifact
 For your build artifact, you should enable Continuous Deployment as the following:
