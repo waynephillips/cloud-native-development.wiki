@@ -48,6 +48,8 @@ For your build artifact, follow the steps below:
 1. Click save.
 
 ### Configure Environment - Dev
+
+#### Configure Stage
 1. Click on the stage stamp
 1. Name your initially created stage as Dev. This is going to be your first environment in the pipeline
 1. Set the stage owner to the project's developer team.
