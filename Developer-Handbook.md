@@ -42,5 +42,8 @@ Desktop platform/game engine for building AR/VR experiences
 ## [Vuforia](https://github.com/ChicagoDMC/development/wiki/Vuforia---What-Is-Vuforia)
 SDK for creating image-target, model-target, or marker-less AR experiences. Primarily used within Unity3D.
 
+## Working on a Mac
+[How to install a dow certificate on a mac](https://github.com/Dow/development/docs/mac/How to Install Dow Certificate on Mac.docx)
+
 ## Other
 [Git tips and tricks](https://github.com/ChicagoDMC/development/wiki/Git-Tips-and-Tricks)
