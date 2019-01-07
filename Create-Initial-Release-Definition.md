@@ -1,10 +1,12 @@
-*Note: This is a Work In Progress! Check with [DevOps](https://github.com/orgs/ChicagoDMC/teams/devops) for the any assistance!*
+## Overview
 
-*This should be updated.*
+This page provides a guide as to how to configure an initial release pipeline
 
-*Add section about Recommended Release Pipeline Structure with brief description of each phase (what is it going to be used for), etc.*
-
-# Create Release Definition
+## Prerequisites
+Before creating an initial release definition, you should have:
+- a GitHub project repository
+- build definition
+- at least one build (meaning that your build ran successfully at least once).
 
 In VSTS, create a new release.
 
