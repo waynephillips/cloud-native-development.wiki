@@ -1,6 +1,6 @@
 ## Overview
 
-This page provides a guide as to how to configure an initial release pipeline
+This page provides a guide as to how to create and configure an initial release pipeline.
 
 ## Prerequisites
 Before start, you should have:
