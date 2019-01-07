@@ -92,7 +92,7 @@ The initial pipeline is configured step by step below based on the [recommended 
 ### Create and Configure Additional Stages
 asdfkasdg lkhdgkash kgh;ads khg;adskgh 
 
-### Test
+#### Test
 
 Go back to the Pipeline. Clone Dev to create a new Environment. 
 
@@ -110,7 +110,7 @@ Go back to the Pipeline. Clone Dev to create a new Environment.
      `and(succeeded(), eq(variables['Build.SourceBranch'], 'refs/heads/master'))`
 * **Variables:** Depends on the project. Make any necessary adjustments from cloned values. 
  
-### Production
+#### Production
 
 Go back to the Pipeline. Clone Test to create a new Environment. 
 
