@@ -63,7 +63,7 @@ For your build artifact, follow the steps below:
 1. Enable post-deployment approvals
 1. Add the developer team as approval.
 
-Other stages should not be added at this point yet. Before adding additional stages, it is recommended that you add the necessary release steps (tasks), as described in the next section, and then you clone your Dev stage to create additional ones.
+Additional stages should not be added at this point yet. Before adding other stages, it is recommended that you add the necessary release steps (tasks), as described in the next section, and then you clone your Dev stage to create additional ones.
 
 ### Test
 
