@@ -76,10 +76,19 @@ The initial pipeline is configured step by step below based on the [recommended 
 1. Add a `Post-Deploy` agent job (optional).
 
 #### Add Initial Tasks
+
+##### Pre-Deploy
 1. In the `Pre-Deploy` phase, add a new Azure PowerShell task
 1. Select subscription DWZ-MS-Corp-01
 1. Select the script path by pointing to the `PreDeploy.ps1` script in your build artifact
-1. Specify the Azure PowerShell version by pointing to the `AzurePowerShellVersion` release variable: `$(AzurePowershellVersion)`
+1. Specify the Azure PowerShell version by pointing to the `AzurePowerShellVersion` release variable: `$(AzurePowershellVersion)`.
+
+##### Update Azure AD App Registrations (private agent)
+
+##### Deploy
+
+##### Post-Deploy
+
 
 ### Test
 
