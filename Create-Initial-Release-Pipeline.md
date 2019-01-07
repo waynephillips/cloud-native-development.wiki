@@ -128,9 +128,5 @@ Go back to the Pipeline. Clone Test to create a new Environment.
   * Add condition for master branch on Agent Phase:
     
      `and(succeeded(), eq(variables['Build.SourceBranch'], 'refs/heads/master'))`
-* **Variables:** Depends on the project. Make any necessary adjustments from cloned values. 
- 
-## Options
-
-**Release name format:** TBD
+* **Variables:** Depends on the project. Make any necessary adjustments from cloned values.
 	
