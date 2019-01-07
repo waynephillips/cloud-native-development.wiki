@@ -45,15 +45,26 @@ For your build artifact, follow the steps below:
     1. Add Build branch filter
     1. Select filter type: `Include`. Select Build branch: `master`.
 ![Select Artifact](https://github.com/Dow/development/blob/edit-devops-doc/docs/devops/images/initial-release-pipeline/02_enable-continuous-deployment.PNG)
-1. Click save
+1. Click save.
 
 ### Configure Environments
 
 #### Dev
-1. Name your initially created stage as Dev. This is going to be your first environment in the pipeline.
 
-* **Environment Name:** Dev
-* **Environment Owner:** lead developer or Architecture Specialist on the project  
+##### Configure Stage
+1. Click on the stage stamp
+1. Name your initially created stage as Dev. This is going to be your first environment in the pipeline
+
+##### Configure Pre-deployment Conditions
+1. Set the stage owner based on the information provided below.
+1. Click on the Pre-deployment conditions.
+
+##### Configure Post-deployment Conditions
+1. 
+1. 
+
+* **Stage Name:** Dev
+* **Stage Owner:** Developer team  
 
 * **Pre-deployment conditions:** Trigger: After Release 
 * **Post-deployment conditions:** none 
