@@ -20,8 +20,21 @@ In addition to the above points, you should have a good understanding of the [di
 
 ### Add Initial Artifacts
 Initially, the following artifacts need to be added to enable for DevOps automation:
-- Your build artifact published from your GitHub repository
-- Azure AD module artifact (if the project includes any app registrations).
+- Azure AD module artifact (if the project includes any app registrations)
+- Your build artifact published from your GitHub repository.
+
+For both artifacts, follow the steps described in the [Add Artifact in the Release Definition](https://github.com/Dow/development/wiki/Provision-and-Configure-Cloud-Resources#add-artifact-to-release-definition) section of the resource configuration documentation.
+
+For Azure AD module, make sure you do NOT enable Continuous Deployment for resource artifacts. This is important as backward compatibility cannot be guaranteed for IaC templates.
+
+#### Enable Continuous Deployment for Build Artifact
+For your build artifact, you should enable Continuous Deployment as the following:
+1. 
+
+#### Adding Azure AD Module as Artifact
+
+
+Note: Do NOT enable Continuous Deployment for resource artifacts. This is important as backward compatibility cannot be guaranteed for IaC templates.
 
 ### Configure Environments
 
