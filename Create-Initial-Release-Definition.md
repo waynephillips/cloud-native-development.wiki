@@ -3,10 +3,10 @@
 This page provides a guide as to how to configure an initial release pipeline
 
 ## Prerequisites
-Before creating an initial release definition, you should have:
+Before start, you should have:
 - a GitHub project repository
 - build definition
-- at least one build (meaning that your build ran successfully at least once).
+- at least one build with a publish build artifact (meaning that your build ran successfully at least once).
 
 In VSTS, create a new release.
 
