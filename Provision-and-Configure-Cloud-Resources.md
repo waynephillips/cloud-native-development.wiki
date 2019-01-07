@@ -123,4 +123,7 @@ if(!$AppRegistrationJsonPath)
 {
 	throw "AppRegistrationJsonPath is null or empty."
 }
+
+...
+
 ````
