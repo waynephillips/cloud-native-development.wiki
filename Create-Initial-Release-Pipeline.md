@@ -38,7 +38,6 @@ For your build artifact, follow the steps below:
     1. Choose Latest with a specific branch with tags as Default version.
     1. Select master branch
     1. Remove underscore from default artifact name.
-    1. Click save
 ![Select Artifact](https://github.com/Dow/development/blob/edit-devops-doc/docs/devops/images/initial-release-pipeline/01_select-artifact.PNG)
 1. Enable Continuous Deployment
     1. Click Continuous Deployment trigger
@@ -46,15 +45,15 @@ For your build artifact, follow the steps below:
     1. Add Build branch filter
     1. Select filter type: `Include`. Select Build branch: `master`.
 ![Select Artifact](https://github.com/Dow/development/blob/edit-devops-doc/docs/devops/images/initial-release-pipeline/02_enable-continuous-deployment.PNG)
+1. Click save
 
 ### Configure Environments
 
-### Dev
+#### Dev
 1. Name your initially created stage as Dev. This is going to be your first environment in the pipeline.
-If there's an existing Environment, use it for Dev. Otherwise create an new Environment 
 
 * **Environment Name:** Dev
-* **Environment Owner:** lead developer or architecture specialist on the project  
+* **Environment Owner:** lead developer or Architecture Specialist on the project  
 
 * **Pre-deployment conditions:** Trigger: After Release 
 * **Post-deployment conditions:** none 
