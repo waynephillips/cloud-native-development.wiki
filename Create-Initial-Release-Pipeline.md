@@ -66,9 +66,14 @@ For your build artifact, follow the steps below:
 Additional stages should not be added at this point yet. Before adding other stages, it is recommended that you add the necessary release steps (tasks), as described in the next section. Then, you can clone your Dev stage to create additional ones without the need to define the same release tasks multiple times.
 
 ### Configure Pipeline Tasks - Dev
+The pipeline is configured step by step below based on the pipeline concept described in the [IaC Script and Release Pipeline Structure](IaC-Script-and-Release-Pipeline-Structure) documentation.
 
 #### Add Phases
-
+1. You should have an agent job by default. Rename it to `Provision`. Select `Hosted VS2017` as the agent pool.
+1. Add an addition agent job. Name it `Pre-Deploy`. Select `Hosted VS2017` as the agent pool.
+1. Add next agent job. Name it `Pre-Deploy `. Select `Hosted VS2017` as the agent pool.
+1. Add next agent job. Name it `Deploy`.
+1. Add `Post-Deploy` agent 
 #### Add 
 
 ### Test
