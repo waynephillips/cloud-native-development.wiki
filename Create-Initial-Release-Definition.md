@@ -5,8 +5,11 @@ This page provides a guide as to how to create and configure an initial release 
 ## Prerequisites
 Before start, you should have:
 - a GitHub project repository
+- an initial set of scaffolded IaC scripts
 - a build definition
-- at least one build with a publish artifact (meaning that your build ran successfully at least once).
+- at least one build with a published artifact (meaning that your build ran successfully at least once).
+
+In addition to the above points, you should have a good understanding of the [scaffolded script components](IaC-Script-and-Release-Pipeline-Structure) residing in your repository.
 
 ## Steps
 
@@ -15,19 +18,8 @@ Before start, you should have:
 1. Choose empty job
 1. Save release definition. Set the release definition name to the same name as the repository (default). Use dashes instead of spaces per convention.
 
-### Configure Release Definition
+### Add Initial Artifacts
 
-Set the release definition name to the same name as the repo (default). 
-
-## Add Artifact 
-
-| Source type               | Build                       |
-|:--------------------------|:----------------------------|
-| Project                   | Market Sell                 |
-| Source / Build Definition | Select the build definition |
-
-* Enable Continuous Deployment 
-* Add branch filter for "Build Definition's default branch"
 
 ### Configure Environments
 
