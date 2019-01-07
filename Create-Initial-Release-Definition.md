@@ -5,8 +5,8 @@ This page provides a guide as to how to create and configure an initial release 
 ## Prerequisites
 Before start, you should have:
 - a GitHub project repository
-- build definition
-- at least one build with a publish build artifact (meaning that your build ran successfully at least once).
+- a build definition
+- at least one build with a publish artifact (meaning that your build ran successfully at least once).
 
 ## Steps
 
