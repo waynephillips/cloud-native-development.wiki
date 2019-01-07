@@ -23,18 +23,29 @@ Initially, the following artifacts need to be added to enable for DevOps automat
 - Azure AD module artifact (if the project includes any app registrations)
 - Your build artifact published from your GitHub repository.
 
-For both artifacts, follow the steps described in the [Add Artifact in the Release Definition](https://github.com/Dow/development/wiki/Provision-and-Configure-Cloud-Resources#add-artifact-to-release-definition) section of the resource configuration documentation.
-
-**Note:** _In the case of the Azure AD module, make sure you do NOT enable Continuous Deployment for resource artifacts. This is important as backward compatibility cannot be guaranteed._
-
-#### Enable Continuous Deployment for Build Artifact
-For your build artifact, you should enable Continuous Deployment as the following:
-1. 
-
 #### Adding Azure AD Module as Artifact
+For adding the Azure AD module as an artifact, follow the steps described in the [Add Artifact in the Release Definition](https://github.com/Dow/development/wiki/Provision-and-Configure-Cloud-Resources#add-artifact-to-release-definition) section of the resource configuration documentation.
 
+**Note:** Make sure you do NOT enable Continuous Deployment for resource artifacts. This is important as backward compatibility cannot be guaranteed._
 
-Note: Do NOT enable Continuous Deployment for resource artifacts. This is important as backward compatibility cannot be guaranteed for IaC templates.
+#### Add Build Artifact
+For your build artifact, follow the steps below:
+1. Open release definition
+1. Add new artifact
+    1. Click add new artifact
+    1. Choose artifact type: build
+    1. Select the type of cloud resource you want to provision under `devops-infrastructure-azure`
+    1. Choose Latest with a specific branch with tags as Default version.
+    1. Select master branch
+    1. Remove underscore from default artifact name.
+    1. Click save
+![Select Artifact](https://github.com/Dow/development/blob/master/docs/devops/images/iac-provision-steps/01_select-artifact.PNG)
+1. Enable Continuous Deployment
+    1. Click Continuous Deployment trigger
+    1. Enable Continuous Deployment trigger
+    1. Add Build branch filter
+    1. Select filter type: `Include`. Select Build branch: `master`.
+![Select Artifact](https://github.com/Dow/development/blob/master/docs/devops/images/iac-provision-steps/01_select-artifact.PNG)
 
 ### Configure Environments
 
