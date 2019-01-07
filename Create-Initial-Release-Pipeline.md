@@ -19,7 +19,9 @@ In addition to the above points, you should have a good understanding of the [di
 1. Save release definition. Set the release definition name to the same name as the repository (default). Use dashes instead of spaces per convention.
 
 ### Add Initial Artifacts
-
+Initially, the following artifacts need to be added to enable for DevOps automation:
+- Your build artifact published from your GitHub repository
+- Azure AD module artifact (if the project includes any app registrations).
 
 ### Configure Environments
 
