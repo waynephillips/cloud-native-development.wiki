@@ -47,24 +47,25 @@ For your build artifact, follow the steps below:
 ![Select Artifact](https://github.com/Dow/development/blob/edit-devops-doc/docs/devops/images/initial-release-pipeline/02_enable-continuous-deployment.PNG)
 1. Click save.
 
-### Configure Environments
+### Configure Environment Dev
 
-#### Dev
-
-##### Configure Stage
+#### Configure Stage
 1. Click on the stage stamp
-1. Name your initially created stage as Dev. This is going to be your first environment in the pipeline
-
-##### Configure Pre-deployment Conditions
+1. Name your initially created stage as Dev. This is going to be your first environment in the pipeline.
 1. Set the stage owner based on the information provided below.
-1. Click on the Pre-deployment conditions.
-
-##### Configure Post-deployment Conditions
-1. 
-1. 
 
 * **Stage Name:** Dev
-* **Stage Owner:** Developer team  
+* **Stage Owner:** Your developer team
+
+#### Configure Pre-deployment Conditions
+1. Click on the Pre-deployment conditions.
+1. 
+
+#### Configure Post-deployment Conditions
+1. 
+1. 
+
+
 
 * **Pre-deployment conditions:** Trigger: After Release 
 * **Post-deployment conditions:** none 
