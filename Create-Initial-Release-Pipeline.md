@@ -50,25 +50,16 @@ For your build artifact, follow the steps below:
 ### Configure Environment - Dev
 1. Click on the stage stamp
 1. Name your initially created stage as Dev. This is going to be your first environment in the pipeline
-1. Set the stage owner based on the information provided below.
-
-**Stage Name:** Dev
-**Stage Owner:** Your developer team
+1. Set the stage owner to the project's developer team.
 
 #### Configure Pre-deployment Conditions
-1. Click on the Pre-deployment conditions.
-1. 
+1. Click on the stage's Pre-deployment conditions
+1. Under Deployment queue settings, select `Deploy latest and cancel others`.
 
 #### Configure Post-deployment Conditions
-1. 
-1. 
-
-
-
-* **Pre-deployment conditions:** Trigger: After Release 
-* **Post-deployment conditions:** none 
-* **Tasks:** Depends on the project
-* **Variables:** Depends on the project
+1. Click on the stage's Post-deployment conditions
+1. Enable post-deployment approvals
+1. Add the developer team as approval.
 
 ### Test
 
