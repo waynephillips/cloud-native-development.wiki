@@ -18,7 +18,7 @@ The creation of an initial release pipeline involves the following major steps:
 1. [Add Release Variables](#Add-Release-Variables)
 1. [Configure Stage - Dev](#configure-stage---dev)
 1. [Add Initial Pipeline Tasks - Dev](#Add-Initial-Pipeline-Tasks---Dev)
-1. [Create and Configure Additional Stages](#Create-and-Configure-Additional-Stages)
+1. [Create and Configure Additional Stages](#Create-and-Configure-Additional-Stages).
 
 ### Create Release Definition
 1. In Azure DevOps, create a new release definition
@@ -55,8 +55,8 @@ For your build artifact, follow the steps below:
 1. Click save.
 
 ### Add Release Variables
-In general, release variables should be stored in the release variable JSON files in your repository. However, there are some release variables that must be stored directly in Azure DevOps. Define the following release variables under the tab 'Variables':
-- **Name:** Environment, **Value:** Dev, **Scope:** Dev
+In general, release variables should be stored in the release variable JSON files in your repository. However, there are some release variables that must be stored directly in Azure DevOps. Define the following release variables under the tab `Variables`:
+- **Name:** Environment, **Value:** Dev, **Scope:** Dev.
 
 ### Configure Stage - Dev
 
