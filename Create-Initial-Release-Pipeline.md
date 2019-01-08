@@ -14,7 +14,7 @@ In addition to the above points, you should have a good understanding of the [di
 ## Steps
 The following main steps are described in the following:
 1. [Create Release Definition](#Create-Release-Definition)
-1. [Add Initial Artifacts](#Create-Release-Definition)
+1. [Add Initial Artifacts](#Add-Initial-Artifacts)
 1. [Add Release Variables](#Add-Release-Variables)
 1. [Configure Stage - Dev](Configure-Stage---Dev)
 1. [Add Initial Pipeline Tasks - Dev](Add-Initial-Pipeline-Tasks---Dev)
