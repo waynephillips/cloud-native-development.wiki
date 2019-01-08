@@ -103,7 +103,7 @@ The initial pipeline is configured step by step below based on the [recommended 
 ### 6. Create and Configure Additional Stages
 After you configured the initial pipeline for the stage Dev, you may want to create additional stages such as Test or Prod in your release pipeline. The easiest way to implement them is to clone the existing Dev stage and make some adjustments. This approach is generally recommended whenever a desired stage strongly resembles an already existing one.
 
-All stages should be chained, the next following the previous one. An exception here is a Sandbox environment that you might want to add for testing configuration scripts from a local computer later when [Implementing a Resource](Starting-a-New-Project#3-implementing-a-resource).
+All stages should be chained, the next following the previous one. An exception here is a Sandbox environment that you might want to add for testing configuration scripts from a local computer later when [implementing cloud resources](Starting-a-New-Project#3-implementing-a-cloud-resource).
 
 The following two sections provide a summary of the attributes that you need to set in order to have a standardized release pipeline.
 
