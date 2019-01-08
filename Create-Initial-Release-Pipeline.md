@@ -16,7 +16,7 @@ The following main steps are described in the following:
 1. [Create Release Definition](#Create-Release-Definition)
 1. [Add Initial Artifacts](#Add-Initial-Artifacts)
 1. [Add Release Variables](#Add-Release-Variables)
-1. [Configure Stage - Dev](Configure-Stage---Dev)
+1. [Configure Stage - Dev](#configure-stage---dev)
 1. [Add Initial Pipeline Tasks - Dev](Add-Initial-Pipeline-Tasks---Dev)
 1. [Create and Configure Additional Stages](Create-and-Configure-Additional-Stages)
 
