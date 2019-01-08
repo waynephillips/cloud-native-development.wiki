@@ -12,7 +12,7 @@ Before start, you should have:
 In addition to the above points, you should have a good understanding of the [different IaC script components and associated release pipeline structure](IaC-Script-and-Release-Pipeline-Structure) before trying to implement them.
 
 ## Steps
-The following main steps are described in the following:
+The creation of an initial release pipeline involves the following major steps:
 1. [Create Release Definition](#Create-Release-Definition)
 1. [Add Initial Artifacts](#Add-Initial-Artifacts)
 1. [Add Release Variables](#Add-Release-Variables)
