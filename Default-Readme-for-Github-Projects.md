@@ -1,8 +1,24 @@
+[dev-release-badge]:https://dow-vsts.vsrm.visualstudio.com/_apis/public/Release/badge/df81077a-e0e1-468b-b464-26f512c88e0b/111/176
+[test-release-badge]:https://dow-vsts.vsrm.visualstudio.com/_apis/public/Release/badge/df81077a-e0e1-468b-b464-26f512c88e0b/111/176
+[prod-release-badge]:https://dow-vsts.vsrm.visualstudio.com/_apis/public/Release/badge/df81077a-e0e1-468b-b464-26f512c88e0b/111/176
+[build-status-image]:https://dow-vsts.visualstudio.com/Market%20Sell/_apis/build/status/sample-service-portal%20CI
+[build-status-link]:https://dow-vsts.visualstudio.com/Market%20Sell/_apis/build/status/sample-service-portal%20CI?branchName=master
 # Name
 - Name of the Project
 
 # Project status
 - Is Project active, on hold, retired?
+
+## Environments:
+
+<!-- Replace the links below with your actual environment links & then delete this comment -->
+
+| Environment | Resource Group | Deployment Status |
+| --- | --- | --- |
+| [Dev : newappd](https://dow.com) | [RG-NewApp-DV-01](https://dow.com) | ![dev-release-badge] |
+| [Test : newappt](https://dow.com) | [RG-NewApp-NP-01](https://dow.com) | ![test-release-badge] |
+| [Prod : newapp](https://dow.com) | [RG-NewApp-PD-01](https://dow.com) | ![prod-release-badge] |
+
 
 # Description
 - Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
