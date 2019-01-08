@@ -103,11 +103,9 @@ The initial pipeline is configured step by step below based on the [recommended 
 ### 6. Create and Configure Additional Stages
 After you configured the initial pipeline for the stage Dev, you may want to create additional stages such as Test or Prod in your release pipeline. The easiest way to implement them is to clone the existing Dev stage and make some adjustments. This approach is generally recommended whenever a desired stage strongly resembles an already existing one.
 
-The following two sections provide a summary of the attributes that you need to set in order to have a standardized pipeline.
+The following two sections provide a summary of the attributes that you need to set in order to have a standardized release pipeline.
 
 #### Test
-
-Go back to the Pipeline. Clone Dev to create a new Environment. 
 
 * **Environment Name:** Test
 * **Environment Owner:** lead developer or architecture specialist on the project  
