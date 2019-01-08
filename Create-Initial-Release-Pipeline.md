@@ -56,8 +56,10 @@ For your build artifact, follow the steps below:
 
 ### 3. Add Release Variables
 In general, release variables should be stored in the release variable JSON files in your repository. However, there are some release variables that must be stored directly in Azure DevOps. Define the following release variables under the tab `Variables`:
-Markdown | Less | Pretty
---- | --- | ---
+| Syntax      | Description |
+| ----------- | ----------- |
+| Header      | Title       |
+| Paragraph   | Text        |
 - **Name:** Environment, **Value:** Dev, **Scope:** Dev, **Settable at release time:** No
 - **Name:** RunProvisionPhase, **Value:** False, **Scope:** Release, **Settable at release time:** Yes.
 
