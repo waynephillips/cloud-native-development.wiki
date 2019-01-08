@@ -4,6 +4,9 @@ In the steps below, a project repository and an associated build pipeline is cre
 
 **Note:** *Even if you are able to create repositories directly in GitHub, follow [the steps below](#Steps) if your repository will contain code. [See Why...](#why-not-just-create-my-code-repository-through-github)*
 
+### IaC Directory and File Structure
+To have a good understanding of the different files that are scaffolded during the repo creation and how they can be used together, please visit the following link: [Iac Script and Release Pipeline Structure](Iac-Script-and-Release-Pipeline-Structure). This is essential for the later steps when implementing the release pipeline or implementing configurations for new cloud resources in the repository.
+
 ## Steps
 
 1. In Azure DevOps, queue the build [Create GitHub Repo](https://dev.azure.com/dow-vsts/Market%20Sell/_build?definitionId=541). Set `RepoName` in the queue build dialog. This step creates a new repository for you.
