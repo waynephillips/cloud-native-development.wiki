@@ -68,7 +68,7 @@ The `SetReleaseVariables.ps1` is a script that is used in Azure DevOps to set th
 ### Stages
 asdfadg 
 
-### Stage Phases
+### Stage Phases and Tasks
 Within a stage, it is recommended to have the following main phases:
 1. `Provision`
 1. `Update Azure AD App Registrations (private agent)`
