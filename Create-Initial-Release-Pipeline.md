@@ -109,8 +109,6 @@ The following two sections provide a summary of the attributes that you need to 
 
 #### Test
 
-This stage nee
-
 * **Environment Name:** Test
 * **Environment Owner:** lead developer or architecture specialist on the project  
 
