@@ -44,7 +44,6 @@ You'll need to name quite a few things in the steps ahead, so it's good to make 
 1. [Request the Creation of App Registration(s)](Request-Creation-of-App-Registrations) (optional)
 1. [Request Azure Resource Groups](Request-Azure-Resource-Groups)
 1. [Create Repository with Build Pipeline](Create-Repository-with-Build-Pipeline)
-1. [Scaffold IaC Directory and File Structure](Scaffold-IaC-Directory-and-File-Structure)
 1. [Create Initial Release Pipeline](Create-Initial-Release-Pipeline)
 
 ### 3. Implementing a Resource
