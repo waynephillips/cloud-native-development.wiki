@@ -66,7 +66,10 @@ The `SetReleaseVariables.ps1` is a script that is used in Azure DevOps to set th
 ## Release Pipeline Structure (recommended)
 
 ### Stages
-asdfadg 
+The [DevOps Overview documentation](https://github.com/Dow/development/blob/master/docs/devops/overview.md#environments) describes the different stages normally used in projects.
+
+In general, all stages should be chained, the next following the previous one. An exception here is a Sandbox environment that you might want to add for testing configuration scripts from a local computer later when implementing cloud resources. The following Azure DevOps screenshot illustrates all standard environments:
+![Environments Dev, Test, Prod, Sandbox](https://github.com/Dow/development/blob/edit-devops-doc/docs/devops/images/IaC-Script-and-Release-Pipeline-Structure/Environments.PNG)
 
 ### Stage Phases and Tasks
 Within a stage, it is recommended to have the following main phases:
