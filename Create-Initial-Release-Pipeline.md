@@ -54,6 +54,10 @@ For your build artifact, follow the steps below:
 ![Select Artifact](https://github.com/Dow/development/blob/edit-devops-doc/docs/devops/images/initial-release-pipeline/02_enable-continuous-deployment.PNG)
 1. Click save.
 
+### Add Release Variables
+In general, release variables should be stored in the release variable JSON files in your repository. However, there are some release variables that must be stored directly in Azure DevOps. Define the following release variables under the Variables tab:
+- **Name:** Environment, **Value:** Dev, **Scope:** Dev
+
 ### Configure Stage - Dev
 
 #### Configure Stage
@@ -88,7 +92,7 @@ The initial pipeline is configured step by step below based on the [recommended 
 1. In the `Pre-Deploy` phase, add a new Azure PowerShell task
 1. Select subscription DWZ-MS-Corp-01
 1. Select the script path by pointing to the `PreDeploy.ps1` script in your build artifact
-1. Specify the Azure PowerShell version by pointing to the `AzurePowerShellVersion` release variable: `$(AzurePowershellVersion)`.
+1. Specify the Azure PowerShell version by pointing to the release variable `AzureRmVersion`: `$(AzureRmVersion)`. This release variable should be present in `ReleaseVariables.all.json`.
 
 ##### Update Azure AD App Registrations (private agent)
 
