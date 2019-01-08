@@ -20,12 +20,12 @@ The creation of an initial release pipeline involves the following major steps:
 1. [Add Initial Pipeline Tasks - Dev](#Add-Initial-Pipeline-Tasks---Dev)
 1. [Create and Configure Additional Stages](#Create-and-Configure-Additional-Stages).
 
-### Create Release Definition
+### 1. Create Release Definition
 1. In Azure DevOps, create a new release definition
 1. Choose empty job
 1. Save release definition. Set the release definition name to the same name as the repository (default). Use dashes instead of spaces per convention.
 
-### Add Initial Artifacts
+### 2. Add Initial Artifacts
 Initially, the following artifacts need to be added to enable for DevOps automation:
 - Azure AD module artifact (if the project includes any app registrations)
 - Your build artifact published from your GitHub repository.
@@ -54,11 +54,11 @@ For your build artifact, follow the steps below:
 ![Select Artifact](https://github.com/Dow/development/blob/edit-devops-doc/docs/devops/images/initial-release-pipeline/02_enable-continuous-deployment.PNG)
 1. Click save.
 
-### Add Release Variables
+### 3. Add Release Variables
 In general, release variables should be stored in the release variable JSON files in your repository. However, there are some release variables that must be stored directly in Azure DevOps. Define the following release variables under the tab `Variables`:
 - **Name:** Environment, **Value:** Dev, **Scope:** Dev.
 
-### Configure Stage - Dev
+### 4. Configure Stage - Dev
 
 #### Configure Stage
 1. Click on the stage stamp
@@ -76,7 +76,7 @@ In general, release variables should be stored in the release variable JSON file
 
 Additional stages should not be added at this point yet. Before adding other stages, it is recommended that you add the necessary release steps (tasks), as described in the next section. Then, you can clone your Dev stage to create additional ones without the need to define the same release tasks multiple times.
 
-### Add Initial Pipeline Tasks - Dev
+### 5. Add Initial Pipeline Tasks - Dev
 The initial pipeline is configured step by step below based on the [recommended release pipeline concept](IaC-Script-and-Release-Pipeline-Structure#release-pipeline-structure-recommended).
 
 #### Add Phases
@@ -100,7 +100,7 @@ The initial pipeline is configured step by step below based on the [recommended 
 
 ##### Post-Deploy
 
-### Create and Configure Additional Stages
+### 6. Create and Configure Additional Stages
 asdfkasdg lkhdgkash kgh;ads khg;adskgh 
 
 #### Test
