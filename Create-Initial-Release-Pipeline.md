@@ -12,6 +12,13 @@ Before start, you should have:
 In addition to the above points, you should have a good understanding of the [different IaC script components and associated release pipeline structure](IaC-Script-and-Release-Pipeline-Structure) before trying to implement them.
 
 ## Steps
+The following main steps are described in the following:
+1. [Create Release Definition](#Create-Release-Definition)
+1. [Add Initial Artifacts](#Create-Release-Definition)
+1. [Add Release Variables](#Add-Release-Variables)
+1. [Configure Stage - Dev](Configure-Stage---Dev)
+1. [Add Initial Pipeline Tasks - Dev](Add-Initial-Pipeline-Tasks---Dev)
+1. [Create and Configure Additional Stages](Create-and-Configure-Additional-Stages)
 
 ### Create Release Definition
 1. In Azure DevOps, create a new release definition
@@ -23,7 +30,7 @@ Initially, the following artifacts need to be added to enable for DevOps automat
 - Azure AD module artifact (if the project includes any app registrations)
 - Your build artifact published from your GitHub repository.
 
-#### Adding Azure AD Module as Artifact
+#### Add Azure AD Module as Artifact
 For adding the Azure AD module as an artifact, follow the steps described in the [Add Artifact in the Release Definition](https://github.com/Dow/development/wiki/Provision-and-Configure-Cloud-Resources#add-artifact-to-release-definition) section of the resource configuration documentation.
 
 **Note:** _Make sure you do NOT enable Continuous Deployment for resource artifacts. This is important as backward compatibility cannot be guaranteed._
@@ -47,7 +54,7 @@ For your build artifact, follow the steps below:
 ![Select Artifact](https://github.com/Dow/development/blob/edit-devops-doc/docs/devops/images/initial-release-pipeline/02_enable-continuous-deployment.PNG)
 1. Click save.
 
-### Configure Environment - Dev
+### Configure Stage - Dev
 
 #### Configure Stage
 1. Click on the stage stamp
@@ -65,7 +72,7 @@ For your build artifact, follow the steps below:
 
 Additional stages should not be added at this point yet. Before adding other stages, it is recommended that you add the necessary release steps (tasks), as described in the next section. Then, you can clone your Dev stage to create additional ones without the need to define the same release tasks multiple times.
 
-### Configure Initial Pipeline Tasks - Dev
+### Add Initial Pipeline Tasks - Dev
 The initial pipeline is configured step by step below based on the [recommended release pipeline concept](IaC-Script-and-Release-Pipeline-Structure#release-pipeline-structure-recommended).
 
 #### Add Phases
