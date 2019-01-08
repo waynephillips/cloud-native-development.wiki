@@ -25,7 +25,7 @@ The creation of an initial release pipeline involves the following major steps:
 1. Choose empty job
 1. Save release definition. Set the release definition name to the same name as the repository (default). Use dashes instead of spaces per convention.
 
-### 1. Add Initial Artifacts
+### 2. Add Initial Artifacts
 Initially, the following artifacts need to be added to enable for DevOps automation:
 - Azure AD module artifact (if the project includes any app registrations)
 - Your build artifact published from your GitHub repository.
