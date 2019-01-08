@@ -64,32 +64,38 @@ The `SetReleaseVariables.ps1` is a script that is used in Azure DevOps to set th
 `LocalTestSandbox.ps1` is an orchestration script that is used for local development and testing of the scripts that reside within the `Deploy` folder or its sub-folders.
 
 ## Release Pipeline Structure (recommended)
+
+### Stages
+asdfadg 
+
+### Stage Phases
 Within a stage, it is recommended to have the following main phases:
 1. `Provision`
 1. `Update Azure AD App Registrations (private agent)`
 1. `Pre-Deploy`
 1. `Deploy`
 1. `Post-Deploy` (optional)
-### Provision
+
+#### Provision
 In the `Provision` phase, cloud resources get provisioned using the IaC templates from the Resource Library. These templates are available as artifacts and need to be added to your release definition prior to usage. For each cloud resource, there should be a dedicated provisioning step (task) within the `Provision` phase. A typical workflow in this phase include the following steps:
 1. Import release variables (using `SetReleaseVariables.ps1`)
 1. Provision resources individually
-### Update Azure AD App Registrations (private agent)
+#### Update Azure AD App Registrations (private agent)
 In the `Update Azure AD App Registrations (private agent)` phase, the `PreDeploy-SetApplicationKey.ps1` should be wired up to configure/update any app registration keys. For this phase, a private agent pool must be used for static IPs. A typical workflow in this phase consists of the following steps:
 1. Import release variables (using `SetReleaseVariables.ps1`)
 1. Get functional account credentials
 1. Update app registrations (using `Set-AppRegistration.ps1` from the Resource Library)
 1. Set application key in app settings (using `PreDeploy-SetApplicationKey.ps1`)
-### Pre-Deploy
+#### Pre-Deploy
 The `Pre-Deploy` phase should include a PowerShell task that points to the `PreDeploy.ps1` orchestration script. In this phase, all IaC configurations are applied.
 1. Import release variables (using `SetReleaseVariables.ps1`)
 1. Run Pre-Deploy Script (`Predeploy.ps1`)
-### Deploy
+#### Deploy
 The deploy phase should include any steps to deploy the actual application code to different resources. In addition, database deployments should occur in this section. A typical workflow in this phase include the following steps:
 1. Import release variables (using `SetReleaseVariables.ps1`)
 1. Stop all resources
 1. Deploy database updates
 1. Deploy application code to resources
 1. Start all resources
-### Post-Deploy (optional)
+#### Post-Deploy (optional)
 A `Post-Deploy` phase can be optionally added for any tasks that must run after all deployments.
