@@ -10,6 +10,7 @@
     * [DevOps Working Agreement](https://workspaces.bsnconnect.com/:p:/s/DigitalMarketPlaceCenter/EUnlzIMdZWFLnDtzBZ8of1sBSB4qV0LZKUBY9mnDy20-Xg)
   * **Getting Started**
     * [Starting a New Project](https://github.com/Dow/development/wiki/Starting-a-New-Project)
+    * [IaC Script and Release Pipeline Structure]https://github.com/Dow/development/wiki/IaC-Script-and-Release-Pipeline-Structure
 * [Developer Handbook](https://github.com/ChicagoDMC/development/wiki/Developer-Handbook)
   * **SAP**
     * [Install SAPGUI](https://github.com/ChicagoDMC/development/wiki/SAPGUI-Install,-Upgrade,-Update-or-Repair-Guide)
