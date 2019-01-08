@@ -46,7 +46,7 @@ You'll need to name quite a few things in the steps ahead, so it's good to make 
 1. [Create Repository with Build Pipeline](Create-Repository-with-Build-Pipeline)
 1. [Create Initial Release Pipeline](Create-Initial-Release-Pipeline)
 
-### 3. Implementing a Resource
+### 3. Implementing a Cloud Resource
 
 :information_source: **Prerequisite:** Your repository should already be created as noted above, with at least a barebones build & release pipeline.
 
