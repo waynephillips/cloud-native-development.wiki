@@ -101,7 +101,9 @@ The initial pipeline is configured step by step below based on the [recommended 
 ##### Post-Deploy
 
 ### 6. Create and Configure Additional Stages
-asdfkasdg lkhdgkash kgh;ads khg;adskgh 
+After you configured the initial pipeline for the stage Dev, you may want to create additional stages such as Test or Prod in your release pipeline. The easiest way to implement them is to clone the existing Dev stage and make some adjustments. This approach is generally recommended whenever a desired stage strongly resembles an already existing one.
+
+The following two sections provide a summary of the attributes that you need to set in order to have a standardized pipeline.
 
 #### Test
 
