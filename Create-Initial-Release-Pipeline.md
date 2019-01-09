@@ -62,7 +62,7 @@ In general, release variables should be stored in the release variable JSON file
 | Environment | Dev         | Dev | No |
 | RunProvisionPhase | False | Release | Yes |
 | PathToAzureAdModule| $(System.DefaultWorkingDirectory)/azure-ad-application/azure-ad-application/module/AzureAD.psd1 | Release | No |
-| AppRegistrationJsonPath | $(System.DefaultWorkingDirectory)/contract-visibility/Deploy/AppRegistration/AppRegistrations.$(Environment).json | Release | No |
+| AppRegistrationJsonPath | $(System.DefaultWorkingDirectory)/<build-artifact-name>/Deploy/AppRegistration/AppRegistrations.$(Environment).json | Release | No |
 
 ### 4. Configure Stage - Dev
 
