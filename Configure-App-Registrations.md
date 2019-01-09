@@ -1,4 +1,7 @@
 ## Overview
+In the ??? step, you created at least one app registration. Your app registrations still need to be configured. In the following, the steps are provided to use DevOps automation for updating app registrations.
+
+### Prerequisites
 
 You should have received the `ApplicationId` for the App Registration when it was created. If not, you can look it up in the Azure Portal. You'll need to add it to the JSON file described below.
 
