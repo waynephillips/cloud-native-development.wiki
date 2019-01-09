@@ -8,7 +8,7 @@ In the [Request Creation of App Registrations](Request-Creation-of-App-Registrat
 
 ### Steps
 
-If you start from scratch and your `AppRegistrations.<environment>.json` app registration file is empty
+If you start from scratch and your targeted app registration file `AppRegistrations.<environment>.json` is empty, 
 1. Add your ApplicationId(s) to the JSON file
 1. dd the other details for your App Registration(s)
 1. Add the script `Set-AppRegistration.ps1` to your repo
