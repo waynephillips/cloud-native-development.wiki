@@ -8,11 +8,12 @@ In the [Request Creation of App Registrations](Request-Creation-of-App-Registrat
 
 ### Steps
 
-- Add your ApplicationId(s) to the JSON file
-- Add the other details for your App Registration(s)
-- Add the script `Set-AppRegistration.ps1` to your repo
-- Make sure your application's build will publish these files as artifacts
-- [Create VSTS Release phase/tasks to use these JSON files to make update the App Registration(s)](#create-vsts-tasks)
+If you start from scratch and your `AppRegistrations.<environment>.json` app registration file is empty
+1. Add your ApplicationId(s) to the JSON file
+1. dd the other details for your App Registration(s)
+1. Add the script `Set-AppRegistration.ps1` to your repo
+1. Make sure your application's build will publish these files as artifacts
+1. [Create VSTS Release phase/tasks to use these JSON files to make update the App Registration(s)](#create-vsts-tasks)
 
 Note: If you update Required Permissions, after VSTS updates your app registration, you will need to request Admin Consent from Dow Security before the permissions will work.
 
