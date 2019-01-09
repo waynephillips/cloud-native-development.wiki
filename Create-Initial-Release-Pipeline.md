@@ -18,7 +18,7 @@ The creation of an initial release pipeline involves the following major steps:
 1. [Add Release Variables](#3-Add-Release-Variables)
 1. [Configure Stage - Dev](#4-configure-stage---dev)
 1. [Add Initial Pipeline Tasks - Dev](#5-Add-Initial-Pipeline-Tasks---Dev)
-1. [Create and Configure Additional Stages](#6-Create-and-Configure-Additional-Stages).
+1. [Create and Configure Additional Stages](#6-Create-and-Configure-Additional-Stages)
 
 ### 1. Create Release Definition
 1. In Azure DevOps, create a new release definition
