@@ -2,9 +2,9 @@
 In the [Request Creation of App Registrations](Request-Creation-of-App-Registrations) step, you created at least one app registration. Your app registrations still need to be configured though. In the following, we walk through the necessary steps to update app registrations using DevOps automation.
 
 ### Prerequisites
-- You should have received an `ApplicationId` for the App Registration when it was created. If not, you can look it up in the Azure Portal
+- You should have received an `ApplicationId` for the App Registration [when it was created](Request-Creation-of-App-Registrations). If not, you can look it up in the Azure Portal
 - You should have your app registration JSON files present in your repository. These files were automatically added to the repository [when it was created](Create-Repository-with-Build-Pipeline)
-- You should have set up your [initial release pipeline](Create-Initial-Release-Pipeline)
+- You should have set up your [initial release pipeline](Create-Initial-Release-Pipeline).
 
 ### Steps
 
