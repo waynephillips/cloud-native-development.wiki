@@ -124,12 +124,11 @@ The following two sections provide a summary of the attributes that you need to 
  
 #### Production
 
-* **Environment Name:** Test
-* **Environment Owner:** Lead developer or Architecture Specialist (AS) on the project  
+* **Environment Name:** Prod
+* **Environment Owner:** Platform team
 
 * **Pre-deployment conditions:** 
-  * Pre-deployment approvers: Developer team
+  * Pre-deployment approvers: Platform team
   * Deployment queue settings: Deploy latest and cancel others
-* **Post-deployment conditions:** 
-  * Post-deployment approvers: Lead developer or Architecture Specialist (AS) on the project
+* **Post-deployment conditions:** None
 	
