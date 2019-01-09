@@ -23,8 +23,25 @@
 
 ## Getting Started
 ### Technologies used
+BE/FE/Native
 ### Setup/Installation 
+FE
+* Local Setup
+* Dev Setup
+
+BE
+* Local Setup
+* Dev Setup
+
+Native clients(if applicable).
 (list specific steps)
+#### Debugging trouble shooting.
+(list specific steps)
+
+#### External data sources/dependencies
+* Owners 
+* Access
+* Quality assessment 
 
 ## Architecture
 ### System Context Diagram
@@ -49,3 +66,5 @@
 
 
 
+
+***
