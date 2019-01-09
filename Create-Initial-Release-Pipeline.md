@@ -109,10 +109,14 @@ In the `Provision` phase, add a new PowerShell task. Name it 'Import Release Var
 1. As a second step, add an Azure Key Vault task. Name it `Get Functional Account Credentials`. Apply the following settings:
     - Subscription: DWZ-MS-Corp-01
     - Key Vault: kvdowmsdevops01
-    - Secrets filter: AzureAdFunctionalAccountId, AzureAdFunctionalAccountPw
-1. Add Powershell task named 'Update App Registrations'. Set the following:
+    - Secrets filter: `AzureAdFunctionalAccountId, AzureAdFunctionalAccountPw`
+1. Add PowerShell task named 'Update App Registrations'. Set the following:
     - Script path: `$(System.DefaultWorkingDirectory)/azure-ad-application/azure-ad-application/Set-AppRegistration.ps1`
     - Arguments: `-JsonFile "$(AppRegistrationJsonPath)" -FunctionalAccountId $(AzureAdFunctionalAccountId) -FunctionalAccountPwd $(AzureAdFunctionalAccountPw)`
+1. Add Azure PowerShell task named 'PreDeploy: Set Application Key in App Settings'. Apply the following settings:
+    - Subscription: DWZ-MS-Corp-01
+    - Script path: `$(System.DefaultWorkingDirectory)/<build-artifact-name>/Deploy/PreDeploy/PreDeploy-SetApplicationKey.ps1`
+    - Script arguments: `-FunctionalAccountId "$(AzureAdFunctionalAccountId)" -FunctionalAccountPwd "$(AzureAdFunctionalAccountPw)" -AppRegistrationJsonPath "$(AppRegistrationJsonPath)" -AzureAdModule "$(PathToAzureAdModule)"`
 
 ##### Deploy
 In the `Deploy` phase, add a new PowerShell task. Name it 'Import Release Variables'. Point the script path to `SetReleaseVariables.ps1` in your build artifact. Additional tasks will be added later when implementing cloud resources.
