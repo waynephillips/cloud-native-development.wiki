@@ -33,7 +33,8 @@ BE
 * Local Setup
 * Dev Setup
 
-Native clients(if applicable).
+Native clients(if applicable)
+
 (list specific steps)
 #### Debugging trouble shooting.
 (list specific steps)
