@@ -95,7 +95,7 @@ The initial pipeline is configured step by step below based on the [recommended 
 #### Add Initial Tasks
 
 ##### Provision
-In the `Provision` phase, add a new PowerShell task. Name it 'Import Release Variables'. Point the script path to `SetReleaseVariables.ps1` in your build artifact.
+In the `Provision` phase, add a new PowerShell task. Name it 'Import Release Variables'. Point the script path to `SetReleaseVariables.ps1` in your build artifact. Additional tasks will be added later when implementing cloud resources.
 
 ##### Pre-Deploy
 1. In the `Pre-Deploy` phase, add a new PowerShell task. Name it 'Import Release Variables'. Point the script path to `SetReleaseVariables.ps1` in your build artifact.
@@ -108,11 +108,12 @@ In the `Provision` phase, add a new PowerShell task. Name it 'Import Release Var
 1. In the `Update Azure AD App Registrations (private agent)` phase, add a new PowerShell task. Name it 'Import Release Variables'. Point the script path to `SetReleaseVariables.ps1` in your build artifact.
 
 
+
 ##### Deploy
-1. In the `Update Azure AD App Registrations (private agent)` phase, add a new PowerShell task. Name it 'Import Release Variables'. Point the script path to `SetReleaseVariables.ps1` in your build artifact.
+In the `Deploy` phase, add a new PowerShell task. Name it 'Import Release Variables'. Point the script path to `SetReleaseVariables.ps1` in your build artifact. Additional tasks will be added later when implementing cloud resources.
 
 ##### Post-Deploy (optional)
-1. In the `Post-Deploy` phase, add a new PowerShell task. Name it 'Import Release Variables'. Point the script path to `SetReleaseVariables.ps1` in your build artifact.
+1. In the `Post-Deploy` phase, add a new PowerShell task. Name it 'Import Release Variables'. Point the script path to `SetReleaseVariables.ps1` in your build artifact. Additional tasks will be added later when implementing cloud resources.
 
 ### 6. Create and Configure Additional Stages
 After you configured the initial pipeline for the stage Dev, you may want to create additional stages such as Test or Prod in your release pipeline. The easiest way to implement them is to clone the existing Dev stage and make some adjustments. This approach is generally recommended whenever a desired stage strongly resembles an already existing one.
