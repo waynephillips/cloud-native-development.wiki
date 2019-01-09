@@ -114,9 +114,9 @@ The following two sections provide a summary of the attributes that you need to 
 #### Test
 
 * **Environment Name:** Test
-* **Environment Owner:** lead developer or Architecture Specialist (AS) on the project  
+* **Environment Owner:** Lead developer or Architecture Specialist (AS) on the project  
 
-* **Pre-deployment conditions:** Trigger: Manual Only
+* **Pre-deployment conditions:** 
 * **Post-deployment conditions:** 
   * (optional) Enable post-deployment approvals, and set to: the current dev team, Architect Specialist, or Product Owner
 * **Tasks:** 
