@@ -1,10 +1,8 @@
-## Configure Azure AD Applications
+## Overview
 
-The app registration and service principal should be configured as mentioned above.
+You should have received the `ApplicationId` for the App Registration when it was created. If not, you can look it up in the Azure Portal. You'll need to add it to the JSON file described below.
 
-You should have received the `ApplicationId` from the App Registration when it was created. If not, you can look it up in the Azure Portal. You'll need to add it to the JSON file described below.
-
-### What to do?
+### Steps
 
 - Create an [App Reg JSON file](#app-registration-json-file) per environment in your repo
 - Add your ApplicationId(s) to the JSON file
