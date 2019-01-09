@@ -3,11 +3,10 @@ In the [Request Creation of App Registrations](Request-Creation-of-App-Registrat
 
 ### Prerequisites
 - You should have received an `ApplicationId` for the App Registration when it was created. If not, you can look it up in the Azure Portal
-- You should have your app registration JSON files present in your repository. These files were added to the repository when it was created.
+- You should have your app registration JSON files present in your repository. These files were automatically added to the repository when it was created.
 
 ### Steps
 
-- Create an [App Reg JSON file](#app-registration-json-file) per environment in your repo
 - Add your ApplicationId(s) to the JSON file
 - Add the other details for your App Registration(s)
 - Add the script `Set-AppRegistration.ps1` to your repo
