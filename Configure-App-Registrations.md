@@ -3,7 +3,7 @@ In the [Request Creation of App Registrations](Request-Creation-of-App-Registrat
 
 ### Prerequisites
 - You should have received an `ApplicationId` for the App Registration when it was created. If not, you can look it up in the Azure Portal
-- You should have your app registration JSON files present in your repository. These files were automatically added to the repository when it was created
+- You should have your app registration JSON files present in your repository. These files were automatically added to the repository when [it was created](Create-Repository-with-Build-Pipeline)
 - You should have set up your [initial release pipeline](Create-Initial-Release-Pipeline)
 
 ### Steps
