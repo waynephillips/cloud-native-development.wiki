@@ -62,9 +62,6 @@ In general, release variables should be stored in the release variable JSON file
 | Environment | Dev         | Dev | No |
 | RunProvisionPhase | False | Release | Yes |
 
-- **Name:** Environment, **Value:** Dev, **Scope:** Dev, **Settable at release time:** No
-- **Name:** RunProvisionPhase, **Value:** False, **Scope:** Release, **Settable at release time:** Yes.
-
 ### 4. Configure Stage - Dev
 
 #### Configure Stage
