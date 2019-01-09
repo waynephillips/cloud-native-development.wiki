@@ -106,7 +106,13 @@ In the `Provision` phase, add a new PowerShell task. Name it 'Import Release Var
 
 ##### Update Azure AD App Registrations (private agent)
 1. In the `Update Azure AD App Registrations (private agent)` phase, add a new PowerShell task. Name it 'Import Release Variables'. Point the script path to `SetReleaseVariables.ps1` in your build artifact.
-
+1. As a second step, add an Azure Key Vault task. Name it `Get Functional Account Credentials`. Apply the following settings:
+    - Subscription: DWZ-MS-Corp-01
+    - Key Vault: kvdowmsdevops01
+    - Secrets filter: AzureAdFunctionalAccountId, AzureAdFunctionalAccountPw
+1. Add Powershell task named 'Update App Registrations'. Set the following:
+    - Script path: `$(System.DefaultWorkingDirectory)/azure-ad-application/azure-ad-application/Set-AppRegistration.ps1`
+    - Arguments: `-JsonFile "$(AppRegistrationJsonPath)" -FunctionalAccountId $(AzureAdFunctionalAccountId) -FunctionalAccountPwd $(AzureAdFunctionalAccountPw)`
 
 ##### Deploy
 In the `Deploy` phase, add a new PowerShell task. Name it 'Import Release Variables'. Point the script path to `SetReleaseVariables.ps1` in your build artifact. Additional tasks will be added later when implementing cloud resources.
