@@ -94,6 +94,10 @@ The initial pipeline is configured step by step below based on the [recommended 
 
 #### Add Initial Tasks
 
+##### Provision
+1. In the `Provision` phase, add a new PowerShell task. Name it 'Import Release Variables'
+1. Point the script path to `SetReleaseVariables.ps1` in your build artifact.
+
 ##### Pre-Deploy
 1. In the `Pre-Deploy` phase, add a new Azure PowerShell task
 1. Select subscription DWZ-MS-Corp-01
