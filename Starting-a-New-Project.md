@@ -52,7 +52,7 @@ You'll need to name quite a few things in the steps ahead, so it's good to make 
 
 :clock10: Start just prior to when you need to begin working on the new resource and related code. You do not need to implement every resource in Sprint 0 if they are not needed right away. In fact, it can be easier to implement your resources in smaller chunks.
 
-1. [Provision](Provision-and-Configure-Cloud-Resources) your resource
+1. [Provision](Provision-Cloud-Resources) your resource
 
 1. Develop, configure, and deploy your resource:
 
@@ -60,7 +60,7 @@ You'll need to name quite a few things in the steps ahead, so it's good to make 
 
    - [Configure](Configure-Build-Pipeline) the repository's build pipeline.
 
-   - [Configure](Provision-and-Configure-Cloud-Resources#configure-a-cloud-resource) your resource.
+   - [Configure](Configure-Cloud-Resources) your resource.
 
    - [Configure](Configure-App-Registrations)  your App Registration(s).
      
