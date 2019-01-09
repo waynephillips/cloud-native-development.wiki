@@ -99,10 +99,10 @@ The initial pipeline is configured step by step below based on the [recommended 
 1. Point the script path to `SetReleaseVariables.ps1` in your build artifact.
 
 ##### Pre-Deploy
-1. In the `Pre-Deploy` phase, add a new Azure PowerShell task
-1. Select subscription DWZ-MS-Corp-01
-1. Select the script path by pointing to the `PreDeploy.ps1` script in your build artifact
-1. Specify the Azure PowerShell version by pointing to the release variable `AzureRmVersion`: `$(AzureRmVersion)`. This release variable should be present in `ReleaseVariables.all.json`.
+In the `Pre-Deploy` phase, add a new Azure PowerShell task. Set the following:
+    - Subscription: DWZ-MS-Corp-01
+    - Script path by pointing to the `PreDeploy.ps1` script in your build artifact
+    - Azure PowerShell version pointing to the release variable `AzureRmVersion`: `$(AzureRmVersion)`. This release variable should be already present in `ReleaseVariables.all.json`.
 
 ##### Update Azure AD App Registrations (private agent)
 
