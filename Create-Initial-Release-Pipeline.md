@@ -117,33 +117,19 @@ The following two sections provide a summary of the attributes that you need to 
 * **Environment Owner:** Lead developer or Architecture Specialist (AS) on the project  
 
 * **Pre-deployment conditions:** 
+  * Pre-deployment approvers: Developer team
+  * Deployment queue settings: Deploy latest and cancel others
 * **Post-deployment conditions:** 
-  * (optional) Enable post-deployment approvals, and set to: the current dev team, Architect Specialist, or Product Owner
-* **Tasks:** 
-  * *Should exist already after cloning from Dev*
-  * Adjust task config, for example resource names. 
-  * Add condition for master branch on Agent Phase:
-    
-     `and(succeeded(), eq(variables['Build.SourceBranch'], 'refs/heads/master'))`
-* **Variables:** Depends on the project. Make any necessary adjustments from cloned values. 
+  * Post-deployment approvers: Lead developer or Architecture Specialist (AS) on the project
  
 #### Production
 
-Go back to the Pipeline. Clone Test to create a new Environment. 
-
-* **Environment Name:** Production
-* **Environment Owner:** lead developer or architecture specialist on the project  
+* **Environment Name:** Test
+* **Environment Owner:** Lead developer or Architecture Specialist (AS) on the project  
 
 * **Pre-deployment conditions:** 
-  * If Test had a post-deployment approver, set to: After Environment - Test 
-  * Otherwise set this to: Manual only 
-  * Add Security: Allow either Alain Joseph or Eric Hutchinson to approve
-* **Post-deployment conditions:** none 
-* **Tasks:** 
-  * *Should exist already after cloning from Dev*
-  * Adjust task config, for example resource names. 
-  * Add condition for master branch on Agent Phase:
-    
-     `and(succeeded(), eq(variables['Build.SourceBranch'], 'refs/heads/master'))`
-* **Variables:** Depends on the project. Make any necessary adjustments from cloned values.
+  * Pre-deployment approvers: Developer team
+  * Deployment queue settings: Deploy latest and cancel others
+* **Post-deployment conditions:** 
+  * Post-deployment approvers: Lead developer or Architecture Specialist (AS) on the project
 	
