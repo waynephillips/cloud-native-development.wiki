@@ -141,29 +141,3 @@ This file makes it a bit easier to manage your App Registrations that the manife
                 }
             ]
   ```
-
-### Create VSTS Tasks
-
-These tasks require running as a Dow functional account that has been added as an Owner of the App Registartion and the Service Principal. The credentials will be pulled from a Key Vault for security reasons and to ensure it's controlled in a central location.
-
-Due to MFA requirements, these tasks must run on a Dow private VSTS agent.
-
-The private agent doesn't have the Azure AD module installed, and doesn't have the ability to install PowerShell modules, so we will bring it in via a VSTS build artifact instead.
-
-**Configuring VSTS release definition:**
-
-- Add the artifact from the build: Azure AD PowerShell Module
-- Create a VSTS release phase that runs on the WindowsDevOps agent
-- Add an Azure Key Vault task to the phase (note the values below will be changing soon)
-  - **Display Name:** Get AD Account
-  - **Azure Subscription:** DWZ-MS-Sandbox-Dev-Test
-  - **Key Vault:** KVDevOpsTesting01
-  - **Secrets filter:** AzureAdFunctionalAccountId,AzureAdFunctionalAccountPw
-- Add a PowerShell task to the phase:
-  - **Display Name:** Update App Registrations
-  - **Script Path:** Path to your artifact's `Set-AppRegistration.ps1` script
-  - **Arguments:** use the params and values:
-    - `-JsonFile` (path to your JSON file for this environment) 
-    - `-AzureADModulePath` (path to `AzureAD.psd1` from the Azure AD artifact) 
-    - `-FunctionalAccountId "$(AzureAdFunctionalAccountId)"` 
-    - `-FunctionalAccountPwd "$(AzureAdFunctionalAccountPw)"`
