@@ -99,7 +99,7 @@ In the `Provision` phase, add a new PowerShell task. Name it 'Import Release Var
 
 ##### Pre-Deploy
 1. In the `Pre-Deploy` phase, add a new PowerShell task. Name it 'Import Release Variables'. Point the script path to `SetReleaseVariables.ps1` in your build artifact.
-1. Add a second task of type Azure PowerShell. Apply the following settings:
+1. Add a second task of type Azure PowerShell. Name it `Run Pre-deploy Script`. Apply the following settings:
     - Subscription: DWZ-MS-Corp-01
     - Script path pointing to the `PreDeploy.ps1` script in your build artifact
     - Azure PowerShell version pointing to the release variable `AzureRmVersion`: `$(AzureRmVersion)`. This release variable should be already present in `ReleaseVariables.all.json`.
