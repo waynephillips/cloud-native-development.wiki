@@ -28,12 +28,26 @@ Whenever you update Required Permissions, after Azure DevOps updates your app re
 
 The `AppRegistrations.<environment>.json` file make it easier to manage your App Registrations than the manifest file used by Microsoft. The app registration files are eventually read by the `Set-AppRegistration.ps1` script in the release pipeline, as set up earlier in [Create Initial Release Pipeline](Create-Initial-Release-Pipeline).
 
+The file has the following basic schema:
+````json
+{
+    "TenantId": "c3e32f53-cb7f-4809-968d-1cc4ccc785fe",
+    "AppRegistrations": [
+        
+    ]
+}
+````
+**`TenantId`**
+- The Azure AD Tenant ID where the App Registrations should be defined, which normally shouldn't be changed.
+
+**`AppRegistrations`**
+- A collection of App Registrations entities. Each entity is similar to the App Registration manifest file, with a few differences to simply things. 
 
 #### App Registration Types
 
 Depending on your needs, you can choose between two basic types of app registrations: 
 - [Web/API](#webapi-app-registration)
-- [Native](#Native-App-Registration).
+- [Native](#Native-App-Registration)
 
 Please refer to the official Microsoft documentation for more details on the differences between the two types.
 
@@ -61,11 +75,7 @@ The JSON schema and values used for the two app registration types are fairly di
     ]
 }
 ```
-**`TenantId`**
-- The Azure AD Tenant ID where the App Registrations should be defined, which normally shouldn't be changed.
-
-**`AppRegistrations`**
-- A collection of App Registrations entities. Each entity is similar to the App Registration manifest file, with a few differences to simply things. Some notes:
+Some notes:
 
   **`ScriptReferenceName`** can be used by a script to reference an individual App Registration in the JSON file. It should be unique within the file, but consistent across environments. For example, you might have two app registrations, calling one `"web"` and the other `"api"`, each defined in Dev, Test, and Prod JSON files.
     - Many of the other fields are similar to what's defined in the Azure AD App manifest.
