@@ -41,7 +41,7 @@ The file has the following basic schema:
 - The Azure AD Tenant ID where the App Registrations should be defined, which normally shouldn't be changed.
 
 **`AppRegistrations`**
-- A collection of App Registrations entities. Each entity is similar to the App Registration manifest file, with a few differences to simply things. 
+- A collection of App Registrations entities. Each entity is similar to the App Registration manifest file, with a few differences to simplify things.
 
 #### App Registration Types
 
