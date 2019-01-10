@@ -28,6 +28,9 @@ Whenever you update Required Permissions, after Azure DevOps updates your app re
 
 The `AppRegistrations.<environment>.json` file make it easier to manage your App Registrations than the manifest file used by Microsoft. The app registration files are eventually read by the `Set-AppRegistration.ps1` script in the release pipeline, as set up earlier in [Create Initial Release Pipeline](Create-Initial-Release-Pipeline).
 
+
+#### App Registration Types
+
 Depending on your needs, you can choose between two basic types of app registrations: 
 - [Web/API](#webapi-app-registration)
 - [Native](#Native-App-Registration).
@@ -36,7 +39,7 @@ Please refer to the official Microsoft documentation for more details on the dif
 
 The JSON schema and values used for the two app registration types are fairly different. In the following two sections, we describe the different parts of the app registration JSON files and provide examples of how to configure your app registrations.
 
-#### Web/API App Registration
+##### Web/API App Registration
 
 ``` json
 {
@@ -161,7 +164,7 @@ The JSON schema and values used for the two app registration types are fairly di
             ]
   ```
 
-#### Native App Registration
+##### Native App Registration
 ````json
 {
     "TenantId": "c3e32f53-cb7f-4809-968d-1cc4ccc785fe",
