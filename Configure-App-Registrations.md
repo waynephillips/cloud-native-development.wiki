@@ -188,59 +188,21 @@ The basic schema of a Native app registration entity looks like the following:
  **`ScriptReferenceName`** Same as in [Web/API App Registration](#webapi-app-registration)
     - Many of the other fields are similar to what's defined in the Azure AD App manifest.
 
-  **`ApplicationId`** is the identifier used by the update script, so it needs to be added prior to running the script.
+  **`ApplicationId`** Same as in [Web/API App Registration](#webapi-app-registration)
 
-  **`DisplayName`** should (typically) be in the format:  
+  **`IdentifierUri`** null
 
-  ```
-  Dow <your app name>[ - <environment>]
-  ```
+  **`Homepage`** null
 
-  For instance, Dev: 
-    ```
-    Dow Really Cool App - Dev
-    ```
-  Test: 
-    ```
-    Dow Really Cool App - Test
-    ```
-  Production: 
-    ```
-    Dow Really Cool App
-    ```
+  **`LogoutUrl`** null
 
-  **`PublicClient`** **should not be changed** after the App Registration was created. If you need to switch this, it would be best to create a new App Registration.
+  **`PublicClient`** Same as in [Web/API App Registration](#webapi-app-registration)
+
+  **`PublicClient`** Same as in [Web/API App Registration](#webapi-app-registration)
   
-  **`ReplyUrls`** is an array of strings.
+  **`ReplyUrls`** empty array
 
-  **`RequiredPermissions`**
-
-  - `RequiredPermissions` contains the `DisplayName` of the API, as displayed in the Azure Portal. (Note that the Display Name could be modified by the author of the API, but is easier to read than using the GUIDs like the manifest does.)
-  - The `DelegatedPermissions` and `ApplicationPermissions` are the permission `Value`'s, which can be found by hovering over the permission in the Azure Portal.
-  - Example `RequiredPermissions` that provides permissions for authentication:
-
-  ``` json
-            "RequiredPermissions": [
-                {
-                    "DisplayName": "Microsoft Graph",
-                    "DelegatedPermissions": [
-                        "profile",
-                        "email",
-                        "openid",
-                        "Group.Read.All",
-                        "User.Read"
-                    ],
-                    "ApplicationPermissions": []
-                },
-                {
-                    "DisplayName": "Windows Azure Active Directory",
-                    "DelegatedPermissions": [
-                        "User.Read"
-                    ],
-                    "ApplicationPermissions": []
-                }
-            ]
-  ```
+  **`RequiredPermissions`** Same structure as in [Web/API App Registration](#webapi-app-registration). Delegated permissions can be used only.
 
   **`AppRoles`** are a "flattened" version of what's used in the manifest and do not require GUIDs. Instead the Value should be unique. 
   - GUIDs will be created automatically if the Value doesn't exist. 
