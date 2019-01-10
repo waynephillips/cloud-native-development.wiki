@@ -41,7 +41,7 @@ The JSON file has the following structure:
 - The Azure AD Tenant ID where the App Registrations should be defined, which normally shouldn't be changed.
 
 **`AppRegistrations`**
-- A collection (array) of App Registrations entities. As we will see shortly, each entity's schema is similar to the App Registration manifest file, with a few differences to simplify things.
+- A collection (array) of App Registrations entities. As we will see shortly, each entity type's schema is similar to the App Registration manifest file, with a few differences to simplify things.
 
 #### App Registration Types
 
