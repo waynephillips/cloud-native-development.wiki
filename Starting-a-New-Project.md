@@ -21,21 +21,30 @@ Each repository should contain the application code and enough details to define
 
 **Do you know the official name for your application?**
 
-You'll need to name quite a few things in the steps ahead, so it's good to make sure you know what name to use.
+You'll need to name quite a few things in the steps ahead, so it's good to make sure you know what name to use. 
+
+It will also be important to be able to describe your application briefly in a few short paragraphs, both in technical and non-technical terms, as you fill out various forms or discuss the application with others. If you have the description written ahead of time, that can help quite a bit. Be prepared to answer "who/what/where/when/why".
 
 ---
 
 ## Steps
 
-### 1. At the Start of Every Project
+### 1. Beginning of Every Project
 
 :information_source: This applies to any new project, whether it's a new app or an update to an existing app.
 
-:clock10: Start this as early as possible at the beginning of your project, ideally early in Sprint 0.
+:information_source: At the end of the project, the files and emails related to any Dow deliverables are required to be saved to the official Dow Market/Sell project file share, for auditing purposes. You can temporarily save them in SharePoint or Teams while you are working on them.
 
-1. [Create or Update the Application Portfolio Entry](#)
-1. [Initiate Security Risk Assessment process](Initiate-Risk-Assessment)
-1. [Initiate the Export Compliance Assessment](#)
+:clock10: Start this as early as possible at the beginning of your project, ideally early in Sprint 0. Some of these steps will depend on each other, so keep close tabs on them.
+
+1. Create or Update the [Application Portfolio Entry](Application-Portfolio)
+1. Begin the Security Risk Management process for your project by requesting the [Security Risk Profile](Security-Risk-Management#Risk-Profile) meeting.
+1. Complete the [Export Compliance Risk Assessment form](http://ischain.intranet.dow.com/Forms/EC/ec_risk_assessment.asp).
+1. Create the initial draft or update the **3.18 Logical Infrastructure Diagram**. 
+   - Complete prior to your Risk Profile meeting.
+1. Create the initial draft or update the **3.46 Detailed Environment Design** diagram. 
+   - Especially important to do early if you need to integrate with other on-premise or cloud systems that will require working with other Dow teams, especially when firewall requests or other approvals are involved. If that's the case and you need details from others outside your team, identify and engage those people early.
+1. Data privacy assessment (if required by the Risk Profile)
 
 ### 2. Any New Repository
 
