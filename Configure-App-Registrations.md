@@ -75,7 +75,7 @@ Basic schema of Web/API app registration entity:
     ]
 }
 ```
-Where
+Where:
 
   **`ScriptReferenceName`** can be used by a script to reference an individual App Registration in the JSON file. It should be unique within the file, but consistent across environments. For example, you might have two app registrations, calling one `"web"` and the other `"api"`, each defined in Dev, Test, and Prod JSON files.
     - Many of the other fields are similar to what's defined in the Azure AD App manifest.
