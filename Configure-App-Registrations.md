@@ -33,7 +33,7 @@ The JSON file has the following structure:
 {
     "TenantId": "c3e32f53-cb7f-4809-968d-1cc4ccc785fe",
     "AppRegistrations": [
-        // Add your app registration entities here
+
     ]
 }
 ````
@@ -56,9 +56,6 @@ The JSON fields used for the two app registration types are fairly different. In
 ##### Web/API App Registration
 Basic schema of a Web/API app registration entity:
 ``` json
-{
-    "TenantId": "c3e32f53-cb7f-4809-968d-1cc4ccc785fe",
-    "AppRegistrations": [
         {
             "ScriptReferenceName": "",
             "ApplicationId": "",
@@ -72,8 +69,6 @@ Basic schema of a Web/API app registration entity:
             "RequiredPermissions": [],
             "AppRoles": []
         }
-    ]
-}
 ```
 Where:
 
