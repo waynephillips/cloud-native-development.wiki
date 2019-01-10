@@ -5,7 +5,7 @@
 1. Visual Studio 2017
 * Download from MSDN subscription
 2. Visual Studio Code
-* * Download from MSDN subscription
+* Download from MSDN subscription
 3. Postman
 * https://www.getpostman.com/ 
 4. Oracle SQL developer
