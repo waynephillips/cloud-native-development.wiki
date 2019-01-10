@@ -32,7 +32,9 @@ Depending on your needs, you can choose between two basic types of app registrat
 - [Web/API](#webapi-app-registration)
 - [Native](#Native-App-Registration).
 
-Please refer to the official Microsoft documentation for more details on the differences between the two types. The JSON schema and values used for the two app registration types are fairly different. In the following two sections, we describe the different parts of the app registration JSON objects and provide examples of how to configure your app registrations.
+Please refer to the official Microsoft documentation for more details on the differences between the two types.
+
+The JSON schema and values used for the two app registration types are fairly different. In the following two sections, we describe the different parts of the app registration JSON objects and provide examples of how to configure your app registrations.
 
 #### Web/API App Registration
 
