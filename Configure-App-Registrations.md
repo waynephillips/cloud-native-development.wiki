@@ -28,7 +28,7 @@ Whenever you update Required Permissions, after Azure DevOps updates your app re
 
 The `AppRegistrations.<environment>.json` file make it easier to manage your App Registrations than the manifest file used by Microsoft. The app registration files are eventually read by the `Set-AppRegistration.ps1` script in the release pipeline, as set up earlier in [Create Initial Release Pipeline](Create-Initial-Release-Pipeline).
 
-The file has the following basic schema:
+The JSON file has the following structure:
 ````json
 {
     "TenantId": "c3e32f53-cb7f-4809-968d-1cc4ccc785fe",
@@ -41,7 +41,7 @@ The file has the following basic schema:
 - The Azure AD Tenant ID where the App Registrations should be defined, which normally shouldn't be changed.
 
 **`AppRegistrations`**
-- A collection of App Registrations entities. Each entity is similar to the App Registration manifest file, with a few differences to simplify things.
+- A collection (array) of App Registrations entities. As we will see shortly, each entity's schema is similar to the App Registration manifest file, with a few differences to simplify things.
 
 #### App Registration Types
 
@@ -54,7 +54,7 @@ Please refer to the official Microsoft documentation for more details on the dif
 The JSON fields used for the two app registration types are fairly different. In the following two sections, we discuss the different fields of the two JSON object types and provide examples as to how to configure your app registrations.
 
 ##### Web/API App Registration
-
+Basic schema of Web/API app registration entity:
 ``` json
 {
     "TenantId": "c3e32f53-cb7f-4809-968d-1cc4ccc785fe",
@@ -75,8 +75,7 @@ The JSON fields used for the two app registration types are fairly different. In
     ]
 }
 ```
-Some notes:
-
+Notes:
   **`ScriptReferenceName`** can be used by a script to reference an individual App Registration in the JSON file. It should be unique within the file, but consistent across environments. For example, you might have two app registrations, calling one `"web"` and the other `"api"`, each defined in Dev, Test, and Prod JSON files.
     - Many of the other fields are similar to what's defined in the Azure AD App manifest.
 
