@@ -24,7 +24,7 @@ After you are done with all modifications:
 #### Request Admin Consent
 Whenever you update Required Permissions, after Azure DevOps updates your app registration(s), you will need to request Admin Consent from Dow Security before the permissions will work.
 
-### App Registration JSON file
+### App Registration JSON File
 
 This file makes it a bit easier to manage your App Registrations that the manifest file used by Microsoft. The `Set-AppRegistration.ps1` script has been developed to read this file and update the App Registration(s).
 
