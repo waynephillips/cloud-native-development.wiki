@@ -184,5 +184,4 @@ Basic schema of a Native app registration entity:
             "ReplyUrls": [],
             "RequiredPermissions": []
         }
-}
 ````
