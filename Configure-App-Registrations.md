@@ -6,14 +6,13 @@ In the [Request Creation of App Registrations](Request-Creation-of-App-Registrat
 - You should have your app registration JSON files present in your repository. These files were automatically added to the repository [when it was created](Create-Repository-with-Build-Pipeline)
 - You should have set up your [initial release pipeline](Create-Initial-Release-Pipeline).
 
-### Steps
+### Configure/Update an App Registration
 
 Follow the steps below for each of your app registrations:
 1. Open the `AppRegistrations.<environment>.json` file for the targeted environment
 1. If you don't already have the app registration present in your JSON file: Depending on whether you need to configure a web/api or native app registration, add the appropriate app registration JSON object template from the [App Registration JSON file](#App-Registration-JSON-file) section to the JSON array `AppRegistrations`
 1. Provide the app registration with a meaningful `ScriptReferenceName`. Add your `ApplicationId` that you received after creating the app registration
 1. Configure any other details of the app registration object based on the information provided in the [App Registration JSON file](#App-Registration-JSON-file) section
-1. [Create VSTS Release phase/tasks to use these JSON files to make update the App Registration(s)](#create-vsts-tasks)
 
 Note: If you update Required Permissions, after VSTS updates your app registration, you will need to request Admin Consent from Dow Security before the permissions will work.
 
