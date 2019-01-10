@@ -54,7 +54,7 @@ Please refer to the official Microsoft documentation for more details on the dif
 The JSON fields used for the two app registration types are fairly different. In the following two sections, we discuss the different fields of the two JSON object types and provide examples as to how to configure your app registrations.
 
 ##### Web/API App Registration
-Basic schema of Web/API app registration entity:
+Basic schema of a Web/API app registration entity:
 ``` json
 {
     "TenantId": "c3e32f53-cb7f-4809-968d-1cc4ccc785fe",
@@ -175,10 +175,8 @@ Where:
   ```
 
 ##### Native App Registration
+Basic schema of a Native app registration entity:
 ````json
-{
-    "TenantId": "c3e32f53-cb7f-4809-968d-1cc4ccc785fe",
-    "AppRegistrations": [
         {
             "ScriptReferenceName": "native",
             "ApplicationId": "",
@@ -191,6 +189,5 @@ Where:
             "ReplyUrls": [],
             "RequiredPermissions": []
         }
-    ]
 }
 ````
