@@ -53,7 +53,7 @@ Please refer to the official Microsoft documentation for more details on the dif
 
 The JSON fields used for the two app registration types are fairly different. In the following two sections, we discuss the different fields of the two JSON object types and provide examples as to how to configure your app registrations.
 
-##### Web/API App Registration Entity
+##### Web/API App Registration
 The basic schema of a Web/API app registration entity looks like the following:
 ``` json
         {
@@ -169,11 +169,11 @@ Where:
             ]
   ```
 
-##### Native App Registration Entity
+##### Native App Registration
 The basic schema of a Native app registration entity looks like the following:
 ````json
         {
-            "ScriptReferenceName": "native",
+            "ScriptReferenceName": "",
             "ApplicationId": "",
             "DisplayName": "",
             "IdentifierUri": null,
@@ -185,7 +185,7 @@ The basic schema of a Native app registration entity looks like the following:
             "RequiredPermissions": []
         }
 ````
- **`ScriptReferenceName`** can be used by a script to reference an individual App Registration in the JSON file. It should be unique within the file, but consistent across environments. For example, you might have two app registrations, calling one `"web"` and the other `"api"`, each defined in Dev, Test, and Prod JSON files.
+ **`ScriptReferenceName`** Same as in []()
     - Many of the other fields are similar to what's defined in the Azure AD App manifest.
 
   **`ApplicationId`** is the identifier used by the update script, so it needs to be added prior to running the script.
