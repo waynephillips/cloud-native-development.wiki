@@ -32,6 +32,8 @@
 * [Bi-weekly Developer Meetings](https://github.com/Dow/development/wiki/Bi-Weekly-Developer-Meetings)
 * [Technical Resources](https://github.com/ChicagoDMC/development/wiki/Technical-Resources)
 * [Technical Training Resources](https://github.com/ChicagoDMC/development/wiki/Technical-Training-Resources)
+* **New Developer Guide**
+    * [Welcome to the DMC?](https://github.com/ChicagoDMC/development/wiki/New-Developer-Guide)
 
 # Reference Architecture
 * [Infrastructure](https://github.com/ChicagoDMC/development/wiki/Infrastructure)
