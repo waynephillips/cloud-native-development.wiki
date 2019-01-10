@@ -185,7 +185,7 @@ The basic schema of a Native app registration entity looks like the following:
             "RequiredPermissions": []
         }
 ````
- **`ScriptReferenceName`** Same as in []()
+ **`ScriptReferenceName`** Same as in [Web/API App Registration](#webapi-app-registration)
     - Many of the other fields are similar to what's defined in the Azure AD App manifest.
 
   **`ApplicationId`** is the identifier used by the update script, so it needs to be added prior to running the script.
