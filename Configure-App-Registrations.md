@@ -19,7 +19,7 @@ Follow the steps below for each of your app registrations:
 After you are done with all modifications:
 1. Push your changes and create a pull request (PR)
 1. Merge changes to master
-1. If the [initial release pipeline](Create-Initial-Release-Pipeline) has been set up in the correct way, the updates will eventually deploy to Dev automatically (Continuous Deployment). Depending on which environment you made the changes for, you might want to get the changes through the whole release pipeline (Dev -> Test -> Prod).
+1. If the [initial release pipeline](Create-Initial-Release-Pipeline) has been set up in the correct way, the updates will eventually deploy to Dev automatically by means of Continuous Deployment. Depending on which environment you made the changes for, you might want to get the updates through the whole release pipeline (Dev -> Test -> Prod).
 
 #### Request Admin Consent
 Whenever you update Required Permissions, after Azure DevOps updates your app registration, you will need to request Admin Consent from Dow Security before the permissions will work.
