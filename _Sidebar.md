@@ -35,7 +35,7 @@
 * **New Developer Guide**
     * [Welcome to the DMC!](https://github.com/ChicagoDMC/development/wiki/NDG---Home)
     * [Developer Toolkit Essentials](https://github.com/ChicagoDMC/development/wiki/NDG---Developer-Toolkit-Essentials)
-    * [Developer Toolkit Essentials](https://github.com/ChicagoDMC/development/wiki/NDG---Setting-up-Access)
+    * [Setting up Access](https://github.com/ChicagoDMC/development/wiki/NDG---Setting-up-Access)
 
 
 # Reference Architecture
