@@ -162,3 +162,11 @@ The JSON schema and values used for the two app registration types are fairly di
   ```
 
 #### Native App Registration
+````json
+{
+    "TenantId": "c3e32f53-cb7f-4809-968d-1cc4ccc785fe",
+    "AppRegistrations": [
+        
+    ]
+}
+````
