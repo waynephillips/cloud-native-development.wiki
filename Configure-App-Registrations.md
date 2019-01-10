@@ -190,7 +190,7 @@ Where:
             "AllowImplicitFlow": false,
             "ReplyUrls": [],
             "RequiredPermissions": []
-    }
+        }
     ]
 }
 ````
