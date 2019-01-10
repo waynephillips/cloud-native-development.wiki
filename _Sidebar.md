@@ -34,6 +34,8 @@
 * [Technical Training Resources](https://github.com/ChicagoDMC/development/wiki/Technical-Training-Resources)
 * **New Developer Guide**
     * [Welcome to the DMC!](https://github.com/ChicagoDMC/development/wiki/NDG---Home)
+    * [Developer Toolkit Essentials](https://github.com/ChicagoDMC/development/wiki/NDG---Developer-Toolkit-Essentials)
+
 
 # Reference Architecture
 * [Infrastructure](https://github.com/ChicagoDMC/development/wiki/Infrastructure)
