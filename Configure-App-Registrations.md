@@ -28,6 +28,8 @@ Whenever you update Required Permissions, after Azure DevOps updates your app re
 
 This file makes it a bit easier to manage your App Registrations that the manifest file used by Microsoft. The `Set-AppRegistration.ps1` script has been developed to read this file and update the App Registration(s).
 
+#### Web/API App Registration
+
 ``` json
 {
     "TenantId": "c3e32f53-cb7f-4809-968d-1cc4ccc785fe",
@@ -150,3 +152,5 @@ This file makes it a bit easier to manage your App Registrations that the manife
                 }
             ]
   ```
+
+#### Native App Registration
