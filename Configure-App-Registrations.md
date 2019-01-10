@@ -9,7 +9,7 @@ In the [Request Creation of App Registrations](Request-Creation-of-App-Registrat
 ### Steps
 
 Follow the steps below for each of your app registrations:
-1. Open the `AppRegistrations.<environment>.json' file for the targeted environment
+1. Open the `AppRegistrations.<environment>.json` file for the targeted environment
 1. If you don't already have the app registration present in the JSON file: Depending on whether you need to configure a web/api or native app registration, add the appropriate app registration JSON object template from the [App Registration JSON file](#App-Registration-JSON-file) section to the JSON array `AppRegistrations`
 1. GAdd your ApplicationId(s) to the JSON file
 1. dd the other details for your App Registration(s)
