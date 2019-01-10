@@ -53,7 +53,7 @@ Please refer to the official Microsoft documentation for more details on the dif
 
 The JSON fields used for the two app registration types are fairly different. In the following two sections, we discuss the different fields of the two JSON object types and provide examples as to how to configure your app registrations.
 
-##### Web/API App Registration
+##### Web/API App Registration Entity
 Basic schema of a Web/API app registration entity:
 ``` json
         {
@@ -169,7 +169,7 @@ Where:
             ]
   ```
 
-##### Native App Registration
+##### Native App Registration Entity
 Basic schema of a Native app registration entity:
 ````json
         {
