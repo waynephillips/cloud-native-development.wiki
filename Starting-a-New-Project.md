@@ -5,10 +5,10 @@ Whether you are building a new application or starting work on the next version 
 
 ## Prerequisites
 
-* Do you know what platform/infrastructure resources you'll need?
-* Have you performed the Architecture Canvas and Technical Design reviews?
-* Will you be developing any reusable components?
-* Do you know the official name for your application?
+* [Do you know what platform/infrastructure resources you'll need?](#do-you-know-what-platforminfrastructure-resources-youll-need)
+* [Have you performed the Architecture Canvas and Technical Design reviews?](#have-you-performed-the-architecture-canvas-and-technical-design-reviews)
+* [Will you be developing any reusable components?](#will-you-be-developing-any-reusable-components)
+* [Do you know the official name for your application?](#do-you-know-the-official-name-for-your-application)
 
 
 ## Steps
