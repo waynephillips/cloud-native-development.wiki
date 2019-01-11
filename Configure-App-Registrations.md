@@ -204,42 +204,4 @@ The basic schema of a Native app registration entity looks like the following:
 
   **`RequiredPermissions`** Same structure as in [Web/API App Registration](#webapi-app-registration). Delegated permissions can be used only.
 
-  **`AppRoles`** are a "flattened" version of what's used in the manifest and do not require GUIDs. Instead the Value should be unique. 
-  - GUIDs will be created automatically if the Value doesn't exist. 
-  - Just like in the normal manifest, AppRoles are used for User Role Assignment and to define Application Permissions.
-  - Note: You can only add AppRoles using this script. You cannot delete them.
-
-  Example of User roles:
-  ```json
-            "AppRoles": [
-                {
-                    "AllowedMemberTypes": "User",
-                    "Value": "Users",
-                    "DisplayName": "Users",
-                    "Description": "Normal users of this application"
-                },
-                {
-                    "AllowedMemberTypes": "User",
-                    "Value": "Admins",
-                    "DisplayName": "Administrators",
-                    "Description": "Administrators of this application"
-                },
-                {
-                    "AllowedMemberTypes": "User",
-                    "Value": "Partners",
-                    "DisplayName": "Partners",
-                    "Description": "External B2B users of this application"
-                }
-            ]
-  ```
-  Example of Application Permissions:
-  ``` json
-            "AppRoles": [
-                {
-                    "AllowedMemberTypes": "Application",
-                    "Value":       "PDF.Convert",
-                    "DisplayName": "Convert to PDF",
-                    "Description": "Allow an application to convert a supported file to PDF format."
-                }
-            ]
-  ```
+  **`AppRoles`** ???
