@@ -71,7 +71,7 @@ It will also be important to be able to describe your application briefly in a f
 
    - [Configure](Configure-Cloud-Resources) your resource.
 
-   - [Configure](Configure-App-Registrations)  your App Registration(s).
+   - [Configure](Configure-App-Registrations)  your App Registration(s). (optional)
      
      :warning: Take into account the timing and coordination required for this due Dow's Admin Consent process for Required Permissions!
 
