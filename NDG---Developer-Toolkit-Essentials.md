@@ -10,11 +10,11 @@
 * https://www.getpostman.com/ 
 4. Oracle SQL developer
 * https://www.oracle.com/database/technologies/appdev/sql-developer.html 
-4. SQL Server Management Studio
+5. SQL Server Management Studio
 * https://www.microsoft.com/en-us/sql-server/sql-server-downloads
-5. Node.js
+6. Node.js
 * https://nodejs.org/en/ 
-6. NPM (package manager)
+7. NPM (package manager)
 * Create a free account and download at https://www.npmjs.com/ 
-7. Git - Code Repo
+8. Git - Code Repo
 * Create a Git account using your Dow email address at https://github.com/
