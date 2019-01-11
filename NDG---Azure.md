@@ -1,7 +1,7 @@
 # Azure Capabilities
 
 * All of our projects are hosted in Azure.  As a developer or architect specialist it is important to understand all of the different services Azure provides and how we use them on a daily basis.
-* Here is a pluralsight video describing the big picture of Azure: https://rogerdudler.github.io/git-guide/
+* Here is a pluralsight video describing the big picture of Azure: https://app.pluralsight.com/library/courses/microsoft-azure-big-picture/table-of-contents
 * Here is some documentation on the services we use the most:
 1. Blob Storage: https://docs.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction
 2. Azure Function: https://docs.microsoft.com/en-us/azure/azure-functions/
