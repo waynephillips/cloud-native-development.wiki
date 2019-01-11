@@ -31,20 +31,20 @@ It will also be important to be able to describe your application briefly in a f
 
 ### 1. Beginning of Every Project
 
-:information_source: This applies to any new project, whether it's a new app or an update to an existing app.
+:clock10: Start these tasks roughly in the order below as early as possible at the beginning of your project, ideally early in Sprint 0. 
 
-:information_source: At the end of the project, the files and emails related to any Dow deliverables are required to be saved to the official Dow Market/Sell project file share, for auditing purposes. You can temporarily save them in SharePoint or Teams while you are working on them.
+Complete these tasks for any new project, whether it's a new app or an update to an existing app. Every step is required unless indicated otherwise. You will want to complete the tasks roughly in the order below, because some tasks depend on others.
 
-:clock10: Start this as early as possible at the beginning of your project, ideally early in Sprint 0. Some of these steps will depend on each other, so keep close tabs on them.
+1. Create the [Application Portfolio Entry](Application-Portfolio) or update it with any changes
+1. [Request the Security Risk Profile meeting](Security-Risk-Management#Risk-Profile)
+1. Complete the [Export Compliance Risk Assessment form](http://ischain.intranet.dow.com/Forms/EC/ec_risk_assessment.asp)
+1. Create the initial drafts of your infrastructure diagrams
+   - Complete the **3.18 Logical Infrastructure Diagram** draft prior to your Risk Profile meeting in case it helps for clarification.
+   - The **3.46 Detailed Environment Design** diagram will be important to start ASAP if you need to work with other Dow teams (especially network/firewall) to integrate with other on-premise or cloud systems.
+1. Attend the Risk Profile meeting
+1. Begin and submit the inital draft of the **Data Privacy Assessment**, if required by the Risk Profile
 
-1. Create or Update the [Application Portfolio Entry](Application-Portfolio)
-1. Begin the Security Risk Management process for your project by requesting the [Security Risk Profile](Security-Risk-Management#Risk-Profile) meeting.
-1. Complete the [Export Compliance Risk Assessment form](http://ischain.intranet.dow.com/Forms/EC/ec_risk_assessment.asp).
-1. Create the initial draft or update the **3.18 Logical Infrastructure Diagram**. 
-   - Complete prior to your Risk Profile meeting.
-1. Create the initial draft or update the **3.46 Detailed Environment Design** diagram. 
-   - Especially important to do early if you need to integrate with other on-premise or cloud systems that will require working with other Dow teams, especially when firewall requests or other approvals are involved. If that's the case and you need details from others outside your team, identify and engage those people early.
-1. Data privacy assessment (if required by the Risk Profile)
+:information_source: At the end of the project, for audting purposes, you will need to save the files and emails related to any Dow deliverables to the official Dow Market/Sell project file share. Your team should use SharePoint or Microsoft Teams while you are working on them.
 
 ### 2. Any New Repository
 
@@ -66,7 +66,6 @@ It will also be important to be able to describe your application briefly in a f
 1. Develop, configure, and deploy your resource:
 
    - Develop your code, starting with something basic.
-
    - [Configure](Configure-Build-Pipeline) the repository's build pipeline.
 
    - [Configure](Configure-Cloud-Resources) your resource.
