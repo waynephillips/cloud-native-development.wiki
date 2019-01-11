@@ -5,3 +5,6 @@
 * GitHub flow: https://guides.github.com/introduction/flow/
 * Git Handbook: https://guides.github.com/introduction/git-handbook/
 * Git Getting Started Guide: https://rogerdudler.github.io/git-guide/
+* Main take-aways:
+1. Feature branches built from mast should be kept to a minimum size
+2. Checkmarx scans our code and will fail a build if any issues are found.
