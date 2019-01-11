@@ -203,4 +203,5 @@ The basic schema of a Native app registration entity looks like the following:
   **`ReplyUrls`** empty array
 
   **`RequiredPermissions`** Same as in [Web/API App Registration](#webapi-app-registration). Note that Application Permissions cannot be used with Native app type.
+  
   **`AppRoles`** N/A
