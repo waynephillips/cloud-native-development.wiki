@@ -38,6 +38,8 @@
     * [Setting up Access](https://github.com/ChicagoDMC/development/wiki/NDG---Setting-up-Access)
     * [Front End Frameworks](https://github.com/ChicagoDMC/development/wiki/NDG---Front-End-Frameworks)
     * [Back-End](https://github.com/ChicagoDMC/development/wiki/NDG---Back-End)
+    * [Github 101](https://github.com/ChicagoDMC/development/wiki/NDG---Github-101)
+    * [Azure](https://github.com/ChicagoDMC/development/wiki/NDG---Azure)
 
 # Reference Architecture
 * [Infrastructure](https://github.com/ChicagoDMC/development/wiki/Infrastructure)
