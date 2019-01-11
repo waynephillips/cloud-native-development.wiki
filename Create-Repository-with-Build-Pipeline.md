@@ -7,6 +7,8 @@ In the steps below, a project repository and an associated build pipeline is cre
 ## Steps
 
 1. In Azure DevOps, queue the build [Create GitHub Repo](https://dev.azure.com/dow-vsts/Market%20Sell/_build?definitionId=541). Set `RepoName` in the queue build dialog using the following naming convention: `Dow.<desired-repo-name>`. This step creates a new repository for you.
+
+**Note:** _The above described naming convention must be followed as otherwise GitHub will not be able to receive status checks from the associated Azure DevOps build pipeline._
 1. Create a new build pipeline in Azure DevOps following the steps in [Create Build Pipeline](create-build-pipeline).
 
 ---
