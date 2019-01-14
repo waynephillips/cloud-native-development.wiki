@@ -9,7 +9,8 @@
 ## Additional Information
 
 ### Supported Services
-* [Supported Services](https://github.com/Dow/devops/blob/master/README.md#resource-library)
+* [Supported Cloud Resources](https://github.com/Dow/devops/blob/master/README.md#resource-library)
+* [Supported Automation Services](https://github.com/Dow/devops/blob/master/README.md#script-library)
 
 ### Roadmap
 * [DevOps Roadmap](https://github.com/ChicagoDMC/devops/wiki/roadmap)
