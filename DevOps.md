@@ -1,13 +1,15 @@
 ## Overview
 
 * [DevOps Overview](https://github.com/Dow/development/blob/master/docs/devops/overview.md)
-* [Supported Services](https://github.com/Dow/devops/blob/master/README.md#resource-library)
 
 ## Getting Started
 
 * [Starting a **New Project**](Starting-a-new-project)
 
 ## Additional Information
+
+### Supported Services
+* [Supported Services](https://github.com/Dow/devops/blob/master/README.md#resource-library)
 
 ### Roadmap
 * [DevOps Roadmap](https://github.com/ChicagoDMC/devops/wiki/roadmap)
