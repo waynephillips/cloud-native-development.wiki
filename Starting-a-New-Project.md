@@ -79,7 +79,7 @@ Other tasks that could be moved to resource specific sections?
 
 ### Do you know what platform/infrastructure resources you'll need? 
 
-You should have a good idea about which Azure resources and development tools you're planning to use in your project, especially the ones needed in the first few sprints. If you are planning to use something that has not been included in our DMC DevOps enabled services or approved architecture, this should be raised as a risk to your project during the architecture and technical design reviews. It could affect delivery timelines since we may not be able to implement them as quickly, and may require additional security reviews.
+You should have a good idea about which Azure resources and development tools you're planning to use in your project, especially the ones needed in the first few sprints. If you are planning to use something that has not been included in our [DevOps enabled services](https://github.com/Dow/devops/blob/master/README.md#resource-library) or approved architecture, this should be raised as a risk to your project during the architecture and technical design reviews. It could affect delivery timelines since we may not be able to implement them as quickly, and may require additional security reviews.
 
 ### Have you performed the Architecture Canvas and Technical Design reviews? 
 
