@@ -21,7 +21,7 @@ Please check the following template details in the resource's documentation befo
 - Template type: Azure ARM file (JSON) or Azure Powershell
 - Required and optional parameters.
 
-Resource documentations can be found in the `dow/devops` repository within the `resources` folder.
+Resource documentations can be found in the `dow/devops` repository within the `resources` folder. A list of the supported services can be found [here](https://github.com/Dow/devops/blob/master/README.md#resource-library).
 
 ### Add Release Variables
 Add any necessary template variables to the appropriate release variable JSON file in your repository. The release variable JSON files can be found under `deploy\ReleaseVariables\Json`. For more information about the repository structure and the files included, refer to [Create Repository with Build Pipeline](Create-Repository-with-Build-Pipeline).
