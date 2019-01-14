@@ -1,3 +1,5 @@
+_**NOTE:** This page needs to be merged with and moved to the [README.md in the devops repo](https://github.com/Dow/devops/blob/master/resources/azure-ad-application/README.md)._
+
 ## Overview
 In the [Request Creation of App Registrations](Request-Creation-of-App-Registrations) step, you created at least one app registration. Your app registrations still need to be configured though. In the following, we walk through the necessary steps to update app registrations using DevOps automation.
 
