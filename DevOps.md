@@ -15,4 +15,3 @@
 * [Release Notes](https://github.com/ChicagoDMC/devops/wiki/release-notes)
 * [Roadmap](https://github.com/ChicagoDMC/devops/wiki/roadmap)
 * [Issues](https://github.com/ChicagoDMC/devops/issues) - Submit requests or report process-related issues
-* [Process Documentation](https://github.com/ChicagoDMC/development/wiki/DevOps) (located in the development wiki's DevOps section)
