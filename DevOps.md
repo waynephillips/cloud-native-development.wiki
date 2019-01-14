@@ -9,7 +9,10 @@
 
 ## Additional Information
 
+### Roadmap
 * [DevOps Roadmap](https://github.com/ChicagoDMC/devops/wiki/roadmap)
 * [Release Notes](https://github.com/ChicagoDMC/devops/wiki/release-notes)
+
+### Issues
 * [List of Issues](https://github.com/ChicagoDMC/devops/issues)
 * [**Submit Issues** or **Request Features**](https://github.com/Dow/devops/issues/new)
