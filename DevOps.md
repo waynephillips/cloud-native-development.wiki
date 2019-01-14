@@ -9,7 +9,6 @@
 
 ## More information
 
-* [**Track progress** of our DevOps capabilities](https://github.com/Dow/devops/wiki/release-notes)
 * [**Submit issues** or **request features**](https://github.com/Dow/devops/issues/new)
 * [Release Notes](https://github.com/ChicagoDMC/devops/wiki/release-notes)
 * [DevOps Roadmap](https://github.com/ChicagoDMC/devops/wiki/roadmap)
