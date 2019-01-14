@@ -4,13 +4,11 @@
   * [Code and Style Analysis](https://github.com/ChicagoDMC/development/wiki/Code-and-Style-Analysis)
   * [Test Driven Development (TDD)](https://github.com/ChicagoDMC/development/wiki/Test-Driven-Development-(TTD))
 # Getting Started Guide
-* [DevOps](https://github.com/Dow/development/wiki/DevOps)
-  * **Introduction**
-    * [DevOps Overview](https://github.com/Dow/development/blob/master/docs/devops/overview.md)
-    * [DevOps Working Agreement](https://workspaces.bsnconnect.com/:p:/s/DigitalMarketPlaceCenter/EUnlzIMdZWFLnDtzBZ8of1sBSB4qV0LZKUBY9mnDy20-Xg)
-  * **Getting Started**
-    * [Starting a New Project](https://github.com/Dow/development/wiki/Starting-a-New-Project)
-    * [IaC Script and Release Pipeline Structure](https://github.com/Dow/development/wiki/IaC-Script-and-Release-Pipeline-Structure)
+* [DevOps Overview](https://github.com/Dow/development/blob/master/docs/devops/overview.md)
+* [IaC Script & Release Pipeline Structure](https://github.com/Dow/development/wiki/IaC-Script-and-Release-Pipeline-Structure)
+* [Supported Cloud Resources](https://github.com/Dow/devops/blob/master/README.md#resource-library)
+* [Supported Automation Services](https://github.com/Dow/devops/blob/master/README.md#script-library)
+* [Starting a New Project](https://github.com/Dow/development/wiki/Starting-a-New-Project)
 * [Developer Handbook](https://github.com/ChicagoDMC/development/wiki/Developer-Handbook)
   * **SAP**
     * [Install SAPGUI](https://github.com/ChicagoDMC/development/wiki/SAPGUI-Install,-Upgrade,-Update-or-Repair-Guide)
