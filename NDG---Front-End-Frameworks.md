@@ -3,7 +3,7 @@ We have built an in-house re-usable Angular template (https://github.com/Dow/gen
 * If you are new to Angular, take the time to read through the getting started guide, fundamentals, and techniques on their main site: https://angular.io/guide/quickstart
 * Using your favorite code editor, familiarize yourself with the basic project structure by opening some of their tutorial projects.
 * If you are more of a visual learner, watch some of the basic level Pluralsight videos and quiz yourself to record your progress: https://www.pluralsight.com/paths/angular-js
-* Every MSDN subscription has a 3 month trial of Pluralsight
+* Every MSDN subscription has a 6 month trial of Pluralsight
 * Here are some courses that are recommended to start with
 1. https://app.pluralsight.com/library/courses/angular-fundamentals/table-of-contents
 2. https://app.pluralsight.com/library/courses/angular-2-getting-started-update/table-of-contents
