@@ -1,7 +1,7 @@
 ## Introduction
 
 * [DevOps Overview](https://github.com/Dow/development/blob/master/docs/devops/overview.md)
-* [Supported Services**](https://github.com/Dow/devops/blob/master/README.md#resource-library)
+* [Supported Services](https://github.com/Dow/devops/blob/master/README.md#resource-library)
 
 ## Getting Started
 
