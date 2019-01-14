@@ -9,7 +9,7 @@
 
 ## More Information
 
-* [Issues Overview](https://github.com/ChicagoDMC/devops/issues)
-* [**Submit issues** or **request features**](https://github.com/Dow/devops/issues/new)
-* [Release Notes](https://github.com/ChicagoDMC/devops/wiki/release-notes)
 * [DevOps Roadmap](https://github.com/ChicagoDMC/devops/wiki/roadmap)
+* [Release Notes](https://github.com/ChicagoDMC/devops/wiki/release-notes)
+* [List of Issues](https://github.com/ChicagoDMC/devops/issues)
+* [**Submit Issues** or **Request Features**](https://github.com/Dow/devops/issues/new)
