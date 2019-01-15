@@ -43,8 +43,8 @@ Desktop platform/game engine for building AR/VR experiences
 SDK for creating image-target, model-target, or marker-less AR experiences. Primarily used within Unity3D.
 
 ## Mac/Apple/iOS
-[How to install a dow certificate on a mac](https://github.com/Dow/development/tree/master/docs/mac/InstallCertOnMac.docx)
-[Codesigning for iOS Apps](https://github.com/Dow/development/wiki/Codesigning-iOS-Apps)
+* [How to install a dow certificate on a mac](https://github.com/Dow/development/tree/master/docs/mac/InstallCertOnMac.docx)
+* [Codesigning for iOS Apps](https://github.com/Dow/development/wiki/Codesigning-iOS-Apps)
 
 ## Other
 [Git tips and tricks](https://github.com/ChicagoDMC/development/wiki/Git-Tips-and-Tricks)
