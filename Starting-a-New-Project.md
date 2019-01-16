@@ -53,7 +53,7 @@ If your repository has been created as noted above, with a build and release pip
 1. [Configure the repository's build pipeline](Configure-Build-Pipeline)
 1. [Configure the cloud resource](Configure-Cloud-Resources)
 1. [Configure any App Registration(s)](Configure-App-Registrations). (optional)<br>
-1. Open a Pull Request, review, and merge. Once merged to `master`, Azure DevOps can provision your infrastructure, configure your resources, and deploy code.
+1. Open a Pull Request, request review, approve, and merge. Once merged to `master`, the Azure DevOps pipeline can provision your infrastructure, configure your resources, and deploy code.
 1. [Request Admin Consent](App-Registrations#Request-Admin-Consent) for any new [App Registration](App-Registrations) permissions after deployment. <br>
    _This typically takes a day to complete, because it's not automated._
 1. Develop your code and :repeat: repeat any steps above as needed...
