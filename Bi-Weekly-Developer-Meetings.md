@@ -11,7 +11,11 @@ The first 5-10 minutes of each of these meetings will be dedicated to discussing
 
 ## Upcoming Sessions
 
-2019 - TBD
+### 1-29-2019
+| Presenter | Topic| 
+|-----------|------|
+| Jared| Gittin' Gud with Git |
+
 
 ## Previous Sessions
 
