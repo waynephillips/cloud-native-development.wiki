@@ -37,7 +37,6 @@ If your project will require any new GitHub repositories, the steps below are th
 
 **Begin in Sprint 0** or as soon as you know that you need a new repository. However make sure that you've reviewed the [prerequisites](#Prerequisites) first to avoid "expensive" rework.
 
-1. [Request the Creation of App Registration(s)](Request-Creation-of-App-Registrations) (optional)
 1. [Request Azure Resource Groups](Request-Azure-Resource-Groups)
 1. [Create Repository with Build Pipeline](Create-Repository-with-Build-Pipeline)
 1. [Create Initial Release Pipeline](Create-Initial-Release-Pipeline)
@@ -53,10 +52,6 @@ If your repository has been created as noted above, with a build and release pip
 1. [Configure your project's build steps](Configure-Build-Pipeline) in the build pipeline to generate an artifact
 1. Add release task(s) to deploy your new artifact
 1. [Configure the cloud resource](Configure-Cloud-Resources)
-1. [Configure any App Registration(s)](Configure-App-Registrations). (optional)<br>
-1. Open a Pull Request, request review, approve, and merge. Once merged to `master`, the Azure DevOps pipeline can provision your infrastructure, configure your resources, and deploy code.
-1. [Request Admin Consent](App-Registrations#Request-Admin-Consent) for any new [App Registration](App-Registrations) permissions after deployment. <br>
-   _This typically takes a day to complete, because it's not automated._
 1. Develop your code and :repeat: repeat any steps above as needed...
 
 ---
