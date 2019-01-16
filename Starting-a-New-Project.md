@@ -35,7 +35,7 @@ These are required if triggered by the Risk Profile:
 
 ### 2. Create any new GitHub repositories
 
-If your project will require any new GitHub repositories, the steps below are an efficient way to create your GitHub repo and initial build and release pipelines in Azure DevOps.
+If your project will require any new GitHub repositories, the steps below are the best way to create your GitHub repo and initial build and release pipelines in Azure DevOps.
 
 **Begin in Sprint 0** or as soon as you know that you need a new repository. However make sure that you've reviewed the [prerequisites](#Prerequisites) first to avoid "expensive" rework.
 
@@ -46,22 +46,19 @@ If your project will require any new GitHub repositories, the steps below are an
 
 ### 3. Implement your cloud resources
 
-:information_source: **Prerequisite:** Your repository should already be created as noted above, with at least a barebones build & release pipeline.
+:information_source: **Prerequisite:** Your repository should already be created as noted above, with at least a bare-bones build & release pipeline.
 
-
-
-**Start these steps as needed**, just prior to when you need to begin working on the new cloud resource and the related code. You do not need to implement every resource in Sprint 0 if they are not needed right away. In fact, it can be easier to implement your resources in smaller chunks.
+**Start these steps as needed**, just prior to when you need to begin working on the new cloud resource and the related code. You do not need to implement resources in Sprint 0 that are not needed right away. In fact, it can be easier to implement your resources in smaller chunks.
 
 1. [Provision](Provision-Cloud-Resources) your resource
 
 1. Develop, configure, and deploy your resource:
-   - Develop your code, starting with something basic.
-   - [Configure](Configure-Build-Pipeline) the repository's build pipeline.
-   - [Configure](Configure-Cloud-Resources) your resource.
-   - [Configure](Configure-App-Registrations)  your App Registration(s). (optional)<br>
+   - Develop your code, starting with something basic
+   - [Configure the repository's build pipeline](Configure-Build-Pipeline)
+   - [Configure your resource](Configure-Cloud-Resources)
+   - [Configure your App Registration(s)](Configure-App-Registrations). (optional)<br>
      :warning: Take into account the timing and coordination required for this due Dow's Admin Consent process for Required Permissions!
-   - Open a Pull Request, review, and merge.
-   - Use Azure DevOps to provision your infrastructure, configure your resources, and deploy code. This will happen from `master` branch.
+   - Open a Pull Request, review, and merge. Once merged to `master`, Azure DevOps can provision your infrastructure, configure your resources, and deploy code.
    - Request Admin Consent for any new App Registration permissions (as needed, in each environment). _Note that this usually takes at least overnight to complete._
    
    :repeat: Repeat the steps above as needed...
