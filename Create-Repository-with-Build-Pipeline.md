@@ -17,7 +17,7 @@ In the steps below, a project repository and an associated build pipeline is cre
 
 ### Why not just create my code repository through GitHub?
 
-The automated repository creation [does a lot for you](https://github.com/Dow/devops/blob/master/script-library/azure-devops-scripts/create-github-repo/initial/README.md), so you don't have to. Automating this saves time while ensuring:
+The automated repository creation [does a lot for you](https://github.com/Dow/devops/blob/master/script-library/azure-devops-scripts/create-github-repo/README.md), so you don't have to. Automating this saves time while ensuring:
 
 * We're being consistent between projects.
 * We're following Dow's standards right from the start, including:
