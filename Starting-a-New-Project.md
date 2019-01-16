@@ -22,9 +22,7 @@ Every project will need to address the items below. Many of these also apply to 
 - Create or update the [Application Portfolio](Application-Portfolio) entry
 - Begin the [Security Risk Management](Security-Risk-Management) process by [requesting the Risk Profile meeting](Security-Risk-Management#Risk-Profile)
 - Submit the [Export Compliance Risk Assessment](http://ischain.intranet.dow.com/Forms/EC/ec_risk_assessment.asp) form
-- Infrastructure & Environment diagrams
-  - Complete a draft of your **3.18 Logical Infrastructure Diagram** prior to your Risk Profile meeting in case it helps for clarification.
-  - Be prepared with your **3.46 Detailed Environment Design** diagram if you need to work with other Dow teams (especially network/firewall) to integrate with other on-premise or cloud systems.
+- A **3.46 Detailed Environment Design** diagram may be required if you need to work with other Dow teams (especially network/firewall) to integrate with other on-premise or cloud systems.
 
 These are required if triggered by the Risk Profile:
 
@@ -50,9 +48,8 @@ If your repository has been created as noted above, with a build and release pip
 
 **Start these steps as needed**, just prior to when you need to begin working on the new cloud resource and the related code. You do not need to implement resources in Sprint 0 that are not needed right away. In fact, it can be easier to implement your resources in smaller chunks.
 
-1. [Provision your resource](Provision-Cloud-Resources)
-1. Develop, configure, and deploy your resource:
-1. Develop your code, starting with something basic
+1. [Setup provisioning for your resource](Provision-Cloud-Resources)
+1. Create a bare minimum project that can be built, with very minimal coding
 1. [Configure the repository's build pipeline](Configure-Build-Pipeline)
 1. [Configure your resource](Configure-Cloud-Resources)
 1. [Configure your App Registration(s)](Configure-App-Registrations). (optional)<br>
