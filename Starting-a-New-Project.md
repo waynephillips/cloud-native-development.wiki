@@ -46,22 +46,23 @@ If your project will require any new GitHub repositories, the steps below are th
 
 ### 3. Implement your cloud resources
 
-:information_source: **Prerequisite:** Your repository should already be created as noted above, with at least a bare-bones build & release pipeline.
+If your repository has been created as noted above, with a build and release pipeline, you can begin provisioning and configuring any [DevOps-enabled resources](https://github.com/Dow/devops#resource-library) and deploy your code.
 
 **Start these steps as needed**, just prior to when you need to begin working on the new cloud resource and the related code. You do not need to implement resources in Sprint 0 that are not needed right away. In fact, it can be easier to implement your resources in smaller chunks.
 
-1. [Provision](Provision-Cloud-Resources) your resource
-
+1. [Provision your resource](Provision-Cloud-Resources)
 1. Develop, configure, and deploy your resource:
-   - Develop your code, starting with something basic
-   - [Configure the repository's build pipeline](Configure-Build-Pipeline)
-   - [Configure your resource](Configure-Cloud-Resources)
-   - [Configure your App Registration(s)](Configure-App-Registrations). (optional)<br>
-     :warning: Take into account the timing and coordination required for this due Dow's Admin Consent process for Required Permissions!
-   - Open a Pull Request, review, and merge. Once merged to `master`, Azure DevOps can provision your infrastructure, configure your resources, and deploy code.
-   - Request Admin Consent for any new App Registration permissions (as needed, in each environment). _Note that this usually takes at least overnight to complete._
+1. Develop your code, starting with something basic
+1. [Configure the repository's build pipeline](Configure-Build-Pipeline)
+1. [Configure your resource](Configure-Cloud-Resources)
+1. [Configure your App Registration(s)](Configure-App-Registrations). (optional)<br>
+   :warning: Take into account the timing and coordination required for this due Dow's Admin Consent process for Required Permissions!
+1. Open a Pull Request, review, and merge. Once merged to `master`, Azure DevOps can provision your infrastructure, configure your resources, and deploy code.
+1. Request Admin Consent for any new App Registration permissions (as needed, in each environment). <br>
+   _Note that this usually takes at least overnight to complete._
    
-   :repeat: Repeat the steps above as needed...
+:repeat: Repeat the steps above as needed...
+
 ---
 
 Other tasks that could be moved to resource specific sections?
