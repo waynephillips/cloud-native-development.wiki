@@ -20,7 +20,7 @@ Note: You cannot use ***.intranet.dow.com** because that domain is not published
 
 ## 2. Update App Service configuration
 
-_**Note:** You cannot continue with the steps below until after the DNS CNAME was created successfuly through the Service Now request above._
+_**Note:** You cannot continue with the steps below until after the DNS CNAME was created successfully through the Service Now request above._
 
 DevOps provisioning parameter
 
