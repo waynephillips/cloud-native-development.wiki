@@ -39,7 +39,7 @@ The following sections provide more details on the different components.
 ### App Registrations
 The `AppRegistrations` directory includes JSON files for Dev, Test, Prod by default. The files are used to configure and provide details about the app registrations associated with the project. These files serve as entry points for app registration updates. When scaffolding the IaC file structure, these files do not include any particular app registrations.
 
-Here you can find more information about how to create and configure app registrations: [App-Registrations](App-Registrations).
+In [App-Registrations](App-Registrations) find more information about how to create and configure app registrations.
 
 ### Dependencies
 The `Dependencies` directory is empty after scaffolding. It is a folder where any IaC-related dependencies should be stored. For example, you might want to store the Entity Framework global shared library file (ef.dll) for automated SQL database migrations at this location.
