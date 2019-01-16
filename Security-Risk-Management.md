@@ -7,11 +7,12 @@
 
 ## Risk Profile
 
-- Request the Risk Profile meeting by filling out the [Information Security Risk Profile Request form](http://manage-info.intranet.dow.com/Forms/IT/RiskProf/F_IT_RiskProf.asp). (Use IE) 
-    - Add your team's Security Solution Specialist as an attendee so the assessment team knows it’s a DMC project. 
-    - In the Project Name field, include the PRJ project name _and append the App's Name_ for clarity. Our PRJ projects are reused which causes confusion.
-- You may want to have an early draft of the Logical Infrastructure Diagram or Logical Systems Diagram so the assessor can more easily understand what your solution is doing.  
-- After you have attended the meeting and the Risk Profile results are received back via email, save the email in the project folder for auditing purposes.
+1. Request the Risk Profile meeting by filling out the [Information Security Risk Profile Request form](http://manage-info.intranet.dow.com/Forms/IT/RiskProf/F_IT_RiskProf.asp). (Use IE to prepopulate some fields)
+   - Ensure your descriptions explain who/what/where/when/how. This will save time in the risk profile meeting.
+   - In the Project Name field, include the PRJ project name _and append the App's Name_ for clarity. Our PRJ projects are reused which causes confusion.
+   - The risk management team should have been given our DMC project numbers each year, to ensure that any related Risk Profile requests are funneled into the "digital center" risk management process, rather than the standard Dow process. 
+   - The risk profile assessor may want to see any infrastructure or system diagrams to help them understand what your solution is doing.  
+2. After you have attended the meeting and the Risk Profile results are received back via email, save the email in the project folder for auditing purposes.
 
 ## Risk Assessment
 
