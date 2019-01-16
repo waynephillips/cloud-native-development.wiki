@@ -12,7 +12,6 @@ If you have any requirements for authentication or just communication between se
 The following rules of thumb apply here:
 - Each environment should have its dedicated app registration (Dev, Test, Prod, etc.)
 - Shareable services should have their dedicated app registrations
-- Any project-specific scenarios, such as a second-tier service or Azure Function needs to have dedicated authentication rules, application roles, etc.
 
 ### How do I get started?
 
