@@ -51,8 +51,8 @@ If your repository has been created as noted above, with a build and release pip
 These are some important tasks to become familiar with, while you implement a new resource:
 
 - [How to manage App Registrations](App-Registrations)
-- [How to **provision** a cloud resource](Provision-Cloud-Resources)
-- [How to **configure** a cloud resource](Configure-Cloud-Resources)
+- [How to **provision** a cloud resource](Provision-and-Configure-Cloud-Resources)
+- [How to **configure** a cloud resource](Provision-and-Configure-Cloud-Resources)
 - [How to configure the project's **build** steps](Configure-Build-Pipeline) in the build pipeline to generate an artifact
 
 ---
