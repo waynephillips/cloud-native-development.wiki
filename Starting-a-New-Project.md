@@ -51,14 +51,12 @@ If your repository has been created as noted above, with a build and release pip
 1. [Setup provisioning for your resource](Provision-Cloud-Resources)
 1. Create a bare minimum project that can be built, with very minimal coding
 1. [Configure the repository's build pipeline](Configure-Build-Pipeline)
-1. [Configure your resource](Configure-Cloud-Resources)
-1. [Configure your App Registration(s)](Configure-App-Registrations). (optional)<br>
-   :warning: Take into account the timing and coordination required for this due Dow's Admin Consent process for Required Permissions!
+1. [Configure the cloud resource](Configure-Cloud-Resources)
+1. [Configure any App Registration(s)](Configure-App-Registrations). (optional)<br>
 1. Open a Pull Request, review, and merge. Once merged to `master`, Azure DevOps can provision your infrastructure, configure your resources, and deploy code.
-1. Request Admin Consent for any new App Registration permissions (as needed, in each environment). <br>
-   _Note that this usually takes at least overnight to complete._
-   
-:repeat: Repeat the steps above as needed...
+1. [Request Admin Consent](App-Registrations#Request-Admin-Consent) for any new [App Registration](App-Registrations) permissions after deployment. <br>
+   _This typically takes a day to complete, because it's not automated._
+1. Develop your code and :repeat: repeat any steps above as needed...
 
 ---
 
