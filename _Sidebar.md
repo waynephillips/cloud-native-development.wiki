@@ -9,6 +9,14 @@
 * [Supported Cloud Resources](https://github.com/Dow/devops/blob/master/README.md#resource-library)
 * [Supported Automation Services](https://github.com/Dow/devops/blob/master/README.md#script-library)
 * [Starting a New Project](https://github.com/Dow/development/wiki/Starting-a-New-Project)
+* **New Developer Guide**
+    * [Welcome to the DMC!](https://github.com/ChicagoDMC/development/wiki/NDG---Home)
+    * [Developer Toolkit Essentials](https://github.com/ChicagoDMC/development/wiki/NDG---Developer-Toolkit-Essentials)
+    * [Setting up Access](https://github.com/ChicagoDMC/development/wiki/NDG---Setting-up-Access)
+    * [Front End Frameworks](https://github.com/ChicagoDMC/development/wiki/NDG---Front-End-Frameworks)
+    * [Back-End](https://github.com/ChicagoDMC/development/wiki/NDG---Back-End)
+    * [Github 101](https://github.com/ChicagoDMC/development/wiki/NDG---Github-101)
+    * [Azure](https://github.com/ChicagoDMC/development/wiki/NDG---Azure)
 * [Developer Handbook](https://github.com/ChicagoDMC/development/wiki/Developer-Handbook)
   * **SAP**
     * [Install SAPGUI](https://github.com/ChicagoDMC/development/wiki/SAPGUI-Install,-Upgrade,-Update-or-Repair-Guide)
@@ -30,14 +38,7 @@
 * [Bi-weekly Developer Meetings](https://github.com/Dow/development/wiki/Bi-Weekly-Developer-Meetings)
 * [Technical Resources](https://github.com/ChicagoDMC/development/wiki/Technical-Resources)
 * [Technical Training Resources](https://github.com/ChicagoDMC/development/wiki/Technical-Training-Resources)
-* **New Developer Guide**
-    * [Welcome to the DMC!](https://github.com/ChicagoDMC/development/wiki/NDG---Home)
-    * [Developer Toolkit Essentials](https://github.com/ChicagoDMC/development/wiki/NDG---Developer-Toolkit-Essentials)
-    * [Setting up Access](https://github.com/ChicagoDMC/development/wiki/NDG---Setting-up-Access)
-    * [Front End Frameworks](https://github.com/ChicagoDMC/development/wiki/NDG---Front-End-Frameworks)
-    * [Back-End](https://github.com/ChicagoDMC/development/wiki/NDG---Back-End)
-    * [Github 101](https://github.com/ChicagoDMC/development/wiki/NDG---Github-101)
-    * [Azure](https://github.com/ChicagoDMC/development/wiki/NDG---Azure)
+
 
 # Reference Architecture
 * [Infrastructure](https://github.com/ChicagoDMC/development/wiki/Infrastructure)
