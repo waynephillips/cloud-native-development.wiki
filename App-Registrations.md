@@ -14,19 +14,4 @@ The following rules of thumb apply here:
 - Shareable services should have their dedicated app registrations
 - Any project-specific scenarios, such as a second-tier service or Azure Function needs to have dedicated authentication rules, application roles, etc.
 
----
-
-## Steps
-
-1. [Request the Creation of App Registration(s)](https://github.com/Dow/devops/blob/master/resources/azure-ad-application/README.md#Creating-an-App-Registration)
-1. Configure any App Registration(s) - [This page](Configure-App-Registrations) and [this readme](https://github.com/Dow/devops/blob/master/resources/azure-ad-application/README.md) need to be merged
-1. Open a Pull Request, request review, approve, and merge. Once merged to `master`, the Azure DevOps pipeline will configure your App Registration.
-1. [Request Admin Consent](App-Registrations#Request-Admin-Consent) for any new App Registration permissions after deployment.
-
-
-### Request Admin Consent
-
-- Fill out the Service Now request: [Modify Azure AD Authentication for Registered Application](https://dow.service-now.com/nav_to.do?uri=%2Fcom.glideapp.servicecatalog_cat_item_view.do%3Fv%3D1%26sysparm_id%3D484060464f4e0f804c4432718110c73a%26sysparm_link_parent%3Dd2234448d7700200936043d60e6103ef%26sysparm_catalog%3Daeb63a4a4fd45200c93959dd0210c735%26sysparm_catalog_view%3Dcatalog_business_service_catalog).
-- In the ticket, explain that the permissions were already added to the app registration, and that you just need an Admin to provide consent by granting permissions.
-
-_The ticket will typically take at least a day to complete, since it's not automated._
+For more details, see the [README](https://github.com/Dow/devops/blob/master/resources/azure-ad-application/README.md), which should be merged with [this wiki page](Configure-App-Registrations).
