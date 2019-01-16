@@ -50,7 +50,7 @@ If your repository has been created as noted above, with a build and release pip
 
 1. [Setup provisioning for your resource](Provision-Cloud-Resources)
 1. Create a bare minimum project that can be built, with very minimal coding
-1. [Configure the repository's build pipeline](Configure-Build-Pipeline)
+1. [Configure your project's build steps](Configure-Build-Pipeline) in the build pipeline
 1. [Configure the cloud resource](Configure-Cloud-Resources)
 1. [Configure any App Registration(s)](Configure-App-Registrations). (optional)<br>
 1. Open a Pull Request, request review, approve, and merge. Once merged to `master`, the Azure DevOps pipeline can provision your infrastructure, configure your resources, and deploy code.
