@@ -4,7 +4,7 @@ In production you will likely want to use a custom domain name for user facing a
 
 Note: You cannot use ***.intranet.dow.com** because that domain is not published externally, so Azure App Services won't allow you to use it.
 
-## Request subdomain
+## 1. Request subdomain
 
 1. Go to the Service Now Service Portal: https://dow.service-now.com/sp
 1. In the search box, find **IP & DNS Requests**
@@ -18,7 +18,9 @@ Note: You cannot use ***.intranet.dow.com** because that domain is not published
     Please create an INTERNAL and EXTERNAL dns CNAME to point _your-subdomain_.dow.com at _your-app-service-name_.azurewebsites.net.
 1. Add to cart, proceed to checkout, checkout
 
-## Update App Service configuration
+## 2. Update App Service configuration
+
+_**Note:** You cannot continue with the steps below until after the DNS CNAME was created successfuly through the Service Now request above._
 
 DevOps provisioning parameter
 
@@ -26,6 +28,6 @@ DevOps provisioning parameter
 
 Follow Microsoft documentation to manually add a custom domain name
 
-## SSL certificate
+## 3. Add SSL certificate
 
 Manual process
