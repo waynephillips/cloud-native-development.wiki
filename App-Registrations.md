@@ -18,19 +18,11 @@ The following rules of thumb apply here:
 
 ## Steps
 
-1. [Request the Creation of App Registration(s)](#Request-Creation-of-App-Registrations)
-1. [Configure any App Registration(s)](#Configure-App-Registrations).
+1. [Request the Creation of App Registration(s)](https://github.com/Dow/devops/blob/master/resources/azure-ad-application/README.md#Creating-an-App-Registration)
+1. Configure any App Registration(s) - [This page](Configure-App-Registrations) and [this readme](https://github.com/Dow/devops/blob/master/resources/azure-ad-application/README.md) need to be merged
 1. Open a Pull Request, request review, approve, and merge. Once merged to `master`, the Azure DevOps pipeline will configure your App Registration.
 1. [Request Admin Consent](App-Registrations#Request-Admin-Consent) for any new App Registration permissions after deployment.
 
-
-### Request Creation of App Registrations
-
-See the [README](https://github.com/Dow/devops/blob/master/resources/azure-ad-application/README.md) for more details.
-
-### Configure App Registrations
-
-See [here](Configure-App-Registrations) and [here](https://github.com/Dow/devops/blob/master/resources/azure-ad-application/README.md). (These pages need to be merged)
 
 ### Request Admin Consent
 
