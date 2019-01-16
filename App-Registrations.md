@@ -16,11 +16,11 @@ The following rules of thumb apply here:
 
 ---
 
-## Process
+## Steps
 
 1. [Request the Creation of App Registration(s)](#Request-Creation-of-App-Registrations)
-1. [Configure any App Registration(s)](#Configure-App-Registrations).<br>
-1. Open a Pull Request, request review, approve, and merge. Once merged to `master`, the Azure DevOps pipeline can provision your infrastructure, configure your resources, and deploy code.
+1. [Configure any App Registration(s)](#Configure-App-Registrations).
+1. Open a Pull Request, request review, approve, and merge. Once merged to `master`, the Azure DevOps pipeline will configure your App Registration.
 1. [Request Admin Consent](App-Registrations#Request-Admin-Consent) for any new App Registration permissions after deployment.
 
 
