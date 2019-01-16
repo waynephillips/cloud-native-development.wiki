@@ -47,12 +47,11 @@ If your repository has been created as noted above, with a build and release pip
 
 **Start these steps as needed**, just prior to when you need to begin working on the new cloud resource and the related code. You do not need to implement resources in Sprint 0 that are not needed right away. In fact, it can be easier to implement your resources in smaller chunks.
 
-1. [Setup provisioning for your resource](Provision-Cloud-Resources)
-1. Create a bare minimum project that can be built, with very minimal coding
-1. [Configure your project's build steps](Configure-Build-Pipeline) in the build pipeline to generate an artifact
-1. Add release task(s) to deploy your new artifact
-1. [Configure the cloud resource](Configure-Cloud-Resources)
-1. Develop your code and :repeat: repeat any steps above as needed...
+These are some important tasks to become familiar with, while you implement a new resource:
+
+- [How to provision the resource](Provision-Cloud-Resources)
+- [How to configure the cloud resource](Configure-Cloud-Resources)
+- [How to configure the project's build steps](Configure-Build-Pipeline) in the build pipeline to generate an artifact
 
 ---
 
