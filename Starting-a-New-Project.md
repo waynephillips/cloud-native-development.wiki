@@ -46,11 +46,11 @@ If your project will require any new GitHub repositories, the steps below are th
 
 If your repository has been created as noted above, with a build and release pipeline, you can begin provisioning and configuring any [DevOps-enabled resources](https://github.com/Dow/devops#resource-library) and deploy your code.
 
-**Start the following steps as needed to implement new cloud services:**
+**Start the following steps as needed** to implement new cloud services:
 - [Manage App Registrations](App-Registrations) (optional)
 - [**Provision** a cloud resource](Provision-and-Configure-Cloud-Resources)
 - [**Configure** a cloud resource](Provision-and-Configure-Cloud-Resources#Configure-a-Cloud-Resource)
-- [Configure the project's **build** steps](Configure-Build-Pipeline) in the build pipeline to generate an artifact
+- [Configure the project's **build** steps](Configure-Build-Pipeline) in the build pipeline to generate an artifact.
 
 **Note**: _You do not necessarily need to implement resources in Sprint 0 that are not needed right away. In fact, it can be easier to implement your resources in smaller chunks._
 
