@@ -46,7 +46,7 @@ If your project will require any new GitHub repositories, the steps below are th
 
 If your repository has been created as noted above, with a build and release pipeline, you can begin provisioning and configuring any [DevOps-enabled resources](https://github.com/Dow/devops#resource-library) and deploy your code.
 
-**Start these steps as needed**, just prior to when you need to begin working on the new cloud resource and the related code. You do not need to implement resources in Sprint 0 that are not needed right away. In fact, it can be easier to implement your resources in smaller chunks.
+**Start these steps as needed**, just prior to when you need to begin working on the new cloud resource and the related code. You do not necessarily need to implement resources in Sprint 0 that are not needed right away. In fact, it can be easier to implement your resources in smaller chunks.
 
 These are some important tasks to become familiar with, while you implement a new resource:
 
