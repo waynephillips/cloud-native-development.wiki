@@ -15,11 +15,13 @@ Whether you are building a new application or starting work on the next version 
 
 ### 1. Start the required Dow project deliverables & tasks
 
-Dow has requirements/deliverables that need to be addressed in every project. Be sure to start the tasks related to the topics below as early as possible in Sprint 0.
+Every project will need to address the items below. Many of these also apply to POC's and pilots.
 
-- [Application Portfolio](Application-Portfolio) entry
-- [Security Risk Management](Security-Risk-Management) starting with [requesting the Risk Profile meeting](Security-Risk-Management#Risk-Profile)
-- [Export Compliance Risk Assessment](http://ischain.intranet.dow.com/Forms/EC/ec_risk_assessment.asp)
+**Begin in Sprint 0** since some of these processes will last several sprints. It will be important to start them as early as possible to avoid project delays.
+
+- Create or update the [Application Portfolio](Application-Portfolio) entry
+- Begin the [Security Risk Management](Security-Risk-Management) process by [requesting the Risk Profile meeting](Security-Risk-Management#Risk-Profile)
+- Submit the [Export Compliance Risk Assessment](http://ischain.intranet.dow.com/Forms/EC/ec_risk_assessment.asp) form
 - Infrastructure & Environment diagrams
   - Complete a draft of your **3.18 Logical Infrastructure Diagram** prior to your Risk Profile meeting in case it helps for clarification.
   - Be prepared with your **3.46 Detailed Environment Design** diagram if you need to work with other Dow teams (especially network/firewall) to integrate with other on-premise or cloud systems.
@@ -29,11 +31,13 @@ These are required if triggered by the Risk Profile:
 - Data Privacy Assessment
 - Security Risk Assessment & Validation
 
-:information_source: At the end of the project, for audting purposes, you will need to save the files and emails related to any Dow deliverables to the official Dow Market/Sell project file share. Your team should use SharePoint or Microsoft Teams while you are working on them.
+:information_source: At the end of the project, for auditing purposes, you will need to save the files and emails related to any Dow deliverables to the official Dow Market Sell project file share. In the meantime, your team should agree on the location to store the files while you are gathering or authoring them. It may make sense to store some documentation in your GitHub repository, while others such as sensitive security documents or approval emails should not be stored in GitHub.
 
 ### 2. Create any new GitHub repositories
 
-:clock10: Perform these steps prior to any development related to your new repo. In most cases this will be part of Sprint 0 activities.
+If your project will require any new GitHub repositories, the steps below are an efficient way to create your GitHub repo and initial build and release pipelines in Azure DevOps.
+
+**Begin in Sprint 0** or as soon as you know that you need a new repository. However make sure that you've reviewed the [prerequisites](#Prerequisites) first to avoid "expensive" rework.
 
 1. [Request the Creation of App Registration(s)](Request-Creation-of-App-Registrations) (optional)
 1. [Request Azure Resource Groups](Request-Azure-Resource-Groups)
@@ -44,28 +48,23 @@ These are required if triggered by the Risk Profile:
 
 :information_source: **Prerequisite:** Your repository should already be created as noted above, with at least a barebones build & release pipeline.
 
-:clock10: Start just prior to when you need to begin working on the new resource and related code. You do not need to implement every resource in Sprint 0 if they are not needed right away. In fact, it can be easier to implement your resources in smaller chunks.
+
+
+**Start these steps as needed**, just prior to when you need to begin working on the new cloud resource and the related code. You do not need to implement every resource in Sprint 0 if they are not needed right away. In fact, it can be easier to implement your resources in smaller chunks.
 
 1. [Provision](Provision-Cloud-Resources) your resource
 
 1. Develop, configure, and deploy your resource:
-
    - Develop your code, starting with something basic.
    - [Configure](Configure-Build-Pipeline) the repository's build pipeline.
-
    - [Configure](Configure-Cloud-Resources) your resource.
-
-   - [Configure](Configure-App-Registrations)  your App Registration(s). (optional)
-     
+   - [Configure](Configure-App-Registrations)  your App Registration(s). (optional)<br>
      :warning: Take into account the timing and coordination required for this due Dow's Admin Consent process for Required Permissions!
-
    - Open a Pull Request, review, and merge.
-
    - Use Azure DevOps to provision your infrastructure, configure your resources, and deploy code. This will happen from `master` branch.
-
    - Request Admin Consent for any new App Registration permissions (as needed, in each environment). _Note that this usually takes at least overnight to complete._
-
-   :repeat: Repeat the steps above...
+   
+   :repeat: Repeat the steps above as needed...
 ---
 
 Other tasks that could be moved to resource specific sections?
