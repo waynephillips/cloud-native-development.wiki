@@ -14,6 +14,6 @@ The following rules of thumb apply here:
 - Shareable services should have their dedicated app registrations
 - Any project-specific scenarios, such as a second-tier service or Azure Function needs to have dedicated authentication rules, application roles, etc.
 
----
+### How do I get started?
 
-For more details, see the [README](https://github.com/Dow/devops/blob/master/resources/azure-ad-application/README.md), which should be merged with [this wiki page](Configure-App-Registrations).
+See the [Azure AD Application automation](https://github.com/Dow/devops/blob/master/resources/azure-ad-application/README.md) documentation.
