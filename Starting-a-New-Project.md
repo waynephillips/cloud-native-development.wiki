@@ -61,13 +61,6 @@ If your repository has been created as noted above, with a build and release pip
 
 ---
 
-Other tasks that could be moved to resource specific sections?
-
-- [Request Access for Automated Database Deployments](Request-Access-for-Automated-Database-Deployments) (optional)
-- [Request Adding User Groups to App Registrations](Request-Adding-User-Groups-to-App-Registrations) - _should be an implementation detail for App Registrations_
-
----
-
 ## Q&A
 
 ### Do you know what platform/infrastructure resources you'll need? 
