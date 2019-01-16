@@ -5,8 +5,6 @@ The first 5-10 minutes of each of these meetings will be dedicated to discussing
 |-----------|------|
 |Eric & Haitam|Go over api management|
 |Nick       |Go over Graph API|
-|Kody & Damaso| VS Live Share |
-|Team Goose Island (rip)| Shared PDF Service|
 |Jared| HTTP/2 :fire:|
 |Damaso|Extended Storage for AppInsights + Power BI|
 |Haitam | How  to automate build and distribution of Ionic native app part 1 (android). Please review these documents before attending if you can : [VSTS to App Center ](https://docs.microsoft.com/en-us/appcenter/distribution/vsts-deploy), [How to use App center Apis ](https://intercom.help/appcenter/api/how-to-use-app-centers-api), [App Center Api help page ](https://intercom.help/appcenter/api)| 
@@ -16,6 +14,15 @@ The first 5-10 minutes of each of these meetings will be dedicated to discussing
 2019 - TBD
 
 ## Previous Sessions
+
+### 1-15-2019
+| Presenter | Topic| 
+|-----------|------|
+| Haitam | Github Actions |
+| Tammy | [Auth basics & documentation]() | 
+
+### 2018
+-----------------------------------------------------------------
 
 ### 10-12-2018
 | Presenter | Topic| 
