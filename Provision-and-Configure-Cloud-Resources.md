@@ -1,3 +1,7 @@
+:warning: **In preview:** Please contact the Platform team for feedback and/or any inconsistencies
+
+----
+
 ## Overview
 
 By now, you should understand the [concept of DevOps](https://github.com/Dow/development/blob/master/docs/devops/overview.md#devops) we are using in the Digital Marketplace Center.
