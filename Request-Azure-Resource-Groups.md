@@ -1,3 +1,7 @@
+:warning: **In preview:** Please contact the Platform team for feedback and/or any inconsistencies
+
+----
+
 In Azure, every cloud resource needs to be placed in a resource group. A resource group is a logical container of different cloud resources that belong together.
 
 A project typically has multiple environments and therefore multiple resource groups. You should request a dedicated resource group for each environment.
