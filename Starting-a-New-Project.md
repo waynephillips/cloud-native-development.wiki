@@ -1,4 +1,4 @@
-:warning: **In preview**
+:warning: **In preview:** Please contact the Platform team if you see any inconsistencies or just want to provide feedback
 
 ## Overview
 
