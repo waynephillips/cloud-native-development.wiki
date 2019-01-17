@@ -1,3 +1,7 @@
+:warning: **In preview:** Please contact the Platform team for feedback and/or any inconsistencies
+
+----
+
 ## Overview
 
 At Dow, Azure AD is typically used for authentication purposes. Azure AD is a comprehensive identity and access management solution (SaaS) allowing 
