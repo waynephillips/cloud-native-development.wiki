@@ -1,3 +1,7 @@
+:warning: **In preview:** Please contact the Platform team for feedback and/or any inconsistencies
+
+----
+
 ## Overview
 
 The following steps describe how to customize your build pipeline using the YAML build definition file.
