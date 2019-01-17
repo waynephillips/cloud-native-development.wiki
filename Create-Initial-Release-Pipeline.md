@@ -1,3 +1,7 @@
+:warning: **In preview:** Please contact the Platform team for feedback and/or any inconsistencies
+
+----
+
 ## Overview
 
 This page provides a guide as to how to create and configure an initial release pipeline.
