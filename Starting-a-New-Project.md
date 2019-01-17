@@ -1,4 +1,4 @@
-:warning: In Preview
+:warning: In preview
 
 ## Overview
 
