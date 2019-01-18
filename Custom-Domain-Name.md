@@ -22,11 +22,12 @@ Note: You cannot use ***.intranet.dow.com** because that domain is not published
 
 _**Note:** You cannot continue with the steps below until after the DNS CNAME was created successfully through the Service Now request above._
 
-DevOps provisioning parameter
+The custom domain should be setup through the Release pipeline.
 
--or-
+- Add the custom domain name to the `-appServiceCustomDomain` parameter
+- Run the Release to deploy to the desired environment, with `ProvisionInfrastructure` set to `True`
 
-Follow Microsoft documentation to manually add a custom domain name
+_A Platform team member can also edit the Custom Domain manually through the Portal, but it's not recommended unless the Release pipeline is also adjusted as noted above._
 
 ## 3. Add SSL certificate
 
