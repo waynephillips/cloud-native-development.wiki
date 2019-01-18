@@ -8,7 +8,7 @@ Whether you are building a new application or starting work on the next version 
 
 ## Prerequisites
 
-* [Do have an official name for your application?](#do-you-have-an-official-name-for-your-application)
+* [Do you have an official name for your application?](#do-you-have-an-official-name-for-your-application)
 * [Do you have a good description for your application?](#do-you-have-a-good-description-for-your-application)
 * [Have you performed the Architecture Canvas and Technical Design reviews?](#have-you-performed-the-architecture-canvas-and-technical-design-reviews)
 * [Do you know what platform/infrastructure resources you'll need?](#do-you-know-what-platforminfrastructure-resources-youll-need)
