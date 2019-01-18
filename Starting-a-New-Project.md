@@ -7,7 +7,7 @@
 Whether you are building a new application or starting work on the next version of an existing application, the steps below can help guide your team.
 
 ## Prerequisites
-* You should have a good understanding of the project delivery and DevOps concepts described in the [DevOps Overview](https://github.com/Dow/development/blob/master/docs/devops/overview.md)
+* You should have a good understanding of the [project delivery and DevOps processes](https://github.com/Dow/development/blob/master/docs/devops/overview.md)
 * [Do you have an official name for your application?](#do-you-have-an-official-name-for-your-application)
 * [Do you have a good description for your application?](#do-you-have-a-good-description-for-your-application)
 * [Have you performed the Architecture Canvas and Technical Design reviews?](#have-you-performed-the-architecture-canvas-and-technical-design-reviews)
