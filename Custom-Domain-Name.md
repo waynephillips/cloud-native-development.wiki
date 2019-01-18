@@ -31,4 +31,12 @@ _A Platform team member can also edit the Custom Domain manually through the Por
 
 ## 3. Add SSL certificate
 
-Manual process
+_You will need the ***.dow.com** wildcard certificate and the associated password prior to performing these steps._
+
+You will use the Azure Portal to add the SSL certificate.
+
+1. Open the Portal and browse to the App Service
+1. Under the **SSL Settings** blade:
+   1. Add Private Certificate, uploading the cert and specifying the password.
+   1. Add an SSL Binding for the new cert and the custom domain hostname. SSL Type can typically be `SNI SSL` to support 
+   1. Ensure that **HTTPS Only** is On.modern browsers and operating systems. Otherwise we will need a custom IP address.
