@@ -19,7 +19,7 @@ In the steps below, a project repository and an associated build pipeline is cre
 
 ---
 
-## FAQ
+## Q&A
 
 ### What if my repository was already created in GitHub?
 
