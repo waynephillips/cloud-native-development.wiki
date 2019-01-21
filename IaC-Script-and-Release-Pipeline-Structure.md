@@ -25,7 +25,11 @@ repo
     |       PreDeploy.ps1
     |       Predeploy_SetApplicationKey.ps1
     └───PostDeploy
-    |       PostDeploy.ps1
+    |   └───<post-deploy-step-01>
+    |   |       <post-deploy-step-01>.ps1
+    |   └───<post-deploy-step-02>
+    |   |       <post-deploy-step-02>.ps1
+    |   └───PostDeploy.ps1
     └───ReleaseVariables
     |   └───Json
     |           ReleaseVariables.all.json
