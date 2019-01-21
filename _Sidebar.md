@@ -3,6 +3,7 @@
   * [Once and Only Once](https://github.com/ChicagoDMC/development/wiki/Once-and-Only-Once)
   * [Code and Style Analysis](https://github.com/ChicagoDMC/development/wiki/Code-and-Style-Analysis)
   * [Test Driven Development (TDD)](https://github.com/ChicagoDMC/development/wiki/Test-Driven-Development-(TTD))
+  * [Design Templates](https://github.com/Dow/CloudNativeArchitecture/wiki/Architecture-Templates)
 # Getting Started Guide
 * [DevOps Overview](https://github.com/Dow/development/blob/master/docs/devops/overview.md)
 * [IaC Script & Release Pipeline Structure](https://github.com/Dow/development/wiki/IaC-Script-and-Release-Pipeline-Structure)
