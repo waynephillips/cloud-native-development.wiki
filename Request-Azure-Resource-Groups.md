@@ -2,9 +2,13 @@
 
 ----
 
+## Overview
+
 In Azure, every cloud resource needs to be placed in a resource group. A resource group is a logical container of different cloud resources that belong together.
 
 A project typically has multiple environments and therefore multiple resource groups. You should request a dedicated resource group for each environment.
+
+## Steps
 
 In order to create a resource group, contact your Security Solutions Specialist and provide the following information:
 1. Desired name of the resource group according to Dow naming conventions: `RG-<app-name>-<environment-type>-<resource-group-number>`. Typical environment types are:
