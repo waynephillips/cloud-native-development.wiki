@@ -4,7 +4,9 @@
 
 ## Overview
 
-In the steps below, a project repository and an associated build pipeline is created in GitHub and Azure DevOps, respectively, along with a template build definition file (YAML).
+In the steps below, a project repository and an associated build pipeline is created in GitHub and Azure DevOps, respectively. The following files are automatically added to the repository: 
+- Template build definition file `azure-pipelines.YAML`
+- Initial folder structure and automation scripts for IaC.
 
 **Note:** *Even if you are able to create repositories directly in GitHub, follow [the steps below](#Steps) if your repository will contain code. [See Why...](#why-not-just-create-my-code-repository-through-github)*
 
