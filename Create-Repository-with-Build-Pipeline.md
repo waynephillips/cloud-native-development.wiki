@@ -17,8 +17,6 @@ In the steps below, a project repository and an associated build pipeline is cre
     **Note:** _The above described naming convention must be followed as otherwise GitHub will not be able to receive status checks from the associated Azure DevOps build pipeline._
 1. Create a new build pipeline in Azure DevOps following the steps in [Create Build Pipeline](create-build-pipeline).
 
----
-
 ## Q&A
 
 ### What if my repository was already created in GitHub?
