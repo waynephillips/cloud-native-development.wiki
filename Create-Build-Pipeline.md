@@ -4,7 +4,7 @@ _Note: The build pipeline needs to have the name `Dow.<repository-name>` to matc
 
 1. In Azure DevOps, create a new build pipeline
 1. Select code location: GitHub. Select GitHub connection. Select your repository. The content of your build definition file (`azure-pipelines.yml`) should appear in the GUI.
-1. 
+1. Click `Run`.
 1. **[Important!]** Name: `Dow.<repository-name>`
 1. Select YAML build, give your build a name, select `Hosted VS2017` agent pool, and select the `azure-pipelines.yml` file at the root of your repository.
 1. Click on the Triggers section of the build
