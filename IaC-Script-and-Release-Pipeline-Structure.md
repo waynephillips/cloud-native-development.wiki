@@ -2,7 +2,7 @@
 
 This page provides a detailed overview of a standardized IaC repository and release pipeline structure that is recommended to be followed in each project. 
 
-A typical release pipeline consists of different stages: Dev, Test, Prod, etc. Within each stage, the steps (Azure DevOps tasks) tend to be the same. Even when looking at different projects on a broader scale, release pipelines essentially consist of the same steps. In the following, we describe a recommended, standardized repository and pipeline structure. This standardization can help you ensure easier maintenance and high level of consistency across multiple stages and projects.
+A typical release pipeline consists of the following stages: Dev, Test, Prod. Within each of these stages, release steps (Azure DevOps tasks) tend to be identical. Even when looking at different projects on a broader scale, release pipelines essentially consist of the same steps. In the following, we describe a recommended, standardized repository and pipeline structure. This standardization can help you ensure easier maintenance and a high level of consistency across multiple stages and projects.
 
 ## IaC Directory and File Structure
 
