@@ -21,6 +21,10 @@ In the steps below, a project repository and an associated build pipeline is cre
 
 ## FAQ
 
+### What if my repository was already created in GitHub?
+
+Applying some of the steps above can be troublesome, because they need to be done in a specific order. You can run the build [Initialize Existing GitHub Repo](https://dev.azure.com/dow-vsts/Market%20Sell/_build?definitionId=657), but it will overwrite your `README.md` file. Once it's complete you can retrieve your README from your git history.
+
 ### Why not just create my code repository through GitHub?
 
 The automated repository creation [does a lot for you](https://github.com/Dow/devops/blob/master/script-library/azure-devops-scripts/create-github-repo/README.md), so you don't have to. Automating this saves time while ensuring:
@@ -33,7 +37,3 @@ The automated repository creation [does a lot for you](https://github.com/Dow/de
   * Branch policies blocking your new YAML build or Checkmarx scans.
   * Getting the YAML build file syntax correct.
   * GitHub endpoint authorization errors, which can be an issue if you didn't get the YAML syntax correct on your first try.
-
-### What if my repository was already created in GitHub?
-
-Applying some of the steps above can be troublesome, because they need to be done in a specific order. You can run the build [Initialize Existing GitHub Repo](https://dev.azure.com/dow-vsts/Market%20Sell/_build?definitionId=657), but it will overwrite your `README.md` file. Once it's complete you can retrieve your README from your git history.
