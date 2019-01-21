@@ -75,10 +75,10 @@ To automate the environment provisioning, configuration, and deployment through 
 
 ### Do you know what platform/infrastructure resources you'll need? 
 
-You should have a good idea about which Azure resources and development tools you're planning to use in your project, especially the ones needed in the first few sprints. If you are planning to use something that has not been included in our [DevOps enabled services](https://github.com/Dow/devops/blob/master/README.md#resource-library) or approved architecture, this should be raised as a risk to your project during the architecture and technical design reviews. It could affect delivery timelines since we may not be able to implement them as quickly, and may require additional security reviews.
+You should have a good idea about which Azure resources and development tools you're planning to use in your project, especially the ones needed in the first few sprints. If you are planning to use something that has not been included in our [DevOps enabled services](https://github.com/Dow/devops/blob/master/README.md#resource-library) or approved architecture, this should be raised as a risk to your project during the architecture and technical design reviews. It could affect delivery timelines since you may not be able to implement them as quickly, and may require additional security reviews.
 
 ### Will you be developing any reusable components? 
 
-Before you start, you should identify any planned microservices or reusable libraries (such as Nuget/npm) that will be implemented as part of your current project. Microservices and other shared libraries should be in their own repository and have separate deployment pipelines, so they can be independently deployable.
+Before you start, you should identify any planned microservices or reusable libraries (such as Nuget/npm) that will be implemented as part of your current project. Microservices and other shared libraries should be in their own repository and have separate release pipelines, so they can be independently deployable.
 
-Each repository should contain the application code and enough details to define the infrastructure/platform. It should have just one build definition and one release definition. If you think you need multiple builds or releases, it's a good indication that you should be using a separate repository.
+Each repository should contain the application code and enough details to define the infrastructure/platform. It should have just one build pipeline and one release pipeline. If you think you need multiple builds or releases, it's a good indication that you should be using a separate repository.
