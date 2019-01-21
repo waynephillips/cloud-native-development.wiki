@@ -20,4 +20,4 @@ In order to create a resource group, contact your Security Solutions Specialist 
 1. Default Azure region for the Resource Group
 1. Developer Active Directory group that should have developer-level access to the resource group.
 
-The Security Solutions Specialist will make sure the developer team will be given the right level of access to the requested resource group depending on the type of associated environment. You can find more information on the DevOps security concept in the [DevOps Overview](https://github.com/Dow/development/blob/master/docs/devops/overview.md#security) documentation.
+The Security Solutions Specialist will make sure the developer team will be given the right level of access to the requested resource group depending on the type of associated environment. You can find more information on the [DevOps security concept](https://github.com/Dow/development/blob/master/docs/devops/overview.md#security) in the DevOps Overview documentation.
