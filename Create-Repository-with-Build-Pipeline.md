@@ -18,7 +18,7 @@ In the steps below, a project repository and an associated build pipeline is cre
     **Note:** _The above described naming convention must be followed as otherwise GitHub will not be able to receive status checks from the associated Azure DevOps build pipeline._
 1. Create a new build pipeline in Azure DevOps following the steps in [Create Build Pipeline](#create-new-build-pipeline).
 
-### Create New Build Pipeline
+## Create New Build Pipeline
 1. In Azure DevOps, create a new build pipeline
 1. Select code location: GitHub. Select GitHub connection. Select your repository. The content of your build definition file (`azure-pipelines.yml`) should appear in the GUI
 1. Click `Run`. The build pipeline will be created and your first build should kick off. Make sure that:
