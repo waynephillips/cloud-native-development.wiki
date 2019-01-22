@@ -98,7 +98,7 @@ The initial pipeline is configured step by step below based on the [recommended 
 #### Add Initial Tasks
 
 ##### Provision
-In the `Provision` phase, add a new PowerShell task. Name it 'Import Release Variables'. Point the script path to `SetReleaseVariables.ps1` in your build artifact. Additional tasks will be added later when implementing cloud resources.
+In the `Provision` phase, add a new PowerShell task. Name it 'Import Release Variables'. Point the script path to `SetReleaseVariables.ps1` in your project's build artifact. Additional tasks will be added later when implementing cloud resources.
 
 ##### Pre-Deploy
 1. In the `Pre-Deploy` phase, add a new PowerShell task. Name it 'Import Release Variables'. Point the script path to `SetReleaseVariables.ps1` in your build artifact.
