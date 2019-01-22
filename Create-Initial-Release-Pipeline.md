@@ -71,9 +71,8 @@ In general, release variables should be stored in the release variable JSON file
 ### 4. Configure Stage - Dev
 
 #### Configure Stage
-1. Click on the stage stamp
-1. Name your initially created stage as Dev. This is going to be your first environment in the pipeline
-1. Set the stage owner to the project's developer team.
+1. Click on the stage stamp. Stage `Dev` is going to be your first environment in the pipeline
+1. Set the stage owner to the project's development team.
 
 #### Configure Pre-deployment Conditions
 1. Click on the stage's Pre-deployment conditions
