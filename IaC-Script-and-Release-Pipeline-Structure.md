@@ -51,7 +51,7 @@ The `Dependencies` directory is empty after scaffolding. It is a folder where an
 #### Configuration Scripts
 The `PreDeploy` directory is intended to include all configuration scripts for cloud resources used in a project. The scaffolded configuration scripts are organized in sub-directories, such as `WebAppService`, `ApiAppService`, `AppInsights`, `FunctionApp`, etc.
 #### PreDeploy.ps1
-`PreDeploy.ps1` serves as an orchestration script that calls all configuration scripts in a synchronous manner. This script also serves as a single entry point for the release definition in Azure DevOps that will be created and configured in a later step.
+`PreDeploy.ps1` serves as an orchestration script that calls all configuration scripts in a synchronous manner. This script also serves as a single entry point for the release pipeline in Azure DevOps that will be created and configured in a later step.
 #### PreDeploy-SetApplicationKey.ps1
 The `PreDeploy-SetApplicationKey.ps1` script generates a new app registration key, if needed, and stores the key in an app service as an app setting. This script needs to be separate from PreDeploy.ps1 as it can run only on a private agent using a functional account.
 ### PostDeploy Folder
@@ -83,7 +83,7 @@ Within a stage, it is recommended to have the following main phases:
 1. `Post-Deploy` (optional)
 
 #### Provision
-In the `Provision` phase, cloud resources get provisioned using the IaC templates from the Resource Library. These templates are available as artifacts and need to be added to your release definition prior to usage. For each cloud resource, there should be a dedicated provisioning step (task) within the `Provision` phase. A typical workflow in this phase include the following steps:
+In the `Provision` phase, cloud resources get provisioned using the IaC templates from the Resource Library. These templates are available as artifacts and need to be added to your release pipeline prior to usage. For each cloud resource, there should be a dedicated provisioning step (task) within the `Provision` phase. A typical workflow in this phase include the following steps:
 1. Import release variables (using `SetReleaseVariables.ps1`)
 1. Provision resources individually
 #### Update Azure AD App Registrations (private agent)
