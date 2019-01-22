@@ -6,7 +6,7 @@ A typical release pipeline consists of the following stages: Dev, Test, Prod. Wi
 
 ## IaC Directory and File Structure
 
-The scaffolded file and folder structure consist of the following components:
+The scaffolded file and folder structure consists of the following components:
 ```
 repo
 |   ...
