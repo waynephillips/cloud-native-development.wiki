@@ -113,14 +113,14 @@ In the `Provision` phase, add a new PowerShell task. Name it `Import Release Var
     - Subscription: DWZ-MS-Corp-01
     - Script path: `$(System.DefaultWorkingDirectory)/<build-artifact-name>/Deploy/PreDeploy/PreDeploy-SetApplicationKey.ps1`
     - Script arguments: `-FunctionalAccountId "$(AzureAdFunctionalAccountId)" -FunctionalAccountPwd "$(AzureAdFunctionalAccountPw)" -AppRegistrationJsonPath "$(AppRegistrationJsonPath)" -AzureAdModule "$(PathToAzureAdModule)"`
-    - Azure PowerShell version: `$(AzureRmVersion)`
+    - Azure PowerShell version: `$(AzureRmVersion)`.  The release variable `AzureRmVersion` should be present in `ReleaseVariables.all.json`.
 
 ##### Pre-Deploy
 1. Clone the `Import Release Variables` task from the `Provision` phase and drag the copied task to the `Pre-Deploy` phase. Name it `Import release variables`
 1. Add a second task of type Azure PowerShell. Name it `Run Pre-deploy Script`. Apply the following settings:
     - Subscription: DWZ-MS-Corp-01
     - Script path pointing to the `PreDeploy.ps1` script in your build artifact
-    - Azure PowerShell version pointing to the release variable `AzureRmVersion`: `$(AzureRmVersion)`. This release variable should be already present in `ReleaseVariables.all.json`.
+    - Azure PowerShell version pointing to the release variable `AzureRmVersion`: `$(AzureRmVersion)`.
 
 ##### Deploy
 Clone the `Import Release Variables` task from the `Provision` phase and drag the copied task to the `Deploy` phase. Name it `Import release variables`. Additional tasks will be added later when implementing cloud resources.
