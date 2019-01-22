@@ -16,17 +16,17 @@ In addition to the above points, you should have a good understanding of the [di
 
 ## Steps
 The creation of an initial release pipeline involves the following major steps:
-1. [Create Release Definition](#1-create-release-definition)
+1. [Create Release Pipeline](#1-create-release-definition)
 1. [Add Initial Artifacts](#2-Add-Initial-Artifacts)
 1. [Add Release Variables](#3-Add-Release-Variables)
 1. [Configure Stage - Dev](#4-configure-stage---dev)
 1. [Add Initial Pipeline Tasks - Dev](#5-Add-Initial-Pipeline-Tasks---Dev)
 1. [Create and Configure Additional Stages](#6-Create-and-Configure-Additional-Stages)
 
-### 1. Create Release Definition
-1. In Azure DevOps, create a new release definition
+### 1. Create Release Pipeline
+1. In Azure DevOps, create a new release pipeline
 1. Choose empty job
-1. Save release definition. Set the release definition name to the same name as the repository (default). Use dashes instead of spaces per convention.
+1. Save release pipeline. Set the release pipeline name to the same name as the repository (default). Use dashes instead of spaces per convention.
 
 ### 2. Add Initial Artifacts
 Initially, the following artifacts need to be added to enable for DevOps automation:
@@ -34,13 +34,13 @@ Initially, the following artifacts need to be added to enable for DevOps automat
 - Your build artifact published from your GitHub repository.
 
 #### Add Azure AD Module as Artifact
-For adding the Azure AD module as an artifact, follow the steps described in the [Add Artifact in the Release Definition](https://github.com/Dow/development/wiki/Provision-and-Configure-Cloud-Resources#add-artifact-to-release-definition) section of the resource configuration documentation.
+For adding the Azure AD module as an artifact, follow the steps described in the [Add Artifact in the Release Pipeline](https://github.com/Dow/development/wiki/Provision-and-Configure-Cloud-Resources#add-artifact-to-release-definition) section of the resource configuration documentation.
 
 **Note:** _Make sure you do NOT enable Continuous Deployment for resource artifacts. This is important as backward compatibility cannot be guaranteed._
 
 #### Add Build Artifact
 For your build artifact, follow the steps below:
-1. Open release definition
+1. Open release pipeline
 1. Add new artifact
     1. Click add new artifact
     1. Choose artifact type: build
