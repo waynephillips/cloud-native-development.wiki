@@ -35,7 +35,7 @@ Initially, the following artifacts need to be added to enable for DevOps automat
 - Your [build artifact](#Add-Build-Artifact) originating from your GitHub repository.
 
 #### Add Azure AD Module as Artifact
-For adding the Azure AD module as an artifact, follow the steps described in the [Add Artifact in the Release Pipeline](https://github.com/Dow/development/wiki/Provision-and-Configure-Cloud-Resources#add-artifact-to-release-pipeline) section of the resource configuration documentation.
+To add the Azure AD module (artifact location and name: `devops-infrastructure-azure\azure-ad-application`) as an artifact to your pipeline, follow the steps described in the [Add Artifact in the Release Pipeline](https://github.com/Dow/development/wiki/Provision-and-Configure-Cloud-Resources#add-artifact-to-release-pipeline) section of the resource configuration documentation.
 
 **Note:** _Make sure you do NOT enable Continuous Deployment for resource artifacts. This is important as backward compatibility cannot be guaranteed._
 
