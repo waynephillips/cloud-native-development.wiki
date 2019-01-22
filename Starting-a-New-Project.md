@@ -50,7 +50,7 @@ If your project will require any new GitHub repositories, the steps below are th
 If your repository has been created as noted above, with a build and release pipeline, you can begin provisioning and configuring any [DevOps-enabled resources](https://github.com/Dow/devops#resource-library) and deploy your code.
 
 **Start the following steps as needed** to implement new cloud services:
-- [Manage App Registrations](App-Registrations) (optional)
+- [Manage App Registrations](App-Registrations)
 - [**Provision** a cloud resource](Provision-and-Configure-Cloud-Resources)
 - [**Configure** a cloud resource](Provision-and-Configure-Cloud-Resources#Configure-a-Cloud-Resource)
 - [Configure the project's **build** steps](Configure-Build-Pipeline)
