@@ -123,7 +123,7 @@ In the `Provision` phase, add a new PowerShell task. Name it `Import Release Var
     - Azure PowerShell version pointing to the release variable `AzureRmVersion`: `$(AzureRmVersion)`. This release variable should be already present in `ReleaseVariables.all.json`.
 
 ##### Deploy
-Clone the `Import Release Variables` task from the `Provision` phase and drag the copied task to the `Deploy` phase. Additional tasks will be added later when implementing cloud resources.
+Clone the `Import Release Variables` task from the `Provision` phase and drag the copied task to the `Deploy` phase. Name it `Import release variables`. Additional tasks will be added later when implementing cloud resources.
 
 ##### Post-Deploy (optional)
 Clone the `Import Release Variables` task from the `Provision` phase and drag the copied task to the `Post-Deploy` phase.  Name it `Import release variables`. Additional tasks will be added later when implementing cloud resources.
