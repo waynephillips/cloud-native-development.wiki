@@ -154,5 +154,5 @@ The following two sections provide a summary of the attributes that you need to 
   * Deployment queue settings: Deploy latest and cancel others
 * **Post-deployment conditions:** None
 
-After creating all stages, your pipeline should look like the one illustrated in [DevOps Overview - More an Approval Steps](https://github.com/Dow/development/blob/master/docs/devops/overview.md#more-on-approval-steps)
+After creating all stages, your pipeline should look like the one illustrated in [DevOps Overview - More an Approval Steps](https://github.com/Dow/development/blob/master/docs/devops/overview.md#more-on-approval-steps).
 	
