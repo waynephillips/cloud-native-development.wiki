@@ -135,7 +135,7 @@ The following two sections provide a summary of the attributes that you need to 
 
 #### Test
 
-* **Environment Name:** Test (Do not forget to add release variable `Environment` with value `Test`)
+* **Environment Name:** Test (Do not forget to add release variable `Environment` with value `Test` and scope `Test`)
 * **Environment Owner:** Lead developer or Architecture Specialist (AS) on the project  
 
 * **Pre-deployment conditions:** 
@@ -146,7 +146,7 @@ The following two sections provide a summary of the attributes that you need to 
  
 #### Production
 
-* **Environment Name:** Prod (Do not forget to add release variable `Environment` with value `Prod`)
+* **Environment Name:** Prod (Do not forget to add release variable `Environment` with value `Prod` and scope `Prod`)
 * **Environment Owner:** Platform team
 
 * **Pre-deployment conditions:** 
