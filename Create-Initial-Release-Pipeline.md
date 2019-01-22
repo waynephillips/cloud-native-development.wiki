@@ -51,12 +51,11 @@ For your build artifact, follow the steps below:
     1. Remove underscore prefix from Source Alias.
 ![Select Artifact](https://github.com/Dow/development/blob/master/docs/devops/images/initial-release-pipeline/01_select-artifact.PNG)
 1. Enable Continuous Deployment
-    1. Click Continuous Deployment trigger
+    1. Click on the artifact's Continuous Deployment trigger
     1. Enable Continuous Deployment trigger
-    1. Add Build branch filter
-    1. Select filter type: `Include`. Select Build branch: `master`.
+    1. Add Build branch filter. Select filter type: `Include`. Select Build branch: `master`
 ![Select Artifact](https://github.com/Dow/development/blob/master/docs/devops/images/initial-release-pipeline/02_enable-continuous-deployment.PNG)
-1. Click save.
+1. Saves changes.
 
 ### 3. Add Release Variables
 In general, release variables should be stored in the release variable JSON files in your repository. However, there are some release variables that must be stored directly in Azure DevOps. Define the following release variables under the tab `Variables`:
