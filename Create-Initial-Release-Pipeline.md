@@ -26,7 +26,8 @@ The creation of an initial release pipeline involves the following major steps:
 ### 1. Create Release Pipeline
 1. In Azure DevOps, create a new release pipeline
 1. Choose empty job
-1. Save release pipeline. Set the release pipeline name to the same name as the repository (default). Use dashes instead of spaces per convention.
+1. Set the release pipeline name to the same name as the repository (default). Use dashes instead of spaces per convention.
+1. Save release pipeline.
 
 ### 2. Add Initial Artifacts
 Initially, the following artifacts need to be added to enable for DevOps automation:
