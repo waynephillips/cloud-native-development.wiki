@@ -9,8 +9,8 @@ This page provides a guide as to how to create and configure an initial release 
 ## Prerequisites
 Before start, you should have:
 - a GitHub repository
-- a build pipeline
-- at least one build with a published artifact (meaning that your build ran successfully at least once).
+- a build pipeline for your project repository
+- at least one build with a published artifact originating from your project repository (meaning that your build ran successfully at least once).
 
 In addition to the above points, you should have a good understanding of the [different IaC script components and associated release pipeline structure](IaC-Script-and-Release-Pipeline-Structure) before trying to implement them.
 
