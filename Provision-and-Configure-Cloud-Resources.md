@@ -40,7 +40,7 @@ Once you added the required release variables in the repository, create a PR and
     1. Select the type of cloud resource you want to provision under `devops-infrastructure-azure`
     1. Choose Specific version as Default version. This is important as backward compatibility cannot be guaranteed for IaC templates.
     1. Choose latest available version
-    1. Remove underscore from default artifact name.
+    1. Remove underscore prefix from Source Alias.
     1. Click save
 ![Select Artifact](https://github.com/Dow/development/blob/master/docs/devops/images/iac-provision-steps/01_select-artifact.PNG)
 
