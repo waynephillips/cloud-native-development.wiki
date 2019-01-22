@@ -82,3 +82,6 @@ You should have a good idea about which Azure resources and development tools yo
 Before you start, you should identify any planned microservices or reusable libraries (such as Nuget/npm) that will be implemented as part of your current project. Microservices and other shared libraries should be in their own repository and have separate release pipelines, so they can be independently deployable.
 
 Each repository should contain the application code and enough details to define the infrastructure/platform. It should have just one build pipeline and one release pipeline. If you think you need multiple builds or releases, it's a good indication that you should be using a separate repository.
+
+### What if my team needs to use a cloud service that is not supported in the Resource Library?
+If you have a strong technical reason for using a cloud service not supported by the Resource Library out of the box, you have the option to provision and configure that service developing Infrastructure as Code (IaC) in your project repository. Obviously, this takes additional efforts and therefore Please reach out to the Platform team and/or your AS if you think an unsupported service should be used in your project. The DMC Tech Architecture Team will evaluate the need for a new cloud service and the Platform team will implement it.
