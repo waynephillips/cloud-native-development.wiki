@@ -37,11 +37,11 @@ Once you added the required release variables in the repository, create a PR and
 1. Add new artifact
     1. Click add new artifact
     1. Choose artifact type: build
-    1. Select the type of cloud resource you want to provision under 'Source (build pipeline)'. All cloud resource artifacts can be found under the directory `devops-infrastructure-azure`.
+    1. Select the type of cloud resource you want to provision under 'Source (build pipeline)'. All cloud resource artifacts can be found under the directory `devops-infrastructure-azure`
     1. Choose Specific version as Default version. This is important as backward compatibility cannot be guaranteed for IaC templates.
     1. Choose latest available version
-    1. Remove underscore prefix from Source Alias.
-    1. Click save
+    1. Remove underscore prefix from Source Alias
+    1. Save changes.
 ![Select Artifact](https://github.com/Dow/development/blob/master/docs/devops/images/iac-provision-steps/01_select-artifact.PNG)
 
 **Note:** _Do NOT enable Continuous Deployment for resource artifacts. This is important as backward compatibility cannot be guaranteed for IaC templates._
