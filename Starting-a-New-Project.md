@@ -85,3 +85,6 @@ Each repository should contain the application code and enough details to define
 
 ### What if your team needs to use a cloud service that is not supported in the Resource Library?
 If you have a strong technical reason for using a cloud service not provided by the Resource Library out of the box, you have the option to provision and configure the required service by developing Infrastructure as Code (IaC) directly in your project repository. Obviously, this usually takes some considerable efforts and the additional time required should be taken into account in the project planning phase. Please reach out to the Platform team and/or your AS if you think an unsupported service should be implemented in your project. The DMC Tech Architecture Team will evaluate the architectural change as well as the potential need for making the cloud service shareable.
+
+### What if your project needs a cloud service or configuration that cannot be fully automated?
+Please work with the Platform team in this scenario.
