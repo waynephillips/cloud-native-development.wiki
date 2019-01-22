@@ -45,8 +45,8 @@ For your build artifact, follow the steps below:
 1. Add new artifact
     1. Click add new artifact
     1. Choose artifact type: build
-    1. Select the type of cloud resource you want to provision under `devops-infrastructure-azure`
-    1. Choose Latest with a specific branch with tags as Default version.
+    1. Select Source
+    1. Choose 'Latest with a specific branch with tags' as Default version.
     1. Select master branch
     1. Remove underscore from default artifact name.
 ![Select Artifact](https://github.com/Dow/development/blob/master/docs/devops/images/initial-release-pipeline/01_select-artifact.PNG)
