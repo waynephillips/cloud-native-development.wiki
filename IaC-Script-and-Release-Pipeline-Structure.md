@@ -55,7 +55,7 @@ The `PreDeploy` directory is intended to include all configuration scripts for c
 #### PreDeploy-SetApplicationKey.ps1
 The `PreDeploy-SetApplicationKey.ps1` script generates a new app registration key, if needed, and stores the key in an app service as an app setting. This script needs to be separate from PreDeploy.ps1 as it can run only on a private agent using a functional account.
 ### PostDeploy Folder
-In the `PostDeploy` directory, any scripts should be included that must run after the code and database deployments (see [Release Pipeline Structure (recommended)](#release-pipeline-structure-recommended) section for more details). This folder with the associated pipeline phase is typically not used and can be deleted.
+In the `PostDeploy` directory, any scripts should be included that need to run after any code and database deployments (see [Release Pipeline Structure (recommended)](#release-pipeline-structure-recommended) section for more details). This folder with the associated pipeline phase is typically not used and can be deleted.
 #### PostDeploy.ps1
 An orchestration script serving as a single entry point in the release pipeline.
 ### Release Variables
