@@ -45,10 +45,10 @@ For your build artifact, follow the steps below:
 1. Add new artifact
     1. Click add new artifact
     1. Choose artifact type: build
-    1. Select Source
+    1. Point Source to the project's build pipeline
     1. Choose 'Latest with a specific branch with tags' as Default version.
     1. Select master branch
-    1. Remove underscore from default artifact name.
+    1. Remove underscore prefix from Source Alias.
 ![Select Artifact](https://github.com/Dow/development/blob/master/docs/devops/images/initial-release-pipeline/01_select-artifact.PNG)
 1. Enable Continuous Deployment
     1. Click Continuous Deployment trigger
