@@ -31,8 +31,8 @@ The creation of an initial release pipeline involves the following major steps:
 
 ### 2. Add Initial Artifacts
 Initially, the following artifacts need to be added to enable for DevOps automation:
-- Azure AD module artifact (if the project requires any app registrations)
-- Your build artifact originating from your GitHub repository.
+- [Azure AD module artifact](#Add-Azure-AD-Module-as-Artifact) (if the project requires any app registrations)
+- Your [build artifact](Add-Build-Artifact) originating from your GitHub repository.
 
 #### Add Azure AD Module as Artifact
 For adding the Azure AD module as an artifact, follow the steps described in the [Add Artifact in the Release Pipeline](https://github.com/Dow/development/wiki/Provision-and-Configure-Cloud-Resources#add-artifact-to-release-definition) section of the resource configuration documentation.
