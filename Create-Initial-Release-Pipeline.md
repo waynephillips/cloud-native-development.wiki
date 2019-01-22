@@ -81,7 +81,7 @@ In general, release variables should be stored in the release variable JSON file
 #### Configure Post-deployment Conditions
 1. Click on the stage's Post-deployment conditions
 1. Enable post-deployment approvals
-1. Add the developer team as approval.
+1. Add the development team as approval.
 
 Additional stages should not be added at this point yet. Before adding other stages, it is recommended that you add the necessary deployment tasks, as described in the next section. After that, you can clone your Dev stage to create additional ones without the need to define the same tasks multiple times.
 
@@ -141,7 +141,7 @@ The following two sections provide a summary of the attributes that you need to 
 * **Environment Owner:** Lead developer or Architecture Specialist (AS) on the project  
 
 * **Pre-deployment conditions:** 
-  * Pre-deployment approvers: Developer team
+  * Pre-deployment approvers: Development team
   * Deployment queue settings: Deploy latest and cancel others
 * **Post-deployment conditions:** 
   * Post-deployment approvers: Lead developer or Architecture Specialist (AS) on the project
