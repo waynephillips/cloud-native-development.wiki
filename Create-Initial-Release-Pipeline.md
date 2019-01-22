@@ -16,7 +16,7 @@ In addition to the above points, you should have a good understanding of the [di
 
 ## Steps
 The creation of an initial release pipeline involves the following major steps:
-1. [Create Release Pipeline](#1-create-release-definition)
+1. [Create Release Pipeline](#1-create-release-pipeline)
 1. [Add Initial Artifacts](#2-Add-Initial-Artifacts)
 1. [Add Release Variables](#3-Add-Release-Variables)
 1. [Configure Stage - Dev](#4-configure-stage---dev)
