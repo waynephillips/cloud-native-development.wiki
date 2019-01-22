@@ -86,7 +86,7 @@ In general, release variables should be stored in the release variable JSON file
 Additional stages should not be added at this point yet. Before adding other stages, it is recommended that you add the necessary deployment tasks, as described in the next section. After that, you can clone your Dev stage to create additional ones without the need to define the same tasks multiple times.
 
 ### 5. Add Initial Pipeline Tasks - Dev
-The initial pipeline is configured step by step below based on the [recommended release pipeline concept](IaC-Script-and-Release-Pipeline-Structure#release-pipeline-structure-recommended).
+The initial pipeline is configured step by step below based on the [recommended release pipeline structure](IaC-Script-and-Release-Pipeline-Structure#release-pipeline-structure-recommended).
 
 #### Add Phases
 1. You should have an agent job by default. Rename it to `Provision`. Select `Hosted VS2017` as the agent pool. Add the following custom condition for running the phase: `and(succeeded(), eq(variables['RunProvisionPhase'], 'true'))`. This allows that the `Provision` phase runs only when the `RunProvisionPhase` release variable is set to true when creating a new release.
