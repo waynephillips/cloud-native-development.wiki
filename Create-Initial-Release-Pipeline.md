@@ -101,7 +101,7 @@ The initial pipeline is configured step by step below based on the [recommended 
 In the `Provision` phase, add a new PowerShell task. Name it `Import Release Variables`. Point the script path to `SetReleaseVariables.ps1` in your project's build artifact. Additional tasks will be added later when implementing cloud resources.
 
 ##### Update Azure AD App Registrations (private agent)
-1. Clone the `Import Release Variables` task from the `Provision` phase and drag the copied task to the `Update Azure AD App Registrations (private agent)` phase
+1. Clone the `Import Release Variables` task from the `Provision` phase and drag the copied task to the `Update Azure AD App Registrations (private agent)` phase. Name it `Import release variables`
 1. As a second step, add an Azure Key Vault task. Name it `Get Functional Account Credentials`. Apply the following settings:
     - Subscription: DWZ-MS-Corp-01
     - Key Vault: kvdowmsdevops01
@@ -116,7 +116,7 @@ In the `Provision` phase, add a new PowerShell task. Name it `Import Release Var
     - Azure PowerShell version: `$(AzureRmVersion)`
 
 ##### Pre-Deploy
-1. Clone the `Import Release Variables` task from the `Provision` phase and drag the copied task to the `Pre-Deploy` phase
+1. Clone the `Import Release Variables` task from the `Provision` phase and drag the copied task to the `Pre-Deploy` phase. Name it `Import release variables`
 1. Add a second task of type Azure PowerShell. Name it `Run Pre-deploy Script`. Apply the following settings:
     - Subscription: DWZ-MS-Corp-01
     - Script path pointing to the `PreDeploy.ps1` script in your build artifact
@@ -126,7 +126,7 @@ In the `Provision` phase, add a new PowerShell task. Name it `Import Release Var
 Clone the `Import Release Variables` task from the `Provision` phase and drag the copied task to the `Deploy` phase. Additional tasks will be added later when implementing cloud resources.
 
 ##### Post-Deploy (optional)
-Clone the `Import Release Variables` task from the `Provision` phase and drag the copied task to the `Post-Deploy` phase.  Point the script path to `SetReleaseVariables.ps1` in your build artifact. Additional tasks will be added later when implementing cloud resources.
+Clone the `Import Release Variables` task from the `Provision` phase and drag the copied task to the `Post-Deploy` phase.  Name it `Import release variables`. Additional tasks will be added later when implementing cloud resources.
 
 ### 6. Create and Configure Additional Stages
 After you configured the initial pipeline for the stage Dev, you may want to create additional stages such as Test or Prod in your release pipeline. The easiest way to implement them is to clone the existing Dev stage and make some adjustments. This approach is generally recommended whenever a desired stage strongly resembles an already existing one.
