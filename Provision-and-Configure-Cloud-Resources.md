@@ -32,8 +32,8 @@ Add any necessary template variables to the appropriate release variable JSON fi
 
 Once you added the required release variables in the repository, create a PR and merge the changes to master.
 
-### Add Artifact to Release Definition
-1. Open release definition
+### Add Artifact to Release Pipeline
+1. Open release pipeline
 1. Add new artifact
     1. Click add new artifact
     1. Choose artifact type: build
@@ -56,7 +56,7 @@ Once you added the required release variables in the repository, create a PR and
 1. Define the path of the targeted ARM template.
 1. Wire up any required/optional template arguments in the `Override template variables` section. Use the release variables previously saved in the repository's release variable JSON file(s) wherever possible.
 1. Choose deployment mode `Incremental`.
-1. Save changes in release definition
+1. Save changes in release pipeline
 1. Create (run) new release.
 
 #### Azure Powershell Template
@@ -70,7 +70,7 @@ Once you added the required release variables in the repository, create a PR and
 
 **Note:** _Secure strings such as SQL connection strings must always be wired up explicitly as they are not stored as environment variables on the agent for security reasons._
 1. Select `6.4.0` as the preferred Azure Powershell version
-1. Save changes in release definition
+1. Save changes in release pipeline
 1. Create (run) new release.
 
 ## Configure a Cloud Resource
