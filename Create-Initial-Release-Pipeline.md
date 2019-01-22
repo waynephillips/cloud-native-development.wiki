@@ -79,9 +79,7 @@ In general, release variables should be stored in the release variable JSON file
 1. Under 'Deployment queue settings', select `Deploy latest and cancel others`.
 
 #### Configure Post-deployment Conditions
-1. Click on the stage's Post-deployment conditions
-1. Enable post-deployment approvals
-1. Add the development team as approval.
+No post-deployment conditions need to be enabled in `Dev`.
 
 Additional stages should not be added at this point yet. Before adding other stages, it is recommended that you add the necessary deployment tasks, as described in the next section. After that, you can clone your Dev stage to create additional ones without the need to define the same tasks multiple times.
 
