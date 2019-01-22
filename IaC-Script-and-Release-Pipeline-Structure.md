@@ -60,7 +60,7 @@ In the `PostDeploy` directory, any scripts should be included that need to run a
 An orchestration script serving as a single entry point in the release pipeline.
 ### Release Variables
 #### Json Directory
-The `Json` directory includes JSON files that list the release variables set as environment variables at the start of an agent's session. The folder contains JSON files associated with each stage as well as a stage-agnostic release variable file named `ReleaseVariables.all.json`. Most release variables should be added in one of these files instead of directly storing them in Azure DevOps for the sake of version control and due to some Azure-DevOps limitations. Exceptions are: database connection strings, any credentials, release variables listed in [Create Initial Release Pipeline - Add Release Variables](Create-Initial-Release-Pipeline#3-add-release-variables).
+The `Json` directory includes JSON files that list the release variables set as environment variables at the start of an agent's session. The folder contains JSON files associated with each stage as well as a stage-agnostic release variable file named `ReleaseVariables.all.json`. Most release variables should be added in one of these files instead of directly storing them in Azure DevOps for the sake of version control and due to some Azure-DevOps limitations. Exceptions include: Database connection strings, credentials, release variables listed in [Create Initial Release Pipeline - Add Release Variables](Create-Initial-Release-Pipeline#3-add-release-variables).
 #### SetReleaseVariables.ps1
 The `SetReleaseVariables.ps1` is a script that is used in Azure DevOps to set the release variables as environment variables at the start of an agent's session.
 ### LocalTestSandbox.ps1
