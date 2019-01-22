@@ -89,7 +89,7 @@ Additional stages should not be added at this point yet. Before adding other sta
 The initial pipeline is configured step by step below based on the [recommended release pipeline structure](IaC-Script-and-Release-Pipeline-Structure#release-pipeline-structure-recommended).
 
 #### Add Phases
-1. You should have an agent job by default. Rename it to `Provision`. Select `Hosted VS2017` as the agent pool. Add the following custom condition for running the phase: `and(succeeded(), eq(variables['RunProvisionPhase'], 'true'))`. This allows that the `Provision` phase runs only when the `RunProvisionPhase` release variable is set to true when creating a new release.
+1. You should have an agent job by default. Rename it to `Provision`. Select `Hosted VS2017` as the agent pool. Select `Custom condition using variable expressions` under Additional Options -> Run this job. Add the following custom condition for running the phase: `and(succeeded(), eq(variables['RunProvisionPhase'], 'true'))`. This allows that the `Provision` phase runs only if the `RunProvisionPhase` release variable is set to true when creating a new release.
 1. Add an addition agent job. Name it `Pre-Deploy`. Select `Hosted VS2017` as the agent pool
 1. Add next agent job. Name it `Update Azure AD App Registrations (private agent)`. Select `WindowsDevOps` as the agent pool
 1. Add next agent job. Name it `Deploy`
