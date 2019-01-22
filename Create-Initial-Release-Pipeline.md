@@ -83,7 +83,7 @@ In general, release variables should be stored in the release variable JSON file
 1. Enable post-deployment approvals
 1. Add the developer team as approval.
 
-Additional stages should not be added at this point yet. Before adding other stages, it is recommended that you add the necessary release steps (tasks), as described in the next section. Then, you can clone your Dev stage to create additional ones without the need to define the same release tasks multiple times.
+Additional stages should not be added at this point yet. Before adding other stages, it is recommended that you add the necessary deployment tasks, as described in the next section. After that, you can clone your Dev stage to create additional ones without the need to define the same tasks multiple times.
 
 ### 5. Add Initial Pipeline Tasks - Dev
 The initial pipeline is configured step by step below based on the [recommended release pipeline concept](IaC-Script-and-Release-Pipeline-Structure#release-pipeline-structure-recommended).
