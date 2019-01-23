@@ -4,9 +4,9 @@
 
 ## Overview
 
-By now, you should understand the [concept of DevOps](https://github.com/Dow/development/blob/master/docs/devops/overview.md#devops) we are using in the Digital Marketplace Center.
+By now, you should understand the [concept of DevOps](https://github.com/Dow/development/blob/master/docs/devops/overview.md#devops) used in the global Digital Marketplace Center.
 
-Automation through DevOps can be accomplished in many ways. Below is the standardized approach the Digital Marketplace Centers should be using for provisioning and configuring cloud services.
+Automation through DevOps can be accomplished in many ways. Below is the standardized approach that should be followed for provisioning and configuring cloud services.
 
 ## Prerequisites
 
