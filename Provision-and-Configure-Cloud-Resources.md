@@ -17,7 +17,7 @@ Automation through DevOps can be accomplished in many ways. Below is the standar
 
 ## Provision a Cloud Resource
 
-It is recommended that you first provision the cloud resources in a Sandbox environment following the steps in this section and then write any necessary configuration scripts described in [Configure a Cloud Resource](Configure-Cloud-Resources). By doing so, you can quickly test your configuration scripts locally before merging them to the repository and you will likely need to spend much less time with debugging in Azure DevOps.
+It is recommended that you first provision the cloud resources in a Sandbox environment following the steps in this section and then write any necessary configuration scripts described in [Configure a Cloud Resource](#configure-a-cloud-resource). By doing so, you can quickly test your configuration scripts locally before merging them to the repository and you will likely need to spend much less time with debugging in Azure DevOps.
 
 ### Preparation Steps
 Please check the following template details in the resource's documentation before starting with the provisioning steps:
