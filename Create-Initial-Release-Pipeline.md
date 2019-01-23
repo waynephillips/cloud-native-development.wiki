@@ -61,7 +61,9 @@ For your build artifact, follow the steps below:
 ### 3. Add Release Variables
 #### Set Release Variables in the Repository
 1. Create a feature branch (if you don't already have one)
-1. Set the value of any release variable located in the `ReleaseVariables.<environment>.json` files scaffolded earlier during the repository creation
+1. Review and set the value of any release variable located in the `ReleaseVariables.<environment>.json` files scaffolded earlier during the repository creation. In particular, you need to set:
+    - `ResourceGroupLocation`
+    - `ResourceGroupName`
 1. Request peer review by creating pull request and merge changes to master branch.
 
 #### Set Release Variables in Azure DevOps
