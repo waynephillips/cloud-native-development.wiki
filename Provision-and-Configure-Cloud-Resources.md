@@ -47,7 +47,7 @@ Once you added the required release variables in the repository, create a PR and
 **Note:** _Do NOT enable Continuous Deployment for resource artifacts. This is important as backward compatibility cannot be guaranteed for IaC templates._
 
 ### Add Provisioning Task to Release Pipeline
-Depending on the template type, follow the instructions in [Azure ARM Template](#Azure-ARM-Template) or [Azure Powershell Template](Azure-Powershell-Template).
+Depending on the template type, follow the instructions in [Azure ARM Template](#Azure-ARM-Template) or [Azure Powershell Template](#azure-powershell-template).
 
 #### Azure ARM Template
 1. Go to Tasks tab and choose the targeted stage.
