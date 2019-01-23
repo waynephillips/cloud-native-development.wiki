@@ -147,10 +147,10 @@ The following two sections provide a summary of the attributes that you need to 
 #### Production
 
 * **Environment Name:** Prod (Do not forget to add release variable `Environment` with value `Prod` and scope `Prod`)
-* **Environment Owner:** Platform team
+* **Environment Owner:** Platform team (Azure DevOps group: `CDMC - DevOps`)
 
 * **Pre-deployment conditions:** 
-  * Pre-deployment approvers: Platform team
+  * Pre-deployment approvers: Platform team (Azure DevOps group: `CDMC - DevOps`)
   * Deployment queue settings: Deploy latest and cancel others
 * **Post-deployment conditions:** None
 
