@@ -59,6 +59,12 @@ For your build artifact, follow the steps below:
 1. Saves changes.
 
 ### 3. Add Release Variables
+#### Set Release Variables in the Repository
+1. Create a feature branch (if you don't already have one)
+2. Set any release variables in the `ReleaseVariables.<environment>.json` files that have been scaffolded out of the box when you created the repository.
+3. Request peer review by creating pull request and merge changes to master branch.
+
+#### Set Release Variables in Azure DevOps
 In general, release variables should be stored in the release variable JSON files in your repository. However, there are some release variables that need be defined directly in Azure DevOps. Set the following release variables under the tab `Variables`:
 
 | Name        | Value | Scope | Settable at Release Time |
