@@ -10,7 +10,7 @@ Automation through DevOps can be accomplished in many ways. Below is the standar
 
 ## Prerequisites
 
-- You've already [created the repository](Create-Repository-with-Build-Pipeline) and [created the release pipeline](Create-Initial-Release-Pipeline) and have a good understanding of the [IaC Script and Release Pipeline Structure](IaC-Script-and-Release-Pipeline-Structure).
+- You've already [created a repository](Create-Repository-with-Build-Pipeline) and [a release pipeline](Create-Initial-Release-Pipeline) and have a good understanding of the [IaC Script and Release Pipeline Structure](IaC-Script-and-Release-Pipeline-Structure).
 - You've already defined the following variables in your JSON release variable configuration (`\deploy\ReleaseVariables\Json`):
     - `ResourceGroupName`
     - `ResourceGroupLocation`
