@@ -77,7 +77,7 @@ Depending on the template type, follow the instructions in [Azure ARM Template](
 
 ## Configure a Cloud Resource
 
-Although the provisioning templates have default configurations and offer options for some customization in the form of input parameters, there is a good chance that a resource needs further custom configurations. These additional project-specific configuration scripts can be written using Powershell and should be stored in a dedicated resource folder within the `PreDeploy` directory. For more information about the repository structure and the files included, refer to [IaC Script and Release Pipeline Structure](IaC-Script-and-Release-Pipeline-Structure). You can also check the resource documentation for recommended configurations and Powershell script examples.
+Although the provisioning templates have default configurations and offer options for some customization in the form of input parameters, there is a good chance that a resource needs further custom configurations. These additional project-specific configuration scripts can be written using Powershell and should be stored in a dedicated resource folder within the `PreDeploy` directory. For more information about the repository structure and the files included, refer to [IaC Script and Release Pipeline Structure](IaC-Script-and-Release-Pipeline-Structure). You can also check the [cloud resource documentations](https://github.com/Dow/devops/blob/master/README.md#resource-library) for recommended configurations and Powershell script examples.
 
 ### Add Configuration File for Resource
 The following steps need to be done only if your resource does not have a configuration script in the repository yet.
