@@ -8,6 +8,7 @@ This page provides a guide as to how to create and configure an initial release 
 
 ## Prerequisites
 Before start, you should have:
+- your [Resource Groups](Request-Azure-Resource-Groups)
 - [a GitHub repository](Create-Repository-with-Build-Pipeline)
 - [a build pipeline](Create-Repository-with-Build-Pipeline) for your project repository
 - at least one build with a published artifact originating from your project repository (meaning that your build ran successfully at least once).
@@ -62,8 +63,8 @@ For your build artifact, follow the steps below:
 #### Set Release Variables in the Repository
 1. Create a feature branch (if you don't already have one)
 1. Review and set the value of any release variable located in the `ReleaseVariables.<environment>.json` files scaffolded earlier during the repository creation. In particular, you need to set:
-    - `ResourceGroupLocation`
-    - `ResourceGroupName`
+    - `ResourceGroupLocation` (check location in portal if not sure)
+    - `ResourceGroupName` (check name in portal if not sure)
 1. Request peer review by creating pull request and merge changes to master branch.
 
 #### Set Release Variables in Azure DevOps
