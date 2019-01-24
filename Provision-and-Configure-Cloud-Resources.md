@@ -71,7 +71,7 @@ Depending on the template type, follow the instructions in [Azure ARM Template](
 1. In the `Script Arguments` section, wire up any script arguments that must be passed in to the script explicitly. Any other arguments that were set as release variables in the release variable JSON file(s) don't need to be defined here as long as the script references them with the correct names.
 
 **Note:** _Secure strings such as SQL connection strings must always be wired up explicitly as they are not stored as environment variables on the agent for security reasons._
-1. Select `6.4.0` as the preferred Azure Powershell version
+1. Set `$(AzureRmVersion)` as the preferred Azure Powershell version
 1. Save changes in release pipeline
 1. Create (run) new release.
 
