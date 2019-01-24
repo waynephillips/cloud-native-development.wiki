@@ -8,7 +8,7 @@ This page provides a guide as to how to create and configure an initial release 
 
 ## Prerequisites
 Before start, you should have:
-- your [Resource Groups](Request-Azure-Resource-Groups)
+- [Resource Groups](Request-Azure-Resource-Groups)
 - [a GitHub repository](Create-Repository-with-Build-Pipeline)
 - [a build pipeline](Create-Repository-with-Build-Pipeline) for your project repository
 - at least one build with a published artifact originating from your project repository (meaning that your build ran successfully at least once).
