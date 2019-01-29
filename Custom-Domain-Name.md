@@ -31,7 +31,7 @@ _A Platform team member can also edit the Custom Domain manually through the Por
 
 ## 3. Add SSL certificate
 
-_You will need the ***.dow.com** wildcard certificate and the associated password prior to performing these steps._
+_You will need the ***.dow.com** wildcard certificate and the associated password prior to performing these steps. Please work with the Platform Team or your Security Solution Specialist to perform this step._
 
 You will use the Azure Portal to add the SSL certificate.
 
