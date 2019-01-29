@@ -7,14 +7,15 @@ The first 5-10 minutes of each of these meetings will be dedicated to discussing
 |Nick       |Go over Graph API|
 |Jared| HTTP/2 :fire:|
 |Damaso|Extended Storage for AppInsights + Power BI|
-|Haitam | How  to automate build and distribution of Ionic native app part 1 (android). Please review these documents before attending if you can : [VSTS to App Center ](https://docs.microsoft.com/en-us/appcenter/distribution/vsts-deploy), [How to use App center Apis ](https://intercom.help/appcenter/api/how-to-use-app-centers-api), [App Center Api help page ](https://intercom.help/appcenter/api)| 
+|Haitam | How  to automate build and distribution of Ionic native app part 1 (android). Please review these documents before attending if you can : [VSTS to App Center ](https://docs.microsoft.com/en-us/appcenter/distribution/vsts-deploy), [How to use App center Apis ](https://intercom.help/appcenter/api/how-to-use-app-centers-api), [App Center Api help page ](https://intercom.help/appcenter/api)|
+| Jared| Gittin' Gud with Git |
 
 ## Upcoming Sessions
 
 ### 1-29-2019
 | Presenter | Topic| 
 |-----------|------|
-| Jared| Gittin' Gud with Git |
+| Platform team | New project guide |
 
 
 ## Previous Sessions
