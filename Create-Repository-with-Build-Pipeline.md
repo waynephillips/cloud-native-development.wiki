@@ -38,7 +38,11 @@ In the steps below, a project repository and an associated build pipeline is cre
 
 ### What if my repository was already created in GitHub?
 
-Applying some of the steps above can be troublesome, because they need to be done in a specific order. You can run the build [Initialize Existing GitHub Repo](https://dev.azure.com/dow-vsts/Market%20Sell/_build?definitionId=657), but it will overwrite your `README.md` file. Once it's complete you can retrieve your README from your git history.
+Applying some of the steps above can be troublesome if done manually, because they need to be done in a specific order. To help automate initializing an existing repo, you can do the following:
+
+1. Work with a repo admin or org owner to disable any master branch protections for the repo. (They will be reactivated again below.)
+1. Run the build [Initialize Existing GitHub Repo](https://dev.azure.com/dow-vsts/Market%20Sell/_build?definitionId=657), specifying your existing `RepoName`.
+1. Since your `README.md` and possibly other files will be overwritten, you may want to retrieve those files from your git history and update them through the normal pull request process.
 
 ### Why not just create my code repository through GitHub?
 
