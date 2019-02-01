@@ -7,15 +7,18 @@ Note: You cannot use ***.intranet.dow.com** because that domain is not published
 ## 1. Request subdomain
 
 1. Go to the Service Now Service Portal: https://dow.service-now.com/sp
-1. In the search box, find **IP & DNS Requests**
-1. Make sure to add the following to the form:
-    - **Request Type:** New Static IP Address
-    - **Registration ID:** n/a
-    - **Existing Device:** n/a
-    - **Gateway Address or Desired IP Address:** 0.0.0.0
-    - **Alias Name, if needed:** _your-subdomain_.dow.com
-    - **Additional Comments or Details:** <br>
-    Please create an INTERNAL and EXTERNAL dns CNAME to point _your-subdomain_.dow.com at _your-app-service-name_.azurewebsites.net.
+1. In the search box, find **IP & DNS Requests** 
+   - Or drill down to it by going to **Order Services** > **Information Technology** > **Network Services** > **IP & DNS Requests**
+1. Fill out the form with these values:
+
+   | Field                       |Value            |
+   |-----------------------------|-----------------|
+   |**Request Type**             | New Static IP Address|
+   |**Registration ID**          | N/A|
+   |**Existing Device**          | N/A|
+   |**Gateway Address or Desired IP Address**| 0.0.0.0|
+   |**Alias Name, if needed**    | _your-subdomain.dow.com_|
+   |**Additional Commments or Details**| Please create an INTERNAL and EXTERNAL dns cname to point _your-subdomain.dow.com_ at _your-appservice-name.azurewebsites.net_.|
 1. Add to cart, proceed to checkout, checkout
 
 ## 2. Update App Service configuration
