@@ -17,7 +17,7 @@ In addition to the above points, you should have a good understanding of the [di
 
 ## Steps
 ### Option 1
-If you are trying to implement release pipelines for the first time, it is recommended to follow the steps in [Option 2](#option-2) to familiarize yourself with the different components and their purpose. However, if you have a good understanding of the different pieces included, you may want to save some time to create your initial release pipeline by cloning the [Initial Release Pipeline Draft](https://dow-vsts.visualstudio.com/Market%20Sell/_apps/hub/ms.vss-releaseManagement-web.cd-workflow-hub?definitionId=166&_a=environments-editor-preview).
+If you are trying to implement release pipelines for the first time, it is recommended to follow the steps in [Option 2](#option-2) to familiarize yourself with the different components and their purpose. However, if you already have experience with the standardized pipeline structure, you may want to save some time by cloning the [Initial Release Pipeline Draft](https://dow-vsts.visualstudio.com/Market%20Sell/_apps/hub/ms.vss-releaseManagement-web.cd-workflow-hub?definitionId=166&_a=environments-editor-preview).
 
 ### Option 2
 The creation of an initial release pipeline involves the following major steps:
