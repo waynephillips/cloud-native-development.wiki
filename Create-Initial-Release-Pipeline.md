@@ -16,7 +16,7 @@ Before start, you should have:
 In addition to the above points, you should have a good understanding of the [different IaC script components and associated release pipeline structure](IaC-Script-and-Release-Pipeline-Structure) before trying to implement them.
 
 ## Steps
-### Option 1 - Clone Existing Initial Release Pipeline Draft
+### Option 1 - Clone Initial Release Pipeline Draft
 If you are trying to implement release pipelines for the first time, it is recommended to follow the steps in [Option 2](#option-2---build-release-pipeline-from-scratch) to familiarize yourself with the different components and their purpose. However, if you already have experience with the standardized pipeline structure, you may want to save some time by cloning the [Initial Release Pipeline Draft](https://dow-vsts.visualstudio.com/Market%20Sell/_apps/hub/ms.vss-releaseManagement-web.cd-workflow-hub?definitionId=166&_a=environments-editor-preview) in Azure DevOps.
 
 ### Option 2 - Build Release Pipeline from Scratch
