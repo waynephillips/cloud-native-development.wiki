@@ -19,6 +19,8 @@ In addition to the above points, you should have a good understanding of the [di
 ### Option 1 - Clone Initial Release Pipeline Draft
 If you are trying to implement release pipelines for the first time, it is strongly recommended to follow the steps in [Option 2](#option-2---build-initial-release-pipeline-from-scratch) to familiarize yourself with the different components and their purposes. However, if you already have experience with the standardized pipeline structure, you may want to save some time by cloning the [Initial Release Pipeline Draft](https://dow-vsts.visualstudio.com/Market%20Sell/_apps/hub/ms.vss-releaseManagement-web.cd-workflow-hub?definitionId=166&_a=environments-editor-preview) in Azure DevOps.
 
+Once you configured your first stage in the release pipeline, you may want to create additional stages described in [Create and Configure Additional Stages](#6-Create-and-Configure-Additional-Stages).
+
 ### Option 2 - Build Initial Release Pipeline from Scratch
 The creation of an initial release pipeline involves the following major steps:
 1. [Create Release Pipeline](#1-create-release-pipeline)
