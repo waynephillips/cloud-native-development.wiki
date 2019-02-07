@@ -12,4 +12,4 @@ For more info see the [Strategic Portfolio Home](https://workspaces.bsnconnect.c
 1. Search for “Application Portfolio”
 1. Choose the option you need to either add, change, or decommission an application entry.
 1. Fill out the form, and monitor your Service Now request ticket for completion. 
-   - If you are unsure of how to fill out the form, you can reference another app portfolio entry for the DMC. Go back to the [Service Now self-service portal](https://dow.service-now.com/sp/) and search for "Business Applications List".
+   - If you are not sure how to fill out the form, you can reference another app portfolio entry for the DMC. Go back to the [Service Now self-service portal](https://dow.service-now.com/sp/) and search for "Business Applications List".
