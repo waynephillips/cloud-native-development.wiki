@@ -12,6 +12,15 @@ The first 5-10 minutes of each of these meetings will be dedicated to discussing
 
 ## Upcoming Sessions
 
+### 2-12-2019
+
+- Team Dearborn is here to rock your socks
+
+| Presenter | Topic| 
+|-----------|------|
+| Tanner | Angular's i18n |
+| Jared | Become a test con man with moq |
+
 ### 1-29-2019
 | Presenter | Topic| 
 |-----------|------|
