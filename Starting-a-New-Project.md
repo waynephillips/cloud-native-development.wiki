@@ -52,6 +52,7 @@ If your repository has been created as noted above, with a build and release pip
 **Start the following steps as needed** to implement new cloud services:
 - [Manage App Registrations](App-Registrations)
 - [**Provision** a cloud resource](Provision-and-Configure-Cloud-Resources)
+  - Configure a [Custom Domain](Custom-Domain-Name) for Production
 - [**Configure** a cloud resource](Provision-and-Configure-Cloud-Resources#Configure-a-Cloud-Resource)
 - [Configure the project's **build** steps](Configure-Build-Pipeline)
 
