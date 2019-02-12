@@ -27,7 +27,7 @@ _**Note:** You cannot continue with the steps below until after the DNS CNAME wa
 
 The custom domain should be setup through the Release pipeline.
 
-- Add the custom domain name to the `-appServiceCustomDomain` parameter
+- Add the custom domain name to the `-appServiceCustomDomain` parameter, ideally through an environment variable pulled from your repository.
 - Run the Release to deploy to the desired environment, with `ProvisionInfrastructure` set to `True`
 
 _A Platform team member can also edit the Custom Domain manually through the Portal, but it's not recommended unless the Release pipeline is also adjusted as noted above._
