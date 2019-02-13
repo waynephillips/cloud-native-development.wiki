@@ -26,8 +26,7 @@ In the steps below, a project repository and an associated build pipeline is cre
     - The build pipeline follows the naming convention `Dow.<your-repo-name>`
     - The build job partially succeeds (it has a placeholder warning task)
     - The static code scan phase gets triggered and runs to end
-    - An artifact is published that includes all content of the `Deploy` directory
-1. Save build pipeline.
+    - An artifact is published that includes all content of the `Deploy` directory.
 
 ## Q&A
 
