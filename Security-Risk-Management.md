@@ -7,6 +7,8 @@
 
 ## Risk Profile
 
+Note: The Risk Profile meeting attendees should include someone that is familiar with the technical (e.g. Azure resources) and business (user-base, data confidentiality) aspects of the project. Typically this would mean the Architecture Specialist or Lead Developer.
+
 1. Request the Risk Profile meeting by filling out the [Information Security Risk Profile Request form](http://manage-info.intranet.dow.com/Forms/IT/RiskProf/F_IT_RiskProf.asp). (Use IE to prepopulate some fields)
    - Ensure your descriptions explain who/what/where/when/how. This will save time in the risk profile meeting.
    - In the Project Name field, include the PRJ project name _and append the App's Name_ for clarity. Our PRJ projects are reused which causes confusion.
