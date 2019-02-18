@@ -148,7 +148,7 @@ Clone the `Import Release Variables` task from the `Provision` phase and drag th
 ##### Post-Deploy (optional)
 Clone the `Import Release Variables` task from the `Provision` phase and drag the copied task to the `Post-Deploy` phase.  Name it `Import release variables`. Additional tasks will be added later when implementing cloud resources.
 
-### 6. Create and Configure Additional Stages
+### 6. Create and Configure Additional Stages (optional)
 After you configured the initial pipeline for the stage Dev, you may want to create additional stages such as Test or Prod in your release pipeline. The easiest way to implement them is to clone the existing Dev stage and make some adjustments. This approach is generally recommended whenever a desired stage strongly resembles an already existing one.
 
 All stages should come in sequential order one after another (Dev -> Test -> Prod), as recommended here: [IaC Script and Release Pipeline Structure](IaC-Script-and-Release-Pipeline-Structure#stages).
