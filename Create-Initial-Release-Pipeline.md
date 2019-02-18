@@ -17,7 +17,13 @@ In addition to the above points, you should have a good understanding of the [di
 
 ## Steps
 ### Option 1 - Clone Initial Release Pipeline Draft
-If you are trying to implement release pipelines for the first time, it is strongly recommended that you follow the steps in [Option 2](#option-2---build-initial-release-pipeline-from-scratch) to familiarize yourself with the different components and their purposes. However, if you already have experience with the standardized pipeline structure, you may want to save some time by cloning the [Initial Release Pipeline Draft](https://dow-vsts.visualstudio.com/Market%20Sell/_apps/hub/ms.vss-releaseManagement-web.cd-workflow-hub?definitionId=166&_a=environments-editor-preview) in Azure DevOps.
+Note: If you are trying to implement release pipelines for the first time, it is strongly recommended that you follow the steps in [Option 2](#option-2---build-initial-release-pipeline-from-scratch) to familiarize yourself with the different components and their purposes. 
+
+However, if you already have experience with the standardized pipeline structure, you may want to save some time by doing the following:
+
+1. Clone the [Initial Release Pipeline Draft](https://dow-vsts.visualstudio.com/Market%20Sell/_apps/hub/ms.vss-releaseManagement-web.cd-workflow-hub?definitionId=166&_a=environments-editor-preview) in Azure DevOps
+2. Add your project artifact (see [step below](#add-build-artifact))
+3. Update the `ProjectArtifactAlias` release variable with your new artifact's alias
 
 Once you configured your first stage in the release pipeline, you may want to [create and configure additional stages](#6-Create-and-Configure-Additional-Stages).
 
