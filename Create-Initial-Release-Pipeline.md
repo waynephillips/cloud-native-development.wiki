@@ -25,7 +25,7 @@ However, if you already have experience with the standardized pipeline structure
 2. Add your project artifact (see [step below](#add-build-artifact))
 3. Update the `ProjectArtifactAlias` release variable with your new artifact's alias
 
-Once you configured your first stage in the release pipeline, you may want to [create and configure additional stages](#6-create-and-configure-additional-stages-optional).
+Once you configured your first stage in the release pipeline, you may want to [create and configure additional stages (optional)](#6-create-and-configure-additional-stages-optional).
 
 ### Option 2 - Build Initial Release Pipeline from Scratch
 The creation of an initial release pipeline involves the following major steps:
