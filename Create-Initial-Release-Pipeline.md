@@ -34,7 +34,7 @@ The creation of an initial release pipeline involves the following major steps:
 1. [Add Release Variables](#3-Add-Release-Variables)
 1. [Configure Stage - Dev](#4-configure-stage---dev)
 1. [Add Initial Pipeline Tasks - Dev](#5-Add-Initial-Pipeline-Tasks---Dev)
-1. [Create and Configure Additional Stages](#6-create-and-configure-additional-stages-optional)
+1. [Create and Configure Additional Stages (optional)](#6-create-and-configure-additional-stages-optional)
 
 ## Build Initial Release Pipeline from Scratch
 ### 1. Create Release Pipeline
