@@ -24,6 +24,7 @@ However, if you already have experience with the standardized pipeline structure
 1. Clone the [Initial Release Pipeline Draft](https://dow-vsts.visualstudio.com/Market%20Sell/_apps/hub/ms.vss-releaseManagement-web.cd-workflow-hub?definitionId=166&_a=environments-editor-preview) in Azure DevOps
 2. Add your project artifact (see [step below](#add-build-artifact))
 3. Update the `ProjectArtifactAlias` release variable with your new artifact's alias
+4. Run the release pipeline by creating a new release to verify it works.
 
 Once you configured your first stage in the release pipeline, you may want to [create and configure additional stages (optional)](#6-create-and-configure-additional-stages-optional).
 
