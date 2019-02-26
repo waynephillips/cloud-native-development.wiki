@@ -21,7 +21,7 @@ In the steps below, a project repository and an associated build pipeline is cre
 ### Create New Build Pipeline
 1. Make sure you enabled 'New YAML pipeline creation experience' from the preview features in Azure DevOps
 1. Go to build pipelines. Click 'New build pipeline'
-1. Select code location: GitHub. Select GitHub connection. Select your repository. The content of your build definition file (`azure-pipelines.yml`) should appear in the GUI
+1. Select code location: GitHub. Select the targeted repository. The content of your build definition file (`azure-pipelines.yml`) should appear in the GUI
 1. Click `Run`. The build pipeline will be created and your first build should kick off. Make sure that:
     - The build pipeline follows the naming convention `Dow.<your-repo-name>`
     - The build job partially succeeds (it has a placeholder warning task)
