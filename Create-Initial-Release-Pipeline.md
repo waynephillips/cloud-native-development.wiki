@@ -22,11 +22,11 @@ Note: If you are trying to implement release pipelines for the first time, it is
 However, if you already have experience with the standardized pipeline structure, you may want to save some time by doing the following:
 
 1. Clone the [Initial Release Pipeline Draft](https://dow-vsts.visualstudio.com/Market%20Sell/_apps/hub/ms.vss-releaseManagement-web.cd-workflow-hub?definitionId=166&_a=environments-editor-preview) in Azure DevOps
-2. Add your project artifact (see [step below](#add-build-artifact))
-3. Update the `ProjectArtifactAlias` release variable with your new artifact's alias
-4. Run the release pipeline by creating a new release to verify it works.
-
-Once you configured your first stage in the release pipeline, you may want to [create and configure additional stages (optional)](#6-create-and-configure-additional-stages-optional).
+1. Add your project artifact (see [step below](#add-build-artifact))
+1. Update the `ProjectArtifactAlias` release variable with your new artifact's alias
+1. Run the release pipeline by creating a new release to verify it works
+1. [Add Initial Pipeline Tasks - Dev](#5-Add-Initial-Pipeline-Tasks---Dev)
+1. Once you configured your first stage in the release pipeline, you may want to [create and configure additional stages (optional)](#6-create-and-configure-additional-stages-optional).
 
 ### Option 2 - Build Initial Release Pipeline from Scratch
 The creation of an initial release pipeline involves the following major steps:
@@ -35,7 +35,7 @@ The creation of an initial release pipeline involves the following major steps:
 1. [Add Release Variables](#3-Add-Release-Variables)
 1. [Configure Stage - Dev](#4-configure-stage---dev)
 1. [Add Initial Pipeline Tasks - Dev](#5-Add-Initial-Pipeline-Tasks---Dev)
-1. [Create and Configure Additional Stages (optional)](#6-create-and-configure-additional-stages-optional)
+1. Once you configured your first stage in the release pipeline, you may want to [create and configure additional stages (optional)](#6-create-and-configure-additional-stages-optional).
 
 ## Build Initial Release Pipeline from Scratch
 ### 1. Create Release Pipeline
