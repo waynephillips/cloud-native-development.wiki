@@ -63,16 +63,14 @@ Depending on the template type, follow the instructions in [Azure ARM Template](
 
 #### Azure Powershell Template
 1. Go to Tasks tab and choose the targeted stage.
-1. In the Provision phase, add a new Azure Resource Group Deployment task. Give it a meaningful name, such as `Provision <resource-name>`.
+1. In the Provision phase, add a new Azure Powershell task. Give it a meaningful name, such as `Provision <resource-name>`.
 1. Select the targeted Azure subscription. Use `DWZ-MS-Corp-01` for Dev, Test and Prod environments; select `DWZ-MS-Sandbox-Dev-Test` for a Sandbox environment.
-1. Add environment variable reference `$(ResourceGroupName)` as the Resource Group name.
-1. Add environment variable reference `$(ResourceGroupLocation)` as the deployment location.
-1. Define the path of the targeted ARM template.
+1. Define the path of the targeted Azure Powershell script.
 1. In the `Script Arguments` section, wire up any script arguments that must be passed in to the script explicitly. Any other arguments that were set as release variables in the release variable JSON file(s) don't need to be defined here as long as the script references them with the correct names.
 
 **Note:** _Secure strings such as SQL connection strings must always be wired up explicitly as they are not stored as environment variables on the agent for security reasons._
-1. Set `$(AzureRmVersion)` as the preferred Azure Powershell version
-1. Save changes in release pipeline
+1. Set `$(AzureRmVersion)` as the preferred Azure Powershell version.
+1. Save changes in release pipeline.
 1. Create (run) new release.
 
 ## Configure a Cloud Resource
