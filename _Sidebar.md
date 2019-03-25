@@ -33,13 +33,3 @@
 * [Bi-weekly Developer Meetings](https://github.com/waynephillips/cloud-native-development/wiki/Bi-Weekly-Developer-Meetings)
 * [Technical Resources](https://github.com/waynephillips/cloud-native-development/wiki/Technical-Resources)
 
-
-# Reference Architecture
-* [Infrastructure](https://github.com/waynephillips/cloud-native-development/wiki/Infrastructure)
-* [Reference Architectures](https://github.com/waynephillips/cloud-native-developmentt/wiki/Reference-Architectures)
-* [Packages](https://github.com/waynephillips/cloud-native-development/wiki/Packages)
-  * [Nuget Instructions](https://github.com/waynephillips/cloud-native-development/wiki/Consume-and-Create-Nuget-Packages)
-* [Graph API](https://github.com/waynephillips/cloud-native-development/wiki/Graph-Api)
-* [Third Party Software](https://github.com/waynephillips/cloud-native-development/wiki/Third-Party-Software)
-* [Tech Design Diagrams](https://github.com/waynephillips/cloud-native-development/wiki/Tech-Design-Diagram)
-
