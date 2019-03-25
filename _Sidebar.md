@@ -17,16 +17,7 @@
     * [Github 101](https://github.com/waynephillips/cloud-native-development/wiki/NDG---Github-101)
     * [Azure](https://github.com/waynephillips/cloud-native-development/wiki/NDG---Azure)
 * [Developer Handbook](https://github.com/waynephillips/cloud-native-development/wiki/Developer-Handbook)
-  * **SAP**
-    * [Install SAPGUI](https://github.com/waynephillips/cloud-native-development/wiki/SAPGUI-Install,-Upgrade,-Update-or-Repair-Guide)
-    * [Tips & Tricks](https://github.com/waynephillips/cloud-native-development/wiki/SAP)
-    * [Change Management](https://github.com/waynephillips/cloud-native-development/wiki/SAP-Change-Management)
-  * **Unity3D**
-    * [What is Unity](https://github.com/waynephillips/cloud-native-development/wiki/Unity3D)
-    * [Licensing FAQ](https://support.unity3d.com/hc/en-us/categories/201268913-Licenses)
-  * **Vuforia**
-    * [What is Vuforia?](https://github.com/waynephillips/cloud-native-development/wiki/Vuforia---What-Is-Vuforia)
-    * [Developer Resources](https://github.com/waynephillips/cloud-native-development/wiki/Vuforia---Develop-Resources)
+  
 * [Peer Reviews](https://github.com/waynephillips/cloud-native-development/wiki/Peer-Reviews)
   * [Tech Design Review](https://github.com/waynephillips/cloud-native-development/wiki/Tech-Design-Review)
 
