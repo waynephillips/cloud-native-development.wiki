@@ -7,7 +7,7 @@
 Whether you are building a new application or starting work on the next version of an existing application, the steps below can help guide your team.
 
 ## Prerequisites
-* You should have a good understanding of the [DevOps and project delivery processes](https://github.com/Dow/development/blob/master/docs/devops/overview.md) in place for the global Digital Marketplace Center
+* You should have a good understanding of the [DevOps and project delivery processes](https://github.com/waynephillips/cloud-native-development/blob/master/docs/devops/overview.md) in place for the global Digital Marketplace Center
 * [Do you have an official name for your application?](#do-you-have-an-official-name-for-your-application)
 * [Do you have a good description for your application?](#do-you-have-a-good-description-for-your-application)
 * [Have you performed the Architecture Canvas and Technical Design reviews?](#have-you-performed-the-architecture-canvas-and-technical-design-reviews)
