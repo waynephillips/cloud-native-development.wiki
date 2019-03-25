@@ -16,7 +16,6 @@
     * [Back-End](https://github.com/waynephillips/cloud-native-development/wiki/NDG---Back-End)
     * [Github 101](https://github.com/waynephillips/cloud-native-development/wiki/NDG---Github-101)
     * [Azure](https://github.com/waynephillips/cloud-native-development/wiki/NDG---Azure)
-* [Developer Handbook](https://github.com/waynephillips/cloud-native-development/wiki/Developer-Handbook)
   
 * [Peer Reviews](https://github.com/waynephillips/cloud-native-development/wiki/Peer-Reviews)
   * [Tech Design Review](https://github.com/waynephillips/cloud-native-development/wiki/Tech-Design-Review)
