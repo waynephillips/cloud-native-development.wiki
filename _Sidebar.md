@@ -29,7 +29,5 @@
     * [Developer Resources](https://github.com/waynephillips/cloud-native-development/wiki/Vuforia---Develop-Resources)
 * [Peer Reviews](https://github.com/waynephillips/cloud-native-development/wiki/Peer-Reviews)
   * [Tech Design Review](https://github.com/waynephillips/cloud-native-development/wiki/Tech-Design-Review)
-# Learnings/Training
-* [Bi-weekly Developer Meetings](https://github.com/waynephillips/cloud-native-development/wiki/Bi-Weekly-Developer-Meetings)
-* [Technical Resources](https://github.com/waynephillips/cloud-native-development/wiki/Technical-Resources)
+
 
