@@ -43,6 +43,3 @@
 * [Third Party Software](https://github.com/waynephillips/cloud-native-development/wiki/Third-Party-Software)
 * [Tech Design Diagrams](https://github.com/waynephillips/cloud-native-development/wiki/Tech-Design-Diagram)
 
-# Team Work
-* [Pair Programming](https://github.com/waynephillips/cloud-native-development/wiki/Pair-Programming)
-
